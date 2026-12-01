@@ -1,0 +1,78 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "long_white_kimono_sleeve__baby_blue": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__blue": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__brown": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__burgundy": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__green": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__navy": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__olive": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__pink": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__purple": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__red": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__sage": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_kimono_sleeve__teal": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

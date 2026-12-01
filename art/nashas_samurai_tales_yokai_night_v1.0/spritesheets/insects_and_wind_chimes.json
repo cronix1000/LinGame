@@ -1,0 +1,60 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bell_cricket_cage_with_a_tassel": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "big_pale_moth_with_eye_spots": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cluster_of_three_fireflies_on_a_reed": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cricket_in_a_tiny_bamboo_cage": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "firefly_cage_of_bamboo": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "firefly_cage_of_red_lacquer": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "iron_wind_chime_with_a_paper_strip": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_clay_wind_chime": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "wind_chime_with_a_painted_goldfish_strip": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

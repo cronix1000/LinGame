@@ -1,0 +1,60 @@
+{
+ "cell": 80,
+ "columns": 8,
+ "sprites": {
+  "wide_roofed_gateway_with_its_wooden_doors_shut__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_roofed_gateway_with_its_wooden_doors_shut__blue_paint": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_roofed_gateway_with_its_wooden_doors_shut__white_paint": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_tea_house_porch_with_a_red_bench__black_paint": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_tea_house_porch_with_a_red_bench__blue_paint": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_tea_house_porch_with_a_red_bench__sage_paint": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_waterwheel__black_paint": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_waterwheel__blue_paint": {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_waterwheel__white_paint": {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

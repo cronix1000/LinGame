@@ -1,0 +1,300 @@
+{
+ "cell": 80,
+ "columns": 8,
+ "sprites": {
+  "bamboo_bench_with_a_straw_seat__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bamboo_bench_with_a_straw_seat__blue_paint": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bamboo_bench_with_a_straw_seat__cherry": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bamboo_bench_with_a_straw_seat__sage_paint": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bamboo_bench_with_a_straw_seat__white_paint": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_shelf_with_clay_jars__black_paint": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_shelf_with_clay_jars__blue_paint": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_shelf_with_clay_jars__sage_paint": {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_table_with_a_sake_set__black_paint": {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_table_with_a_sake_set__blue_paint": {
+   "x": 80,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_table_with_a_sake_set__sage_paint": {
+   "x": 160,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__baby_blue": {
+   "x": 240,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__beige": {
+   "x": 320,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__blue": {
+   "x": 400,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__brown": {
+   "x": 480,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__green": {
+   "x": 560,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__mint": {
+   "x": 0,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__navy": {
+   "x": 80,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__olive": {
+   "x": 160,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__pastel_pink": {
+   "x": 240,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__pink": {
+   "x": 320,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__purple": {
+   "x": 400,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier__red": {
+   "x": 480,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_bird_cage_with_a_sparrow__black_paint": {
+   "x": 560,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_bird_cage_with_a_sparrow__blue_paint": {
+   "x": 0,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_bird_cage_with_a_sparrow__sage_paint": {
+   "x": 80,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_crate_of_live_eels__black_paint": {
+   "x": 160,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_crate_of_live_eels__blue_paint": {
+   "x": 240,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_crate_of_live_eels__sage_paint": {
+   "x": 320,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_garden_bench_with_a_backrest__black_paint": {
+   "x": 400,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_garden_bench_with_a_backrest__blue_paint": {
+   "x": 480,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_garden_bench_with_a_backrest__sage_paint": {
+   "x": 560,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_garden_bench_with_a_backrest__walnut": {
+   "x": 0,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_handcart_loaded_with_sacks__black_paint": {
+   "x": 80,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_handcart_loaded_with_sacks__blue_paint": {
+   "x": 160,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_handcart_loaded_with_sacks__sage_paint": {
+   "x": 240,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_handcart_loaded_with_sacks__walnut": {
+   "x": 320,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_sake_cart_with_two_barrels__black_paint": {
+   "x": 400,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_sake_cart_with_two_barrels__blue_paint": {
+   "x": 480,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_sake_cart_with_two_barrels__sage_paint": {
+   "x": 560,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_sake_cart_with_two_barrels__white_paint": {
+   "x": 0,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_storage_chest_with_iron_corners__black_paint": {
+   "x": 80,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_storage_chest_with_iron_corners__blue_paint": {
+   "x": 160,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_storage_chest_with_iron_corners__sage_paint": {
+   "x": 240,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle__black_paint": {
+   "x": 320,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle__blue_paint": {
+   "x": 400,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle__sage_paint": {
+   "x": 480,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle__walnut": {
+   "x": 560,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle__white_paint": {
+   "x": 0,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "cell": 80,
+ "columns": 8,
+ "sprites": {
+  "amabie_sea_spirit_with_a_beak_long_hair_and_scales": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "azukiarai_yokai_washing_beans_in_a_basket": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bake_danuki_raccoon_dog_spirit_with_a_straw_hat_and_a_sake_jug": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bake_zori_straw_sandal_ghost_with_one_eye": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bakeneko_cat_spirit_standing_on_its_hind_legs": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "basan_fire_breathing_rooster_yokai": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "buruburu_shivering_ghost_of_fear": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "chochin_obake_paper_lantern_ghost_with_a_long_tongue": {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "crow_tengu_with_a_black_beak_and_a_feather_fan": {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "dorotabo_mud_man_emerging_from_a_rice_field": {
+   "x": 80,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "funayurei_ghost_sailor_holding_a_wooden_ladle": {
+   "x": 160,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "gangi_kozo_river_boy_holding_a_fish": {
+   "x": 240,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hashihime_bridge_princess_with_a_pale_face": {
+   "x": 320,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hihi_giant_baboon_yokai": {
+   "x": 400,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hitodama_ghost_flame_of_pale_green_fire": {
+   "x": 480,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hitotsume_kozo_one_eyed_boy_holding_a_lantern": {
+   "x": 560,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hyakume_yokai_covered_in_eyes": {
+   "x": 0,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "hyosube_hairy_river_imp_with_long_arms": {
+   "x": 80,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "isonade_sea_monster_with_a_hooked_tail": {
+   "x": 160,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "ittan_momen_flying_strip_of_white_cloth_with_two_eyes": {
+   "x": 240,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "jorogumo_spider_woman_with_long_spider_legs": {
+   "x": 320,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "kamaitachi_weasel_with_sickle_claws": {
+   "x": 400,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "kamikiri_hair_cutter_yokai_with_a_scissor_beak": {
+   "x": 480,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "kappa_holding_a_fresh_cucumber": {
+   "x": 560,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell": {
+   "x": 0,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kasa_obake_umbrella_ghost_hopping_on_one_leg": {
+   "x": 80,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "katawaguruma_woman_riding_a_flaming_wheel": {
+   "x": 160,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kawa_otoko_river_man_with_dark_skin": {
+   "x": 240,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kawauso_river_otter_spirit_in_a_straw_cape": {
+   "x": 320,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kerakera_onna_laughing_giant_woman": {
+   "x": 400,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kitsune_fox_spirit_in_a_womans_red_kimono": {
+   "x": 480,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "kitsune_fox_spirit_with_three_white_tails": {
+   "x": 560,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "konaki_jiji_crying_old_man_yokai": {
+   "x": 0,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "kosode_no_te_pair_of_ghostly_hands_from_a_kimono": {
+   "x": 80,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "kotengu_young_crow_tengu_with_a_wooden_staff": {
+   "x": 160,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "mikari_baba_one_eyed_old_woman_with_a_basket": {
+   "x": 240,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "mizuchi_water_dragon_serpent": {
+   "x": 320,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "mujina_badger_spirit_in_a_farmers_coat": {
+   "x": 400,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "nekomata_cat_spirit_with_two_tails": {
+   "x": 480,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "nekomusume_cat_girl_in_a_yellow_kimono": {
+   "x": 560,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "ningyo_mermaid_with_a_carp_tail": {
+   "x": 0,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nobiagari_yokai_stretching_itself_very_tall": {
+   "x": 80,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nobusuma_flying_squirrel_yokai_gliding": {
+   "x": 160,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nopperabo_faceless_man_in_a_merchants_kimono": {
+   "x": 240,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nuppeppo_fat_wrinkled_blob_yokai": {
+   "x": 320,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nurarihyon_old_yokai_lord_in_a_fine_kimono": {
+   "x": 400,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "nure_onna_snake_woman_with_long_wet_hair": {
+   "x": 480,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "oshiroi_baba_old_woman_with_white_face_powder": {
+   "x": 560,
+   "y": 400,
+   "w": 80,
+   "h": 80
+  },
+  "otoroshi_shaggy_beast_with_long_hair_over_its_eyes": {
+   "x": 0,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "pair_of_kodama_tree_spirits_with_round_white_faces": {
+   "x": 80,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "pair_of_yanari_tiny_house_shaking_imps": {
+   "x": 160,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "rokurokubi_woman_with_a_very_long_winding_neck": {
+   "x": 240,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "satori_mountain_ape_spirit_with_shaggy_fur": {
+   "x": 320,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "shiro_uneri_white_cloth_dragon": {
+   "x": 400,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "shojo_red_haired_sea_spirit_with_a_sake_jug": {
+   "x": 480,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "sunakake_baba_old_woman_throwing_sand": {
+   "x": 560,
+   "y": 480,
+   "w": 80,
+   "h": 80
+  },
+  "tengu_with_a_long_red_nose_and_feathered_wings": {
+   "x": 0,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "tenjoname_tall_lanky_yokai_with_a_long_tongue": {
+   "x": 80,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "tesso_rat_yokai_with_iron_teeth": {
+   "x": 160,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "tsuchinoko_fat_snake_yokai_coiled_on_the_ground": {
+   "x": 240,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "uwan_screaming_yokai_with_black_teeth": {
+   "x": 320,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "yamabiko_echo_spirit_with_big_ears": {
+   "x": 400,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "yamauba_mountain_hag_with_wild_white_hair": {
+   "x": 480,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "yobuko_echo_child_of_the_woods": {
+   "x": 560,
+   "y": 560,
+   "w": 80,
+   "h": 80
+  },
+  "yosuzume_night_sparrow_yokai": {
+   "x": 0,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  },
+  "young_kappa_sitting_on_a_river_rock": {
+   "x": 80,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  },
+  "yuki_onna_snow_woman_in_a_white_kimono_with_frost_on_her_sleeves": {
+   "x": 160,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  },
+  "yuki_warashi_snow_child_in_a_straw_cape": {
+   "x": 240,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  },
+  "yurei_ghost_woman_in_a_white_kimono_with_long_black_hair": {
+   "x": 320,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  },
+  "zashiki_warashi_child_spirit_in_a_red_kimono": {
+   "x": 400,
+   "y": 640,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

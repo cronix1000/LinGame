@@ -1,0 +1,18 @@
+{
+ "cell": 80,
+ "columns": 2,
+ "sprites": {
+  "wide_fence_of_bundled_reeds": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_old_stone_wall_with_ivy": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

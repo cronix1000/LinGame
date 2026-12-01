@@ -1,0 +1,24 @@
+{
+ "cell": 80,
+ "columns": 3,
+ "sprites": {
+  "wide_bon_festival_dance_tower_hung_with_lanterns": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_festival_food_stall_with_a_cloth_curtain": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_string_of_red_paper_lanterns_between_two_posts": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

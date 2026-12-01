@@ -1,0 +1,306 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bamboo_torch_with_a_flame": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "basket_of_pine_torch_sticks": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "bon_festival_lantern_with_a_blue_floral_pattern": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "box_of_wooden_fire_sticks": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "bundle_of_candle_wicks": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "burning_log_end": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "candle_in_a_paper_wind_shade": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "candle_on_a_long_iron_stand": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "candle_stub_in_a_clay_dish": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "copper_hanging_lantern": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "fire_bucket_of_woven_bamboo": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "floating_paper_lantern_on_a_wooden_base": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folded_lantern_without_a_candle": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_paper_lantern_with_black_rings": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "hand_candle_holder_with_a_ring_handle": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "hand_lantern_on_a_short_wooden_stick": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "hexagonal_paper_lantern_with_red_tassels": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "iron_oil_lamp_on_a_tripod": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_candle_holder_with_a_white_candle": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_hanging_from_a_bent_bamboo_stick": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_lighting_stick_with_a_burning_tip": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_painted_with_an_orange_carp": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_painted_with_green_bamboo_leaves": {
+   "x": 288,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_shaped_like_a_full_moon": {
+   "x": 336,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_shaped_like_a_pumpkin_squash": {
+   "x": 0,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "long_red_paper_lantern": {
+   "x": 48,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "long_white_paper_lantern": {
+   "x": 96,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "lump_of_white_candle_wax": {
+   "x": 144,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "oil_lamp_in_a_clay_dish_with_a_wick": {
+   "x": 192,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_red_candles": {
+   "x": 240,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_red_paper_lanterns_tied_together": {
+   "x": 288,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "red_globe_paper_lantern": {
+   "x": 336,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "short_thick_white_candle": {
+   "x": 0,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "small_brazier_of_glowing_charcoal": {
+   "x": 48,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "small_iron_lantern_with_paper_windows": {
+   "x": 96,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "small_oil_jug_for_lamps": {
+   "x": 144,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "small_stone_lantern_for_a_garden_path": {
+   "x": 192,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "small_yellow_paper_lantern": {
+   "x": 240,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "snuffed_candle_with_a_curl_of_wick": {
+   "x": 288,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "square_paper_lantern_with_a_wooden_frame": {
+   "x": 336,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "striped_red_and_white_paper_lantern": {
+   "x": 0,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "tall_red_candle_on_an_iron_spike": {
+   "x": 48,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "tall_thin_paper_lantern_on_a_stand": {
+   "x": 96,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "tiny_red_paper_lantern_on_a_string": {
+   "x": 144,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "torch_of_pine_wood_wrapped_in_straw": {
+   "x": 192,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "tray_of_seven_small_candles": {
+   "x": 240,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_candle_in_a_brass_holder": {
+   "x": 288,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_floating_lantern_with_a_candle": {
+   "x": 336,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_globe_paper_lantern": {
+   "x": 0,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_lamp_stand_with_a_paper_shade": {
+   "x": 48,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

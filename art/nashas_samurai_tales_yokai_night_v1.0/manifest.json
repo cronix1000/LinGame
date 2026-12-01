@@ -1,0 +1,4489 @@
+[
+ {
+  "name": "kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell",
+  "category": "yokai",
+  "width": 46,
+  "height": 54,
+  "variants": null
+ },
+ {
+  "name": "kappa_holding_a_fresh_cucumber",
+  "category": "yokai",
+  "width": 50,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "young_kappa_sitting_on_a_river_rock",
+  "category": "yokai",
+  "width": 50,
+  "height": 51,
+  "variants": null
+ },
+ {
+  "name": "tengu_with_a_long_red_nose_and_feathered_wings",
+  "category": "yokai",
+  "width": 64,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "crow_tengu_with_a_black_beak_and_a_feather_fan",
+  "category": "yokai",
+  "width": 67,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "kitsune_fox_spirit_with_three_white_tails",
+  "category": "yokai",
+  "width": 52,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "kitsune_fox_spirit_in_a_womans_red_kimono",
+  "category": "yokai",
+  "width": 57,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "bake_danuki_raccoon_dog_spirit_with_a_straw_hat_and_a_sake_jug",
+  "category": "yokai",
+  "width": 52,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "bakeneko_cat_spirit_standing_on_its_hind_legs",
+  "category": "yokai",
+  "width": 50,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "nekomata_cat_spirit_with_two_tails",
+  "category": "yokai",
+  "width": 51,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "yurei_ghost_woman_in_a_white_kimono_with_long_black_hair",
+  "category": "yokai",
+  "width": 36,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "yuki_onna_snow_woman_in_a_white_kimono_with_frost_on_her_sleeves",
+  "category": "yokai",
+  "width": 46,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "rokurokubi_woman_with_a_very_long_winding_neck",
+  "category": "yokai",
+  "width": 48,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "nopperabo_faceless_man_in_a_merchants_kimono",
+  "category": "yokai",
+  "width": 45,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "hitotsume_kozo_one_eyed_boy_holding_a_lantern",
+  "category": "yokai",
+  "width": 48,
+  "height": 57,
+  "variants": null
+ },
+ {
+  "name": "kasa_obake_umbrella_ghost_hopping_on_one_leg",
+  "category": "yokai",
+  "width": 49,
+  "height": 66,
+  "variants": null
+ },
+ {
+  "name": "chochin_obake_paper_lantern_ghost_with_a_long_tongue",
+  "category": "yokai",
+  "width": 37,
+  "height": 56,
+  "variants": null
+ },
+ {
+  "name": "jorogumo_spider_woman_with_long_spider_legs",
+  "category": "yokai",
+  "width": 67,
+  "height": 66,
+  "variants": null
+ },
+ {
+  "name": "kamaitachi_weasel_with_sickle_claws",
+  "category": "yokai",
+  "width": 65,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "pair_of_kodama_tree_spirits_with_round_white_faces",
+  "category": "yokai",
+  "width": 47,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "nurarihyon_old_yokai_lord_in_a_fine_kimono",
+  "category": "yokai",
+  "width": 57,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "azukiarai_yokai_washing_beans_in_a_basket",
+  "category": "yokai",
+  "width": 55,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "ittan_momen_flying_strip_of_white_cloth_with_two_eyes",
+  "category": "yokai",
+  "width": 63,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "hitodama_ghost_flame_of_pale_green_fire",
+  "category": "yokai",
+  "width": 30,
+  "height": 53,
+  "variants": null
+ },
+ {
+  "name": "zashiki_warashi_child_spirit_in_a_red_kimono",
+  "category": "yokai",
+  "width": 34,
+  "height": 52,
+  "variants": null
+ },
+ {
+  "name": "bake_zori_straw_sandal_ghost_with_one_eye",
+  "category": "yokai",
+  "width": 50,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "nobiagari_yokai_stretching_itself_very_tall",
+  "category": "yokai",
+  "width": 32,
+  "height": 68,
+  "variants": null
+ },
+ {
+  "name": "otoroshi_shaggy_beast_with_long_hair_over_its_eyes",
+  "category": "yokai",
+  "width": 59,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "kawauso_river_otter_spirit_in_a_straw_cape",
+  "category": "yokai",
+  "width": 48,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "mujina_badger_spirit_in_a_farmers_coat",
+  "category": "yokai",
+  "width": 54,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "funayurei_ghost_sailor_holding_a_wooden_ladle",
+  "category": "yokai",
+  "width": 54,
+  "height": 66,
+  "variants": null
+ },
+ {
+  "name": "yamauba_mountain_hag_with_wild_white_hair",
+  "category": "yokai",
+  "width": 60,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "satori_mountain_ape_spirit_with_shaggy_fur",
+  "category": "yokai",
+  "width": 54,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "amabie_sea_spirit_with_a_beak_long_hair_and_scales",
+  "category": "yokai",
+  "width": 50,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "tsuchinoko_fat_snake_yokai_coiled_on_the_ground",
+  "category": "yokai",
+  "width": 59,
+  "height": 46,
+  "variants": null
+ },
+ {
+  "name": "hyosube_hairy_river_imp_with_long_arms",
+  "category": "yokai",
+  "width": 62,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "nure_onna_snake_woman_with_long_wet_hair",
+  "category": "yokai",
+  "width": 56,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "ningyo_mermaid_with_a_carp_tail",
+  "category": "yokai",
+  "width": 68,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "shojo_red_haired_sea_spirit_with_a_sake_jug",
+  "category": "yokai",
+  "width": 53,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "kamikiri_hair_cutter_yokai_with_a_scissor_beak",
+  "category": "yokai",
+  "width": 62,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "tenjoname_tall_lanky_yokai_with_a_long_tongue",
+  "category": "yokai",
+  "width": 46,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "nobusuma_flying_squirrel_yokai_gliding",
+  "category": "yokai",
+  "width": 62,
+  "height": 55,
+  "variants": null
+ },
+ {
+  "name": "pair_of_yanari_tiny_house_shaking_imps",
+  "category": "yokai",
+  "width": 62,
+  "height": 48,
+  "variants": null
+ },
+ {
+  "name": "nekomusume_cat_girl_in_a_yellow_kimono",
+  "category": "yokai",
+  "width": 42,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "shiro_uneri_white_cloth_dragon",
+  "category": "yokai",
+  "width": 62,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "basan_fire_breathing_rooster_yokai",
+  "category": "yokai",
+  "width": 68,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "tesso_rat_yokai_with_iron_teeth",
+  "category": "yokai",
+  "width": 55,
+  "height": 54,
+  "variants": null
+ },
+ {
+  "name": "yosuzume_night_sparrow_yokai",
+  "category": "yokai",
+  "width": 53,
+  "height": 57,
+  "variants": null
+ },
+ {
+  "name": "dorotabo_mud_man_emerging_from_a_rice_field",
+  "category": "yokai",
+  "width": 68,
+  "height": 52,
+  "variants": null
+ },
+ {
+  "name": "kotengu_young_crow_tengu_with_a_wooden_staff",
+  "category": "yokai",
+  "width": 62,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "hihi_giant_baboon_yokai",
+  "category": "yokai",
+  "width": 53,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "sunakake_baba_old_woman_throwing_sand",
+  "category": "yokai",
+  "width": 59,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "konaki_jiji_crying_old_man_yokai",
+  "category": "yokai",
+  "width": 43,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "nuppeppo_fat_wrinkled_blob_yokai",
+  "category": "yokai",
+  "width": 64,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "buruburu_shivering_ghost_of_fear",
+  "category": "yokai",
+  "width": 44,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "yamabiko_echo_spirit_with_big_ears",
+  "category": "yokai",
+  "width": 52,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "yuki_warashi_snow_child_in_a_straw_cape",
+  "category": "yokai",
+  "width": 46,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "kerakera_onna_laughing_giant_woman",
+  "category": "yokai",
+  "width": 67,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "hyakume_yokai_covered_in_eyes",
+  "category": "yokai",
+  "width": 53,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "katawaguruma_woman_riding_a_flaming_wheel",
+  "category": "yokai",
+  "width": 56,
+  "height": 67,
+  "variants": null
+ },
+ {
+  "name": "hashihime_bridge_princess_with_a_pale_face",
+  "category": "yokai",
+  "width": 49,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "isonade_sea_monster_with_a_hooked_tail",
+  "category": "yokai",
+  "width": 68,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "uwan_screaming_yokai_with_black_teeth",
+  "category": "yokai",
+  "width": 60,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "mikari_baba_one_eyed_old_woman_with_a_basket",
+  "category": "yokai",
+  "width": 53,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "yobuko_echo_child_of_the_woods",
+  "category": "yokai",
+  "width": 37,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "kosode_no_te_pair_of_ghostly_hands_from_a_kimono",
+  "category": "yokai",
+  "width": 65,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "kawa_otoko_river_man_with_dark_skin",
+  "category": "yokai",
+  "width": 55,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "mizuchi_water_dragon_serpent",
+  "category": "yokai",
+  "width": 62,
+  "height": 67,
+  "variants": null
+ },
+ {
+  "name": "gangi_kozo_river_boy_holding_a_fish",
+  "category": "yokai",
+  "width": 52,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "oshiroi_baba_old_woman_with_white_face_powder",
+  "category": "yokai",
+  "width": 54,
+  "height": 69,
+  "variants": null
+ },
+ {
+  "name": "giant_tsuchigumo_earth_spider_with_striped_legs",
+  "category": "great_yokai",
+  "width": 99,
+  "height": 86,
+  "variants": null
+ },
+ {
+  "name": "nine_tailed_golden_fox_spirit",
+  "category": "great_yokai",
+  "width": 94,
+  "height": 93,
+  "variants": null
+ },
+ {
+  "name": "nue_chimera_with_a_monkey_face_tiger_legs_and_a_snake_tail",
+  "category": "great_yokai",
+  "width": 95,
+  "height": 93,
+  "variants": null
+ },
+ {
+  "name": "giant_omukade_centipede_with_red_legs",
+  "category": "great_yokai",
+  "width": 92,
+  "height": 97,
+  "variants": null
+ },
+ {
+  "name": "umibozu_sea_giant_emerging_from_a_dark_wave",
+  "category": "great_yokai",
+  "width": 96,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "nurikabe_living_plaster_wall_yokai_with_small_eyes",
+  "category": "great_yokai",
+  "width": 96,
+  "height": 87,
+  "variants": null
+ },
+ {
+  "name": "wanyudo_flaming_ox_cart_wheel_with_a_stern_face",
+  "category": "great_yokai",
+  "width": 92,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "oboroguruma_ghost_ox_cart_with_a_misty_face",
+  "category": "great_yokai",
+  "width": 94,
+  "height": 78,
+  "variants": null
+ },
+ {
+  "name": "giant_toad_spirit_with_warty_brown_skin",
+  "category": "great_yokai",
+  "width": 97,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "raiju_thunder_wolf_with_dark_blue_fur_and_yellow_lightning",
+  "category": "great_yokai",
+  "width": 97,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "baku_dream_eater_with_an_elephant_trunk_and_tiger_legs",
+  "category": "great_yokai",
+  "width": 96,
+  "height": 89,
+  "variants": null
+ },
+ {
+  "name": "great_white_serpent_spirit_coiled_in_a_ring",
+  "category": "great_yokai",
+  "width": 94,
+  "height": 91,
+  "variants": null
+ },
+ {
+  "name": "gyuki_ox_spider_with_curved_horns",
+  "category": "great_yokai",
+  "width": 97,
+  "height": 96,
+  "variants": null
+ },
+ {
+  "name": "great_tengu_lord_with_wide_black_wings_and_a_feather_fan",
+  "category": "great_yokai",
+  "width": 100,
+  "height": 112,
+  "variants": null
+ },
+ {
+  "name": "black_okuri_inu_wolf_with_red_eyes",
+  "category": "great_yokai",
+  "width": 87,
+  "height": 102,
+  "variants": null
+ },
+ {
+  "name": "giant_bakekani_crab_spirit_with_huge_claws",
+  "category": "great_yokai",
+  "width": 102,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "village_storyteller_holding_a_candle",
+  "category": "night_villagers",
+  "width": 51,
+  "height": 55,
+  "variants": null
+ },
+ {
+  "name": "night_watchman_calling_out_with_a_lantern_on_a_stick",
+  "category": "night_villagers",
+  "width": 54,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "frightened_farmer_dropping_his_basket",
+  "category": "night_villagers",
+  "width": 60,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "samurai_yokai_hunter_with_a_lantern_and_a_katana",
+  "category": "night_villagers",
+  "width": 58,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "woman_holding_a_paper_lantern_on_a_bamboo_pole",
+  "category": "night_villagers",
+  "width": 48,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "old_woman_telling_ghost_stories_by_a_brazier",
+  "category": "night_villagers",
+  "width": 56,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "ronin_in_a_straw_hat_walking_at_night_with_a_torch",
+  "category": "night_villagers",
+  "width": 55,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "lantern_peddler_with_a_carrying_pole_of_lanterns",
+  "category": "night_villagers",
+  "width": 64,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "fisherman_with_a_lantern_on_his_shoulder",
+  "category": "night_villagers",
+  "width": 62,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "woodcutter_carrying_firewood_at_dusk",
+  "category": "night_villagers",
+  "width": 54,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "bon_festival_drummer_beating_a_taiko_drum",
+  "category": "night_villagers",
+  "width": 67,
+  "height": 62,
+  "variants": null
+ },
+ {
+  "name": "bon_dancer_in_a_yukata_and_a_straw_hat",
+  "category": "night_villagers",
+  "width": 48,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "child_in_a_festival_yukata_holding_a_goldfish_bag",
+  "category": "night_villagers",
+  "width": 38,
+  "height": 57,
+  "variants": null
+ },
+ {
+  "name": "ninja_crouching_in_the_dark_with_a_short_sword",
+  "category": "night_villagers",
+  "width": 64,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "bandit_sneaking_off_with_a_stolen_sack",
+  "category": "night_villagers",
+  "width": 47,
+  "height": 56,
+  "variants": null
+ },
+ {
+  "name": "lantern_maker_painting_a_paper_lantern",
+  "category": "night_villagers",
+  "width": 62,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "ferryman_holding_a_lantern_on_a_long_pole",
+  "category": "night_villagers",
+  "width": 48,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "samurai_guard_on_night_patrol_with_a_spear_and_a_lantern",
+  "category": "night_villagers",
+  "width": 53,
+  "height": 68,
+  "variants": null
+ },
+ {
+  "name": "scared_merchant_running_with_his_sandals_in_his_hand",
+  "category": "night_villagers",
+  "width": 55,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "grandmother_carrying_a_sleeping_child_on_her_back",
+  "category": "night_villagers",
+  "width": 41,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "young_couple_sharing_a_paper_umbrella",
+  "category": "night_villagers",
+  "width": 61,
+  "height": 70,
+  "variants": null
+ },
+ {
+  "name": "traveller_warming_his_hands_at_a_small_fire",
+  "category": "night_villagers",
+  "width": 61,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "innkeeper_holding_a_lantern_at_the_door",
+  "category": "night_villagers",
+  "width": 47,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "rice_farmer_with_a_sickle_at_dusk",
+  "category": "night_villagers",
+  "width": 54,
+  "height": 60,
+  "variants": null
+ },
+ {
+  "name": "fireman_with_a_long_fire_hook",
+  "category": "night_villagers",
+  "width": 51,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "samurai_lady_guarding_the_house_with_a_naginata",
+  "category": "night_villagers",
+  "width": 53,
+  "height": 71,
+  "variants": null
+ },
+ {
+  "name": "boy_holding_out_a_cucumber_for_the_kappa",
+  "category": "night_villagers",
+  "width": 50,
+  "height": 55,
+  "variants": null
+ },
+ {
+  "name": "painter_drawing_yokai_on_a_long_paper_scroll",
+  "category": "night_villagers",
+  "width": 61,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "sake_seller_with_a_big_jug_on_his_back",
+  "category": "night_villagers",
+  "width": 51,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "girl_catching_fireflies_with_a_small_net",
+  "category": "night_villagers",
+  "width": 48,
+  "height": 57,
+  "variants": null
+ },
+ {
+  "name": "boy_hiding_behind_a_straw_basket",
+  "category": "night_villagers",
+  "width": 46,
+  "height": 49,
+  "variants": null
+ },
+ {
+  "name": "hunter_with_a_bow_and_a_fur_vest_at_night",
+  "category": "night_villagers",
+  "width": 54,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "old_man_sleeping_by_a_lantern_with_a_sake_cup",
+  "category": "night_villagers",
+  "width": 61,
+  "height": 53,
+  "variants": null
+ },
+ {
+  "name": "girl_in_a_summer_yukata_with_a_round_paper_fan",
+  "category": "night_villagers",
+  "width": 31,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "puppeteer_with_a_little_ghost_puppet_on_a_stick",
+  "category": "night_villagers",
+  "width": 61,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "samurai_lord_on_a_night_stroll_with_a_folding_fan",
+  "category": "night_villagers",
+  "width": 52,
+  "height": 66,
+  "variants": null
+ },
+ {
+  "name": "wide_old_thatched_farmhouse_with_closed_wooden_shutters",
+  "category": "buildings_and_gates",
+  "width": 73,
+  "height": 49,
+  "variants": null
+ },
+ {
+  "name": "wide_white_plaster_storehouse_with_a_black_tiled_roof",
+  "category": "buildings_and_gates",
+  "width": 65,
+  "height": 49,
+  "variants": null
+ },
+ {
+  "name": "wide_roofed_gateway_with_its_wooden_doors_shut",
+  "category": "buildings_and_gates",
+  "width": 74,
+  "height": 45,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_bon_festival_dance_tower_hung_with_lanterns",
+  "category": "festival",
+  "width": 69,
+  "height": 49,
+  "variants": null
+ },
+ {
+  "name": "wide_festival_food_stall_with_a_cloth_curtain",
+  "category": "festival",
+  "width": 72,
+  "height": 51,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_wooden_footbridge_over_a_dark_stream",
+  "category": "bridges_and_water",
+  "width": 74,
+  "height": 45,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_vermilion_arched_bridge",
+  "category": "bridges_and_water",
+  "width": 74,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "wide_fence_of_bundled_reeds",
+  "category": "fences_and_walls",
+  "width": 77,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "wide_old_stone_wall_with_ivy",
+  "category": "fences_and_walls",
+  "width": 77,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "wide_pond_with_water_lilies_and_reeds",
+  "category": "bridges_and_water",
+  "width": 79,
+  "height": 42,
+  "variants": null
+ },
+ {
+  "name": "wide_flooded_rice_paddy_with_young_green_shoots",
+  "category": "fields_and_nature",
+  "width": 78,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "wide_reed_marsh_with_cattails",
+  "category": "bridges_and_water",
+  "width": 75,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "wide_fallen_log_covered_in_moss_and_mushrooms",
+  "category": "fields_and_nature",
+  "width": 77,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "wide_heap_of_red_and_gold_autumn_leaves",
+  "category": "fields_and_nature",
+  "width": 70,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "wide_haystack_under_a_straw_cover",
+  "category": "fields_and_nature",
+  "width": 66,
+  "height": 52,
+  "variants": null
+ },
+ {
+  "name": "wide_wooden_ox_cart_with_big_wheels",
+  "category": "large_props",
+  "width": 73,
+  "height": 42,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_river_boat_with_a_lantern_at_the_bow",
+  "category": "bridges_and_water",
+  "width": 73,
+  "height": 39,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_drying_rack_hung_with_straw_raincoats",
+  "category": "large_props",
+  "width": 74,
+  "height": 45,
+  "variants": null
+ },
+ {
+  "name": "wide_string_of_red_paper_lanterns_between_two_posts",
+  "category": "festival",
+  "width": 72,
+  "height": 43,
+  "variants": null
+ },
+ {
+  "name": "wide_inn_front_with_a_blue_cloth_curtain",
+  "category": "buildings_and_gates",
+  "width": 78,
+  "height": 49,
+  "variants": null
+ },
+ {
+  "name": "wide_low_table_set_with_rows_of_lit_candles",
+  "category": "large_props",
+  "width": 70,
+  "height": 37,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_black_lacquered_palanquin",
+  "category": "large_props",
+  "width": 80,
+  "height": 44,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_futon_under_a_green_mosquito_net",
+  "category": "large_props",
+  "width": 79,
+  "height": 46,
+  "variants": null
+ },
+ {
+  "name": "wide_patch_of_green_kabocha_squash_on_the_vine",
+  "category": "fields_and_nature",
+  "width": 76,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "wide_rack_of_persimmons_drying_under_the_eaves",
+  "category": "large_props",
+  "width": 71,
+  "height": 47,
+  "variants": null
+ },
+ {
+  "name": "wide_wooden_waterwheel",
+  "category": "buildings_and_gates",
+  "width": 71,
+  "height": 51,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_misty_stream_with_a_small_waterfall",
+  "category": "bridges_and_water",
+  "width": 75,
+  "height": 48,
+  "variants": null
+ },
+ {
+  "name": "wide_bamboo_thicket_with_a_narrow_path",
+  "category": "fields_and_nature",
+  "width": 77,
+  "height": 47,
+  "variants": null
+ },
+ {
+  "name": "wide_moon_viewing_veranda_with_a_tray_of_rice_dumplings",
+  "category": "buildings_and_gates",
+  "width": 76,
+  "height": 46,
+  "variants": null
+ },
+ {
+  "name": "wide_woodpile_under_a_straw_roof",
+  "category": "large_props",
+  "width": 70,
+  "height": 44,
+  "variants": null
+ },
+ {
+  "name": "wide_tea_house_porch_with_a_red_bench",
+  "category": "buildings_and_gates",
+  "width": 69,
+  "height": 45,
+  "variants": "wood"
+ },
+ {
+  "name": "wide_charcoal_kiln_of_clay_and_stone",
+  "category": "buildings_and_gates",
+  "width": 73,
+  "height": 45,
+  "variants": null
+ },
+ {
+  "name": "wide_rope_bridge_of_wooden_planks",
+  "category": "bridges_and_water",
+  "width": 75,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "wide_garden_of_tall_pampas_grass",
+  "category": "fields_and_nature",
+  "width": 76,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "wide_old_well_house_with_a_wooden_roof",
+  "category": "buildings_and_gates",
+  "width": 56,
+  "height": 54,
+  "variants": null
+ },
+ {
+  "name": "tall_weeping_willow_tree_with_long_hanging_branches",
+  "category": "trees_and_plants",
+  "width": 50,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "tall_clump_of_green_bamboo",
+  "category": "trees_and_plants",
+  "width": 45,
+  "height": 91,
+  "variants": null
+ },
+ {
+  "name": "tall_leafless_old_tree_with_twisted_branches",
+  "category": "trees_and_plants",
+  "width": 50,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "tall_dark_japanese_cedar",
+  "category": "trees_and_plants",
+  "width": 52,
+  "height": 93,
+  "variants": null
+ },
+ {
+  "name": "tall_gnarled_black_pine",
+  "category": "trees_and_plants",
+  "width": 59,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "tall_hollow_old_tree_with_a_dark_hole_in_its_trunk",
+  "category": "trees_and_plants",
+  "width": 48,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_camphor_tree_with_a_thick_trunk",
+  "category": "trees_and_plants",
+  "width": 54,
+  "height": 95,
+  "variants": null
+ },
+ {
+  "name": "tall_paulownia_tree_with_big_leaves",
+  "category": "trees_and_plants",
+  "width": 47,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "tall_thicket_of_wild_bush_clover",
+  "category": "trees_and_plants",
+  "width": 46,
+  "height": 73,
+  "variants": null
+ },
+ {
+  "name": "tall_fire_watch_tower_of_wood_with_a_bell",
+  "category": "tall_structures",
+  "width": 42,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_wooden_pole_with_a_hanging_iron_lantern",
+  "category": "tall_structures",
+  "width": 41,
+  "height": 93,
+  "variants": null
+ },
+ {
+  "name": "tall_paper_floor_lantern_on_a_wooden_frame",
+  "category": "tall_structures",
+  "width": 41,
+  "height": 88,
+  "variants": "wood"
+ },
+ {
+  "name": "tall_scarecrow_with_a_one_eyed_paper_face",
+  "category": "tall_structures",
+  "width": 55,
+  "height": 86,
+  "variants": null
+ },
+ {
+  "name": "tall_well_frame_with_a_pulley_and_a_rope",
+  "category": "tall_structures",
+  "width": 52,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_stone_lantern_overgrown_with_ivy_and_ferns",
+  "category": "tall_structures",
+  "width": 48,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_lookout_platform_of_bamboo_with_a_ladder",
+  "category": "tall_structures",
+  "width": 47,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_bundle_of_bamboo_poles_leaning_on_a_rack",
+  "category": "tall_structures",
+  "width": 45,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_wooden_shelf_of_drying_gourds",
+  "category": "tall_structures",
+  "width": 49,
+  "height": 82,
+  "variants": null
+ },
+ {
+  "name": "tall_folding_screen_of_plain_gold_paper",
+  "category": "tall_structures",
+  "width": 51,
+  "height": 69,
+  "variants": null
+ },
+ {
+  "name": "tall_noren_curtain_hanging_from_a_wooden_frame",
+  "category": "tall_structures",
+  "width": 53,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "tall_rack_of_drying_fishing_nets",
+  "category": "tall_structures",
+  "width": 53,
+  "height": 78,
+  "variants": null
+ },
+ {
+  "name": "tall_wooden_ladder_against_a_beam",
+  "category": "tall_structures",
+  "width": 36,
+  "height": 86,
+  "variants": "wood"
+ },
+ {
+  "name": "tall_rack_of_hanging_daikon_radishes",
+  "category": "tall_structures",
+  "width": 50,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_stone_pillar_with_ivy",
+  "category": "tall_structures",
+  "width": 44,
+  "height": 95,
+  "variants": null
+ },
+ {
+  "name": "tall_reed_fence_panel",
+  "category": "tall_structures",
+  "width": 50,
+  "height": 78,
+  "variants": null
+ },
+ {
+  "name": "tall_carved_wooden_post_with_a_lantern_hook",
+  "category": "tall_structures",
+  "width": 38,
+  "height": 94,
+  "variants": null
+ },
+ {
+  "name": "tall_mulberry_tree_with_green_leaves",
+  "category": "trees_and_plants",
+  "width": 56,
+  "height": 97,
+  "variants": null
+ },
+ {
+  "name": "old_stone_well_with_a_rope_and_a_bucket",
+  "category": "village_props",
+  "width": 48,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "covered_well_with_a_wooden_lid",
+  "category": "village_props",
+  "width": 56,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "bonfire_of_stacked_logs",
+  "category": "village_props",
+  "width": 56,
+  "height": 64,
+  "variants": null
+ },
+ {
+  "name": "iron_fire_basket_on_three_legs",
+  "category": "village_props",
+  "width": 37,
+  "height": 61,
+  "variants": null
+ },
+ {
+  "name": "charcoal_brazier_with_a_grill",
+  "category": "village_props",
+  "width": 48,
+  "height": 43,
+  "variants": null
+ },
+ {
+  "name": "wooden_handcart_loaded_with_sacks",
+  "category": "village_props",
+  "width": 69,
+  "height": 57,
+  "variants": "wood"
+ },
+ {
+  "name": "heap_of_kabocha_squash_with_one_carved_face",
+  "category": "village_props",
+  "width": 59,
+  "height": 47,
+  "variants": null
+ },
+ {
+  "name": "basket_of_fresh_cucumbers",
+  "category": "village_props",
+  "width": 53,
+  "height": 46,
+  "variants": null
+ },
+ {
+  "name": "round_bamboo_tray_of_drying_mushrooms",
+  "category": "village_props",
+  "width": 61,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "pile_of_firewood_bundles_tied_with_vines",
+  "category": "village_props",
+  "width": 59,
+  "height": 52,
+  "variants": null
+ },
+ {
+  "name": "wooden_storage_chest_with_iron_corners",
+  "category": "village_props",
+  "width": 58,
+  "height": 47,
+  "variants": "wood"
+ },
+ {
+  "name": "low_wooden_table_with_a_sake_set",
+  "category": "village_props",
+  "width": 60,
+  "height": 48,
+  "variants": "wood"
+ },
+ {
+  "name": "paper_floor_lantern_with_a_square_frame",
+  "category": "village_props",
+  "width": 37,
+  "height": 55,
+  "variants": null
+ },
+ {
+  "name": "mossy_river_rock_by_the_water",
+  "category": "village_props",
+  "width": 62,
+  "height": 51,
+  "variants": null
+ },
+ {
+  "name": "hollow_tree_stump_with_orange_mushrooms",
+  "category": "village_props",
+  "width": 58,
+  "height": 54,
+  "variants": null
+ },
+ {
+  "name": "chopping_block_with_an_axe_in_it",
+  "category": "village_props",
+  "width": 53,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "wooden_laundry_pole_with_a_hanging_kimono",
+  "category": "village_props",
+  "width": 61,
+  "height": 59,
+  "variants": null
+ },
+ {
+  "name": "row_of_three_umbrellas_drying_on_the_ground",
+  "category": "village_props",
+  "width": 73,
+  "height": 48,
+  "variants": null
+ },
+ {
+  "name": "wooden_bird_cage_with_a_sparrow",
+  "category": "village_props",
+  "width": 49,
+  "height": 55,
+  "variants": "wood"
+ },
+ {
+  "name": "wooden_crate_of_live_eels",
+  "category": "village_props",
+  "width": 66,
+  "height": 49,
+  "variants": "wood"
+ },
+ {
+  "name": "stone_statue_of_a_sitting_tanuki",
+  "category": "village_props",
+  "width": 46,
+  "height": 58,
+  "variants": null
+ },
+ {
+  "name": "wooden_garden_bench_with_a_backrest",
+  "category": "village_props",
+  "width": 66,
+  "height": 46,
+  "variants": "wood"
+ },
+ {
+  "name": "pile_of_chestnuts_on_a_straw_mat",
+  "category": "village_props",
+  "width": 68,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "wooden_barrel_of_pickled_radish",
+  "category": "village_props",
+  "width": 46,
+  "height": 51,
+  "variants": null
+ },
+ {
+  "name": "big_clay_water_jar_with_a_lid",
+  "category": "village_props",
+  "width": 48,
+  "height": 55,
+  "variants": null
+ },
+ {
+  "name": "wooden_tub_of_water_with_a_ladle",
+  "category": "village_props",
+  "width": 58,
+  "height": 50,
+  "variants": "wood"
+ },
+ {
+  "name": "rack_of_dried_squid_on_a_string",
+  "category": "village_props",
+  "width": 62,
+  "height": 54,
+  "variants": null
+ },
+ {
+  "name": "stone_hand_basin_with_a_bamboo_spout",
+  "category": "village_props",
+  "width": 59,
+  "height": 65,
+  "variants": null
+ },
+ {
+  "name": "wooden_sake_cart_with_two_barrels",
+  "category": "village_props",
+  "width": 74,
+  "height": 57,
+  "variants": "wood"
+ },
+ {
+  "name": "straw_cushion_by_a_small_brazier",
+  "category": "village_props",
+  "width": 64,
+  "height": 45,
+  "variants": "fabric"
+ },
+ {
+  "name": "straw_basket_of_pampas_grass",
+  "category": "village_props",
+  "width": 59,
+  "height": 63,
+  "variants": null
+ },
+ {
+  "name": "bamboo_bench_with_a_straw_seat",
+  "category": "village_props",
+  "width": 65,
+  "height": 40,
+  "variants": "wood"
+ },
+ {
+  "name": "hanging_bell_of_iron_on_a_wooden_frame",
+  "category": "village_props",
+  "width": 53,
+  "height": 57,
+  "variants": null
+ },
+ {
+  "name": "wicker_basket_of_autumn_mushrooms",
+  "category": "village_props",
+  "width": 55,
+  "height": 51,
+  "variants": null
+ },
+ {
+  "name": "low_wooden_shelf_with_clay_jars",
+  "category": "village_props",
+  "width": 65,
+  "height": 56,
+  "variants": "wood"
+ },
+ {
+  "name": "straw_mat_with_drying_red_peppers",
+  "category": "village_props",
+  "width": 65,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "red_globe_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 24,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "white_globe_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 21,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "long_red_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 17,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "long_white_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 17,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "folding_paper_lantern_with_black_rings",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "small_yellow_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "tiny_red_paper_lantern_on_a_string",
+  "category": "lanterns_and_candles",
+  "width": 26,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "bon_festival_lantern_with_a_blue_floral_pattern",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "lantern_painted_with_an_orange_carp",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "lantern_painted_with_green_bamboo_leaves",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "folded_paper_helmet",
+  "category": "festival_toys_and_prizes",
+  "width": 33,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "square_paper_lantern_with_a_wooden_frame",
+  "category": "lanterns_and_candles",
+  "width": 26,
+  "height": 36,
+  "variants": "wood"
+ },
+ {
+  "name": "hexagonal_paper_lantern_with_red_tassels",
+  "category": "lanterns_and_candles",
+  "width": 23,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "hand_lantern_on_a_short_wooden_stick",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "lantern_hanging_from_a_bent_bamboo_stick",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "floating_paper_lantern_on_a_wooden_base",
+  "category": "lanterns_and_candles",
+  "width": 30,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "white_floating_lantern_with_a_candle",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "small_iron_lantern_with_paper_windows",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "copper_hanging_lantern",
+  "category": "lanterns_and_candles",
+  "width": 26,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "lantern_shaped_like_a_full_moon",
+  "category": "lanterns_and_candles",
+  "width": 28,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "lantern_shaped_like_a_pumpkin_squash",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "striped_red_and_white_paper_lantern",
+  "category": "lanterns_and_candles",
+  "width": 24,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "tall_thin_paper_lantern_on_a_stand",
+  "category": "lanterns_and_candles",
+  "width": 22,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "small_stone_lantern_for_a_garden_path",
+  "category": "lanterns_and_candles",
+  "width": 26,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "pair_of_red_paper_lanterns_tied_together",
+  "category": "lanterns_and_candles",
+  "width": 32,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "folded_lantern_without_a_candle",
+  "category": "lanterns_and_candles",
+  "width": 19,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "white_candle_in_a_brass_holder",
+  "category": "lanterns_and_candles",
+  "width": 24,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "tall_red_candle_on_an_iron_spike",
+  "category": "lanterns_and_candles",
+  "width": 15,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "short_thick_white_candle",
+  "category": "lanterns_and_candles",
+  "width": 21,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "candle_stub_in_a_clay_dish",
+  "category": "lanterns_and_candles",
+  "width": 26,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "pair_of_red_candles",
+  "category": "lanterns_and_candles",
+  "width": 27,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "candle_in_a_paper_wind_shade",
+  "category": "lanterns_and_candles",
+  "width": 25,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "candle_on_a_long_iron_stand",
+  "category": "lanterns_and_candles",
+  "width": 17,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "lacquered_candle_holder_with_a_white_candle",
+  "category": "lanterns_and_candles",
+  "width": 22,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "hand_candle_holder_with_a_ring_handle",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "tray_of_seven_small_candles",
+  "category": "lanterns_and_candles",
+  "width": 35,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "snuffed_candle_with_a_curl_of_wick",
+  "category": "lanterns_and_candles",
+  "width": 25,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "oil_lamp_in_a_clay_dish_with_a_wick",
+  "category": "lanterns_and_candles",
+  "width": 30,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "iron_oil_lamp_on_a_tripod",
+  "category": "lanterns_and_candles",
+  "width": 25,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "small_oil_jug_for_lamps",
+  "category": "lanterns_and_candles",
+  "width": 24,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "wooden_lamp_stand_with_a_paper_shade",
+  "category": "lanterns_and_candles",
+  "width": 25,
+  "height": 40,
+  "variants": "wood"
+ },
+ {
+  "name": "bamboo_torch_with_a_flame",
+  "category": "lanterns_and_candles",
+  "width": 16,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "torch_of_pine_wood_wrapped_in_straw",
+  "category": "lanterns_and_candles",
+  "width": 20,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "small_brazier_of_glowing_charcoal",
+  "category": "lanterns_and_candles",
+  "width": 29,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "burning_log_end",
+  "category": "lanterns_and_candles",
+  "width": 19,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "basket_of_pine_torch_sticks",
+  "category": "lanterns_and_candles",
+  "width": 35,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "lantern_lighting_stick_with_a_burning_tip",
+  "category": "lanterns_and_candles",
+  "width": 36,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "box_of_wooden_fire_sticks",
+  "category": "lanterns_and_candles",
+  "width": 37,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "bundle_of_candle_wicks",
+  "category": "lanterns_and_candles",
+  "width": 36,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "lump_of_white_candle_wax",
+  "category": "lanterns_and_candles",
+  "width": 27,
+  "height": 19,
+  "variants": null
+ },
+ {
+  "name": "fire_bucket_of_woven_bamboo",
+  "category": "lanterns_and_candles",
+  "width": 31,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "firefly_cage_of_bamboo",
+  "category": "insects_and_wind_chimes",
+  "width": 24,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "firefly_cage_of_red_lacquer",
+  "category": "insects_and_wind_chimes",
+  "width": 24,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "cluster_of_three_fireflies_on_a_reed",
+  "category": "insects_and_wind_chimes",
+  "width": 29,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "big_pale_moth_with_eye_spots",
+  "category": "insects_and_wind_chimes",
+  "width": 39,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "cricket_in_a_tiny_bamboo_cage",
+  "category": "insects_and_wind_chimes",
+  "width": 29,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "bell_cricket_cage_with_a_tassel",
+  "category": "insects_and_wind_chimes",
+  "width": 21,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "iron_wind_chime_with_a_paper_strip",
+  "category": "insects_and_wind_chimes",
+  "width": 15,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "red_clay_wind_chime",
+  "category": "insects_and_wind_chimes",
+  "width": 15,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "wind_chime_with_a_painted_goldfish_strip",
+  "category": "insects_and_wind_chimes",
+  "width": 15,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "round_paper_fan_with_a_blue_wave",
+  "category": "fans_and_umbrellas",
+  "width": 30,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "round_paper_fan_with_a_red_goldfish",
+  "category": "fans_and_umbrellas",
+  "width": 30,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "round_paper_fan_with_a_white_rabbit",
+  "category": "fans_and_umbrellas",
+  "width": 29,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "folding_fan_of_red_paper",
+  "category": "fans_and_umbrellas",
+  "width": 37,
+  "height": 28,
+  "variants": "fabric"
+ },
+ {
+  "name": "folding_fan_of_gold_paper",
+  "category": "fans_and_umbrellas",
+  "width": 39,
+  "height": 30,
+  "variants": "fabric"
+ },
+ {
+  "name": "black_folding_fan_with_silver_clouds",
+  "category": "fans_and_umbrellas",
+  "width": 41,
+  "height": 32,
+  "variants": "fabric"
+ },
+ {
+  "name": "fan_of_woven_palm_leaf",
+  "category": "fans_and_umbrellas",
+  "width": 30,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "paper_ghost_cut_out_on_a_stick",
+  "category": "fans_and_umbrellas",
+  "width": 22,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "large_red_festival_parasol_with_a_long_handle",
+  "category": "fans_and_umbrellas",
+  "width": 38,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "oiled_paper_umbrella_with_a_snake_eye_ring",
+  "category": "fans_and_umbrellas",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "dark_blue_umbrella_with_a_white_wave_pattern",
+  "category": "fans_and_umbrellas",
+  "width": 36,
+  "height": 34,
+  "variants": "fabric"
+ },
+ {
+  "name": "white_umbrella_with_falling_maple_leaves",
+  "category": "fans_and_umbrellas",
+  "width": 32,
+  "height": 32,
+  "variants": "fabric"
+ },
+ {
+  "name": "black_and_white_striped_parasol",
+  "category": "fans_and_umbrellas",
+  "width": 36,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "straw_rain_hat_with_a_wide_brim",
+  "category": "festival_clothing",
+  "width": 37,
+  "height": 22,
+  "variants": null
+ },
+ {
+  "name": "straw_cape_with_a_hood",
+  "category": "festival_clothing",
+  "width": 37,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "pair_of_lacquered_clogs_with_red_straps",
+  "category": "festival_clothing",
+  "width": 35,
+  "height": 26,
+  "variants": "wood"
+ },
+ {
+  "name": "pair_of_red_thong_sandals",
+  "category": "festival_clothing",
+  "width": 32,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "set_of_fire_warning_clappers_on_a_rope",
+  "category": "music_and_noise_makers",
+  "width": 34,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "hand_bell_with_a_wooden_handle",
+  "category": "music_and_noise_makers",
+  "width": 17,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "bronze_gong_on_a_stand",
+  "category": "music_and_noise_makers",
+  "width": 30,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "conch_shell_trumpet",
+  "category": "music_and_noise_makers",
+  "width": 32,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "festival_flute_with_red_cords",
+  "category": "music_and_noise_makers",
+  "width": 32,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "small_hand_drum_with_a_cord",
+  "category": "music_and_noise_makers",
+  "width": 27,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "pair_of_drumsticks",
+  "category": "music_and_noise_makers",
+  "width": 29,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "festival_hand_drum_on_a_stick",
+  "category": "music_and_noise_makers",
+  "width": 29,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "wooden_whistle_shaped_like_a_bird",
+  "category": "music_and_noise_makers",
+  "width": 35,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "pinwheel_of_red_and_white_paper",
+  "category": "festival_toys_and_prizes",
+  "width": 29,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "paper_scoop_for_catching_goldfish",
+  "category": "festival_toys_and_prizes",
+  "width": 31,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "toy_wooden_sword_with_a_red_handle",
+  "category": "festival_toys_and_prizes",
+  "width": 31,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "festival_hairpin_with_paper_flowers",
+  "category": "festival_clothing",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "red_ribbon_bow",
+  "category": "festival_clothing",
+  "width": 28,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "cord_tassel_of_purple_silk",
+  "category": "festival_clothing",
+  "width": 17,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "coin_purse_of_red_brocade",
+  "category": "festival_toys_and_prizes",
+  "width": 29,
+  "height": 31,
+  "variants": "fabric"
+ },
+ {
+  "name": "string_of_square_holed_coins",
+  "category": "festival_toys_and_prizes",
+  "width": 30,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "lacquered_box_of_festival_sweets",
+  "category": "festival_toys_and_prizes",
+  "width": 38,
+  "height": 32,
+  "variants": "wood"
+ },
+ {
+  "name": "bamboo_water_squirt_toy",
+  "category": "festival_toys_and_prizes",
+  "width": 35,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "spinning_top_of_painted_wood",
+  "category": "festival_toys_and_prizes",
+  "width": 25,
+  "height": 30,
+  "variants": "wood"
+ },
+ {
+  "name": "wooden_pull_toy_shaped_like_a_horse",
+  "category": "festival_toys_and_prizes",
+  "width": 34,
+  "height": 36,
+  "variants": "wood"
+ },
+ {
+  "name": "cloth_ball_with_a_stitched_pattern",
+  "category": "festival_toys_and_prizes",
+  "width": 29,
+  "height": 28,
+  "variants": "fabric"
+ },
+ {
+  "name": "folded_paper_frog",
+  "category": "festival_toys_and_prizes",
+  "width": 29,
+  "height": 21,
+  "variants": null
+ },
+ {
+  "name": "kappas_water_dish",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 19,
+  "variants": null
+ },
+ {
+  "name": "cucumber_with_a_bite_in_it",
+  "category": "yokai_lore_items",
+  "width": 29,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "cucumber_tied_with_a_red_string",
+  "category": "yokai_lore_items",
+  "width": 33,
+  "height": 22,
+  "variants": null
+ },
+ {
+  "name": "tengus_one_toothed_wooden_clog",
+  "category": "yokai_lore_items",
+  "width": 32,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "tengus_feather_fan_of_black_feathers",
+  "category": "yokai_lore_items",
+  "width": 28,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "tengus_hand_fan_of_a_big_maple_leaf",
+  "category": "yokai_lore_items",
+  "width": 27,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "black_crow_feather",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "white_fox_tail_tuft",
+  "category": "yokai_lore_items",
+  "width": 27,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "fox_fire_flame_of_pale_green",
+  "category": "yokai_lore_items",
+  "width": 19,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "red_lacquered_sake_cup",
+  "category": "treasures_and_jars",
+  "width": 29,
+  "height": 21,
+  "variants": null
+ },
+ {
+  "name": "foxs_straw_bundle_of_rice",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "deep_fried_tofu_pouch_on_a_plate",
+  "category": "yokai_lore_items",
+  "width": 33,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "bowl_of_fried_tofu",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "tanukis_leaf_with_a_twig",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "tanukis_sake_bottle_with_a_cord",
+  "category": "yokai_lore_items",
+  "width": 29,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "tanukis_straw_hat",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 22,
+  "variants": null
+ },
+ {
+  "name": "cats_red_collar_with_a_bell",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "cats_paper_ball_toy",
+  "category": "yokai_lore_items",
+  "width": 27,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "dish_of_lamp_oil_licked_clean",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 21,
+  "variants": null
+ },
+ {
+  "name": "fish_skeleton_on_a_plate",
+  "category": "yokai_lore_items",
+  "width": 34,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "dried_sardine_on_a_string",
+  "category": "yokai_lore_items",
+  "width": 9,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "long_black_hair_comb_of_tortoiseshell",
+  "category": "yokai_lore_items",
+  "width": 33,
+  "height": 23,
+  "variants": null
+ },
+ {
+  "name": "red_lacquered_hair_comb",
+  "category": "yokai_lore_items",
+  "width": 32,
+  "height": 21,
+  "variants": null
+ },
+ {
+  "name": "silver_hairpin_with_a_dangle",
+  "category": "yokai_lore_items",
+  "width": 34,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "long_white_kimono_sleeve",
+  "category": "yokai_lore_items",
+  "width": 26,
+  "height": 37,
+  "variants": "fabric"
+ },
+ {
+  "name": "snow_womans_frosted_fan",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "frozen_icicle_branch",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "snow_rabbit_made_of_snow_with_leaf_ears",
+  "category": "yokai_lore_items",
+  "width": 34,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "spiders_silk_web_on_a_twig",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "spider_hanging_from_a_silk_thread",
+  "category": "yokai_lore_items",
+  "width": 20,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "sickle_with_a_red_handle",
+  "category": "yokai_lore_items",
+  "width": 35,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "weasels_tuft_of_brown_fur",
+  "category": "yokai_lore_items",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "tree_spirits_acorn_cap",
+  "category": "yokai_lore_items",
+  "width": 24,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "moss_covered_pebble_with_two_eyes",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "wooden_clog_with_a_long_red_tongue",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "foxs_wedding_umbrella_of_red_paper",
+  "category": "yokai_lore_items",
+  "width": 37,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "lantern_with_a_painted_ghost_face",
+  "category": "yokai_lore_items",
+  "width": 22,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "tanuki_shaped_iron_teapot",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "teacup_with_a_tiny_frog_inside",
+  "category": "yokai_lore_items",
+  "width": 29,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "sake_cup_with_a_moon_reflection",
+  "category": "yokai_lore_items",
+  "width": 27,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "straw_broom_leaning_on_a_post",
+  "category": "yokai_lore_items",
+  "width": 26,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "clay_pot_with_a_lid_tied_with_rope",
+  "category": "yokai_lore_items",
+  "width": 30,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "long_wooden_ladle",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "funayureis_wooden_bucket",
+  "category": "yokai_lore_items",
+  "width": 23,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "sea_spirits_scale",
+  "category": "yokai_lore_items",
+  "width": 23,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "fish_shaped_weather_vane",
+  "category": "yokai_lore_items",
+  "width": 32,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "bean_washing_basket",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "scoop_of_red_azuki_beans",
+  "category": "yokai_lore_items",
+  "width": 36,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "sack_of_red_beans",
+  "category": "yokai_lore_items",
+  "width": 31,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "ghost_story_picture_scroll",
+  "category": "scrolls_and_figures",
+  "width": 26,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "scroll_painted_with_a_dragon",
+  "category": "scrolls_and_figures",
+  "width": 26,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "scroll_painted_with_a_white_fox",
+  "category": "scrolls_and_figures",
+  "width": 27,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "scroll_painted_with_a_moon_and_bats",
+  "category": "scrolls_and_figures",
+  "width": 26,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "scroll_painted_with_a_kappa",
+  "category": "scrolls_and_figures",
+  "width": 27,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "folded_paper_ghost_doll",
+  "category": "scrolls_and_figures",
+  "width": 23,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "doll_with_long_black_hair_in_a_red_kimono",
+  "category": "scrolls_and_figures",
+  "width": 23,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "hanging_scroll_of_a_waterfall",
+  "category": "scrolls_and_figures",
+  "width": 28,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "carved_wooden_tanuki_statue",
+  "category": "scrolls_and_figures",
+  "width": 28,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "ceramic_cat_with_a_raised_paw",
+  "category": "scrolls_and_figures",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "ceramic_rabbit_holding_a_rice_cake_mallet",
+  "category": "scrolls_and_figures",
+  "width": 31,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "clay_owl_figure",
+  "category": "scrolls_and_figures",
+  "width": 27,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "carved_wooden_snake",
+  "category": "scrolls_and_figures",
+  "width": 26,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "wooden_carving_of_a_frog",
+  "category": "scrolls_and_figures",
+  "width": 31,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "lucky_toad_figure_on_coins",
+  "category": "scrolls_and_figures",
+  "width": 35,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "old_katana_with_a_frayed_hilt_wrap",
+  "category": "old_weapons",
+  "width": 44,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "rusty_spear_tip",
+  "category": "old_weapons",
+  "width": 33,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "heavy_iron_club_with_studs",
+  "category": "old_weapons",
+  "width": 36,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "bundle_of_dried_herbs_tied_with_string",
+  "category": "treasures_and_jars",
+  "width": 27,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "bunch_of_dried_mugwort",
+  "category": "treasures_and_jars",
+  "width": 30,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "jar_of_plum_wine_with_floating_plums",
+  "category": "treasures_and_jars",
+  "width": 25,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "clay_jar_sealed_with_paper",
+  "category": "treasures_and_jars",
+  "width": 29,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "jar_of_sake_with_a_straw_cover",
+  "category": "treasures_and_jars",
+  "width": 30,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "small_wooden_box_tied_with_red_cord",
+  "category": "treasures_and_jars",
+  "width": 32,
+  "height": 28,
+  "variants": "wood"
+ },
+ {
+  "name": "lacquered_box_with_a_gold_crane",
+  "category": "treasures_and_jars",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "treasure_chest_of_black_lacquer",
+  "category": "treasures_and_jars",
+  "width": 34,
+  "height": 28,
+  "variants": "wood"
+ },
+ {
+  "name": "pile_of_gold_oval_coins",
+  "category": "treasures_and_jars",
+  "width": 31,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "gold_coin_with_a_square_hole",
+  "category": "treasures_and_jars",
+  "width": 25,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "silver_ingot_shaped_like_a_boat",
+  "category": "treasures_and_jars",
+  "width": 29,
+  "height": 22,
+  "variants": null
+ },
+ {
+  "name": "red_silk_pouch_tied_with_cord",
+  "category": "treasures_and_jars",
+  "width": 28,
+  "height": 31,
+  "variants": "fabric"
+ },
+ {
+  "name": "smooth_river_stone_with_a_white_stripe",
+  "category": "treasures_and_jars",
+  "width": 30,
+  "height": 23,
+  "variants": null
+ },
+ {
+  "name": "white_snake_skin",
+  "category": "curios",
+  "width": 32,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "kappas_spare_turtle_shell",
+  "category": "curios",
+  "width": 32,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "shark_tooth",
+  "category": "curios",
+  "width": 20,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "crab_claw",
+  "category": "curios",
+  "width": 31,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "large_seashell",
+  "category": "curios",
+  "width": 30,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "starfish",
+  "category": "curios",
+  "width": 31,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "hollow_gourd_bottle",
+  "category": "curios",
+  "width": 27,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "bottle_gourd_painted_red",
+  "category": "curios",
+  "width": 24,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "yokai_footprint_in_mud",
+  "category": "yokai_traces",
+  "width": 28,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "set_of_three_claw_marks_on_a_board",
+  "category": "yokai_traces",
+  "width": 27,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "ghostly_white_hand_print_on_paper",
+  "category": "yokai_traces",
+  "width": 26,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "black_cat_arching_its_back",
+  "category": "night_animals",
+  "width": 35,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "crow_perched_on_a_stick",
+  "category": "night_animals",
+  "width": 30,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "white_snake_coiled",
+  "category": "night_animals",
+  "width": 27,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "bat_hanging_upside_down",
+  "category": "night_animals",
+  "width": 20,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "horned_eagle_owl_on_a_branch",
+  "category": "night_animals",
+  "width": 31,
+  "height": 42,
+  "variants": null
+ },
+ {
+  "name": "green_frog_on_a_lily_pad",
+  "category": "night_animals",
+  "width": 34,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "rice_pot_spirit_with_a_lid_hat_and_two_little_feet",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "clay_teapot_spirit_with_a_wide_grin",
+  "category": "tsukumogami",
+  "width": 37,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "teacup_spirit_with_one_big_eye",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "sake_bottle_spirit_with_rosy_cheeks",
+  "category": "tsukumogami",
+  "width": 25,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "sake_cup_spirit_with_stubby_legs",
+  "category": "tsukumogami",
+  "width": 21,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "rice_bowl_spirit_with_chopsticks_for_arms",
+  "category": "tsukumogami",
+  "width": 37,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "soup_bowl_spirit_with_a_round_lid",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "wooden_ladle_spirit_hopping_on_its_handle",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "rice_paddle_spirit_with_a_wide_face",
+  "category": "tsukumogami",
+  "width": 18,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "tobacco_pipe_spirit_with_a_brass_nose",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "pair_of_chopsticks_spirits_walking_together",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "mortar_spirit_with_a_pestle_club",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "cutting_board_spirit_with_knife_marks_for_a_mouth",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "steamer_basket_spirit_with_round_open_eyes",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "lunch_box_spirit_with_three_stacked_layers",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "lacquered_tray_spirit_with_tiny_arms",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 22,
+  "variants": null
+ },
+ {
+  "name": "grater_spirit_with_sharp_copper_teeth",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "clay_jar_spirit_with_a_paper_seal_on_its_mouth",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "pickle_barrel_spirit_with_a_stone_hat",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "miso_barrel_spirit_with_a_rope_belt",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "water_jar_spirit_with_a_ladle_tongue",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "wooden_bucket_spirit_with_rope_arms",
+  "category": "tsukumogami",
+  "width": 40,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "bamboo_whisk_spirit_with_wild_bristle_hair",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "tea_caddy_spirit_with_a_lid_hat",
+  "category": "tsukumogami",
+  "width": 25,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "charcoal_brazier_spirit_with_coal_black_eyes",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "cricket_cage_spirit_with_bamboo_bars_for_teeth",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "candle_stand_spirit_with_a_dripping_wax_beard",
+  "category": "tsukumogami",
+  "width": 22,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "oil_lamp_spirit_with_a_wick_topknot",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "hand_lantern_spirit_on_a_hopping_stick",
+  "category": "tsukumogami",
+  "width": 22,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "floor_lantern_spirit_with_a_square_paper_face",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "bamboo_hat_rack_spirit",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "red_parasol_spirit_spinning_on_its_tip",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "straw_raincoat_spirit_with_straw_arms",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "straw_hat_spirit_with_a_face_under_the_brim",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "wooden_carrying_frame_spirit_walking_on_its_straps",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "wooden_clog_spirit_with_a_long_tongue",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "sock_spirit_with_split_toe_ears",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "cotton_towel_spirit_floating_in_the_air",
+  "category": "tsukumogami",
+  "width": 41,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "kimono_spirit_with_empty_sleeves",
+  "category": "tsukumogami",
+  "width": 40,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "sash_spirit_coiling_like_a_snake",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "futon_spirit_with_a_pillow_for_a_face",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "floor_cushion_spirit_with_a_stitched_mouth",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "mosquito_net_spirit_drifting_like_a_ghost",
+  "category": "tsukumogami",
+  "width": 40,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "folding_screen_spirit_with_painted_eyes",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "sliding_paper_door_spirit_with_eyes_in_the_paper",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "straw_broom_spirit_with_straw_hair",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "feather_duster_spirit_with_a_feather_crest",
+  "category": "tsukumogami",
+  "width": 26,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "dustpan_spirit_with_a_wide_mouth",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "back_scratcher_spirit_with_a_claw_hand",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "wooden_comb_spirit_with_a_toothy_grin",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "hairpin_spirit_with_a_dangling_silk_tassel",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "fan_spirit_with_a_painted_face",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "folding_fan_spirit_flapping_like_a_bird",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "round_paper_fan_spirit_with_a_big_mouth",
+  "category": "tsukumogami",
+  "width": 26,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "wind_chime_spirit_ringing_its_tongue",
+  "category": "tsukumogami",
+  "width": 18,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "hand_bell_spirit_with_a_clapper_tongue",
+  "category": "tsukumogami",
+  "width": 20,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "hourglass_drum_spirit_with_cord_arms",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "flute_spirit_with_holes_for_eyes",
+  "category": "tsukumogami",
+  "width": 14,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "shamisen_spirit_with_three_strings_for_hair",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "gong_spirit_with_a_round_angry_face",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "clapper_spirit_pair_snapping_like_jaws",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "spinning_top_spirit_wobbling_on_its_point",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "cloth_ball_spirit_with_a_stitched_face",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "straw_doll_spirit_walking_stiffly",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "wooden_doll_spirit_with_a_painted_smile",
+  "category": "tsukumogami",
+  "width": 19,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "paper_kite_spirit_with_a_long_tail",
+  "category": "tsukumogami",
+  "width": 37,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "straw_horse_toy_spirit",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "pinwheel_spirit_with_a_spinning_face",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "goldfish_bag_spirit_with_a_goldfish_inside",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "toy_drum_spirit_with_two_swinging_cords",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "abacus_spirit_with_counting_rods_for_teeth",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "ink_stone_spirit_with_an_ink_puddle_mouth",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "writing_brush_spirit_with_a_black_tuft",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 40,
+  "variants": null
+ },
+ {
+  "name": "scroll_spirit_unrolling_its_long_tongue",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "book_spirit_with_blank_flapping_pages",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "seal_stamp_spirit_with_a_square_face",
+  "category": "tsukumogami",
+  "width": 21,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "coin_purse_spirit_with_a_coin_tongue",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "treasure_box_spirit_with_a_gold_tooth_grin",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "wooden_key_spirit_with_a_keyhole_eye",
+  "category": "tsukumogami",
+  "width": 18,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "padlock_spirit_with_a_shackle_smile",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "sword_guard_spirit_with_a_round_face",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "katana_spirit_floating_out_of_its_scabbard",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "spear_spirit_with_a_red_tassel_beard",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "bow_spirit_with_a_string_mouth",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 42,
+  "variants": null
+ },
+ {
+  "name": "arrow_quiver_spirit_with_feather_hair",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "helmet_spirit_with_crescent_horns",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "armour_box_spirit_walking_on_short_legs",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "wooden_shield_spirit_with_knot_eyes",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "axe_spirit_with_a_split_log_in_its_mouth",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "saw_spirit_with_a_jagged_grin",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "hammer_spirit_with_a_round_iron_face",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "sickle_spirit_with_a_curved_grin",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "hoe_spirit_hopping_on_its_handle",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "fishing_rod_spirit_with_a_hook_nose",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "fishing_net_spirit_with_float_eyes",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "boat_oar_spirit_paddling_the_air",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "rope_coil_spirit_with_a_knot_nose",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "bundle_of_firewood_spirit_with_twig_arms",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "straw_rice_bale_spirit_with_rope_belt",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "clothing_chest_spirit_with_drawer_eyes",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "low_shelf_spirit_with_jars_for_eyes",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "tatami_mat_spirit_rolling_along",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "roof_tile_spirit_with_a_curled_lip",
+  "category": "tsukumogami",
+  "width": 25,
+  "height": 24,
+  "variants": null
+ },
+ {
+  "name": "well_bucket_spirit_climbing_its_rope",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "fence_post_spirit_with_a_knot_eye",
+  "category": "tsukumogami",
+  "width": 18,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "ladder_spirit_walking_on_its_rungs",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "cart_wheel_spirit_rolling_with_a_face",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "scarecrow_spirit_hopping_on_one_pole",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "straw_basket_spirit_with_a_woven_grin",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "straw_boot_spirit_stomping_through_snow",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "sieve_spirit_with_many_tiny_holes_for_eyes",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "winnowing_basket_spirit_with_a_wide_mouth",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "wash_tub_spirit_with_water_splashing",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "big_iron_pot_spirit_with_ladle_arms",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "kettle_hook_spirit_hanging_by_its_claw",
+  "category": "tsukumogami",
+  "width": 15,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "hearth_spirit_with_fire_tongs_for_arms",
+  "category": "tsukumogami",
+  "width": 38,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "pair_of_fire_tongs_spirit_snapping",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "bellows_spirit_puffing_its_cheeks",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "anvil_spirit_with_a_flat_stern_face",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "flower_vase_spirit_with_a_single_branch",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "go_board_spirit_with_stone_eyes",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "pair_of_dice_spirits_with_dot_eyes",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 21,
+  "variants": null
+ },
+ {
+  "name": "battledore_paddle_spirit_with_a_painted_face",
+  "category": "tsukumogami",
+  "width": 20,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "shuttlecock_spirit_with_feather_hair",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "kendama_spirit_with_a_red_ball_on_its_nose",
+  "category": "tsukumogami",
+  "width": 21,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "big_taiko_drum_spirit_with_drumstick_arms",
+  "category": "tsukumogami",
+  "width": 37,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "koto_harp_spirit_with_thirteen_strings",
+  "category": "tsukumogami",
+  "width": 39,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "war_conch_spirit_blowing_itself",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "war_fan_spirit_with_a_moon_design",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "haori_jacket_spirit_with_empty_sleeves",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "hakama_trouser_spirit_walking_on_its_own",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "hood_spirit_with_two_eyes_in_the_dark",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "travel_cape_spirit_flapping_in_the_wind",
+  "category": "tsukumogami",
+  "width": 37,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "walking_staff_spirit_with_a_knob_nose",
+  "category": "tsukumogami",
+  "width": 11,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "carpenters_plane_spirit_with_a_blade_grin",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "chisel_spirit_with_a_sharp_chin",
+  "category": "tsukumogami",
+  "width": 11,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "awl_spirit_with_a_pointy_nose",
+  "category": "tsukumogami",
+  "width": 10,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "carpenters_square_spirit_bent_like_an_elbow",
+  "category": "tsukumogami",
+  "width": 26,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "ink_line_reel_spirit_with_a_long_tongue",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 27,
+  "variants": null
+ },
+ {
+  "name": "flail_spirit_swinging_its_arm",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "millstone_spirit_with_a_round_heavy_face",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "spinning_wheel_spirit_with_spokes_for_hair",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "loom_spirit_with_threads_for_a_beard",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "needle_and_thread_spirit_sewing_the_air",
+  "category": "tsukumogami",
+  "width": 26,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "pair_of_scissors_spirit_opening_its_jaws",
+  "category": "tsukumogami",
+  "width": 22,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "thimble_spirit_with_a_dimpled_face",
+  "category": "tsukumogami",
+  "width": 20,
+  "height": 26,
+  "variants": null
+ },
+ {
+  "name": "sewing_box_spirit_with_pins_for_hair",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "medicine_box_spirit_with_tiny_drawers",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "herb_mortar_spirit_with_a_green_tongue",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "paperweight_spirit_with_a_frog_shape",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "money_box_spirit_with_a_slot_mouth",
+  "category": "tsukumogami",
+  "width": 28,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "palanquin_spirit_with_curtain_eyes",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "stone_basin_spirit_with_a_ladle_tongue",
+  "category": "tsukumogami",
+  "width": 34,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "kusarigama_spirit_with_a_chain_tail",
+  "category": "tsukumogami",
+  "width": 30,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "naginata_spirit_with_a_curved_blade_nose",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 41,
+  "variants": null
+ },
+ {
+  "name": "throwing_star_spirit_spinning",
+  "category": "tsukumogami",
+  "width": 32,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "smoke_bomb_spirit_with_a_fuse_topknot",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "rope_ladder_spirit_dangling",
+  "category": "tsukumogami",
+  "width": 21,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "straw_target_spirit_with_an_arrow_in_it",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "bow_case_spirit_with_strap_arms",
+  "category": "tsukumogami",
+  "width": 26,
+  "height": 36,
+  "variants": null
+ },
+ {
+  "name": "saddle_spirit_with_stirrup_feet",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "horse_bit_spirit_with_a_jingling_grin",
+  "category": "tsukumogami",
+  "width": 38,
+  "height": 16,
+  "variants": null
+ },
+ {
+  "name": "lantern_hook_spirit_curled_like_a_question_mark",
+  "category": "tsukumogami",
+  "width": 25,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "noren_curtain_spirit_with_split_cloth_legs",
+  "category": "tsukumogami",
+  "width": 33,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "bamboo_blind_spirit_rolling_up_its_face",
+  "category": "tsukumogami",
+  "width": 29,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "wooden_gate_bar_spirit_sliding_sideways",
+  "category": "tsukumogami",
+  "width": 40,
+  "height": 19,
+  "variants": null
+ },
+ {
+  "name": "sandal_shelf_spirit_with_sandals_for_teeth",
+  "category": "tsukumogami",
+  "width": 31,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "umbrella_rack_spirit_with_umbrellas_for_arms",
+  "category": "tsukumogami",
+  "width": 23,
+  "height": 38,
+  "variants": null
+ },
+ {
+  "name": "rice_cake_mallet_spirit_pounding",
+  "category": "food_spirits",
+  "width": 24,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "rice_cake_mortar_spirit_with_a_sticky_mouth",
+  "category": "food_spirits",
+  "width": 30,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "soy_sauce_jug_spirit_with_a_cork_nose",
+  "category": "food_spirits",
+  "width": 24,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "salt_jar_spirit_sprinkling_salt",
+  "category": "food_spirits",
+  "width": 29,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "sugar_candy_stick_spirit_with_a_swirl_face",
+  "category": "food_spirits",
+  "width": 20,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "dumpling_skewer_spirit_with_three_dumpling_faces",
+  "category": "food_spirits",
+  "width": 16,
+  "height": 37,
+  "variants": null
+ },
+ {
+  "name": "rice_ball_spirit_with_a_seaweed_belt",
+  "category": "food_spirits",
+  "width": 27,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "fried_tofu_spirit_with_a_fox_ear_shape",
+  "category": "food_spirits",
+  "width": 30,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "radish_spirit_with_leafy_hair",
+  "category": "food_spirits",
+  "width": 23,
+  "height": 39,
+  "variants": null
+ },
+ {
+  "name": "squash_spirit_with_a_carved_grin",
+  "category": "food_spirits",
+  "width": 33,
+  "height": 28,
+  "variants": null
+ },
+ {
+  "name": "persimmon_spirit_with_a_leaf_cap",
+  "category": "food_spirits",
+  "width": 29,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "chestnut_spirit_with_a_spiky_burr_hat",
+  "category": "food_spirits",
+  "width": 32,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "mushroom_spirit_with_a_spotted_cap",
+  "category": "food_spirits",
+  "width": 27,
+  "height": 31,
+  "variants": null
+ },
+ {
+  "name": "bamboo_shoot_spirit_peeking_from_its_husk",
+  "category": "food_spirits",
+  "width": 25,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "eggplant_spirit_with_a_purple_belly",
+  "category": "food_spirits",
+  "width": 20,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "cucumber_spirit_running_away",
+  "category": "food_spirits",
+  "width": 26,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "sweet_potato_spirit_with_a_roasted_brown_skin",
+  "category": "food_spirits",
+  "width": 23,
+  "height": 33,
+  "variants": null
+ },
+ {
+  "name": "grilled_fish_spirit_on_its_own_skewer",
+  "category": "food_spirits",
+  "width": 34,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "squid_spirit_drying_on_a_string",
+  "category": "food_spirits",
+  "width": 18,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "octopus_pot_spirit_with_a_tentacle_hand",
+  "category": "food_spirits",
+  "width": 32,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "clam_shell_spirit_with_a_pearl_tongue",
+  "category": "food_spirits",
+  "width": 29,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "sea_urchin_spirit_with_needle_hair",
+  "category": "food_spirits",
+  "width": 32,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "crab_trap_spirit_with_a_crab_inside",
+  "category": "tsukumogami",
+  "width": 36,
+  "height": 29,
+  "variants": null
+ },
+ {
+  "name": "fishing_float_spirit_bobbing",
+  "category": "tsukumogami",
+  "width": 24,
+  "height": 32,
+  "variants": null
+ },
+ {
+  "name": "carp_streamer_spirit_swimming_in_the_air",
+  "category": "tsukumogami",
+  "width": 35,
+  "height": 25,
+  "variants": null
+ },
+ {
+  "name": "floating_lantern_boat_spirit",
+  "category": "tsukumogami",
+  "width": 38,
+  "height": 30,
+  "variants": null
+ },
+ {
+  "name": "snowman_spirit_made_of_two_snowballs",
+  "category": "tsukumogami",
+  "width": 27,
+  "height": 34,
+  "variants": null
+ },
+ {
+  "name": "snow_lantern_spirit_with_an_icicle_beard",
+  "category": "tsukumogami",
+  "width": 25,
+  "height": 35,
+  "variants": null
+ },
+ {
+  "name": "tall_weeping_willow_tree_with_yellow_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 50,
+  "height": 87,
+  "variants": null
+ },
+ {
+  "name": "tall_weeping_willow_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 50,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "tall_weeping_cherry_tree_in_pale_pink_blossom",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_mountain_ash_tree_with_red_berries_in_autumn",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "tall_persimmon_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 84,
+  "variants": null
+ },
+ {
+  "name": "tall_japanese_maple_tree_with_crimson_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 56,
+  "height": 87,
+  "variants": null
+ },
+ {
+  "name": "tall_japanese_maple_tree_with_orange_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 56,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_japanese_maple_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 50,
+  "height": 85,
+  "variants": null
+ },
+ {
+  "name": "tall_linden_tree_with_yellow_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 54,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_ginkgo_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_apricot_tree_in_pale_pink_blossom",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 87,
+  "variants": null
+ },
+ {
+  "name": "tall_pear_tree_in_white_spring_blossom",
+  "category": "seasonal_trees",
+  "width": 55,
+  "height": 87,
+  "variants": null
+ },
+ {
+  "name": "tall_gnarled_plum_tree_in_white_and_pink_blossom",
+  "category": "seasonal_trees",
+  "width": 54,
+  "height": 89,
+  "variants": null
+ },
+ {
+  "name": "tall_black_pine_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 56,
+  "height": 88,
+  "variants": null
+ },
+ {
+  "name": "tall_japanese_cedar_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 93,
+  "variants": null
+ },
+ {
+  "name": "tall_clump_of_bamboo_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 90,
+  "variants": null
+ },
+ {
+  "name": "tall_paulownia_tree_with_brown_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 92,
+  "variants": null
+ },
+ {
+  "name": "tall_zelkova_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 54,
+  "height": 98,
+  "variants": null
+ },
+ {
+  "name": "tall_oak_tree_with_brown_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 95,
+  "variants": null
+ },
+ {
+  "name": "tall_birch_tree_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 95,
+  "variants": null
+ },
+ {
+  "name": "tall_horse_chestnut_tree_with_orange_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 94,
+  "variants": null
+ },
+ {
+  "name": "tall_mountain_cherry_tree_with_pink_blossom_and_red_young_leaves",
+  "category": "seasonal_trees",
+  "width": 54,
+  "height": 97,
+  "variants": null
+ },
+ {
+  "name": "tall_pampas_grass_clump_in_golden_autumn",
+  "category": "seasonal_trees",
+  "width": 49,
+  "height": 95,
+  "variants": null
+ },
+ {
+  "name": "tall_pampas_grass_clump_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 99,
+  "variants": null
+ },
+ {
+  "name": "tall_gnarled_willow_stump_covered_in_snow",
+  "category": "seasonal_trees",
+  "width": 53,
+  "height": 97,
+  "variants": null
+ },
+ {
+  "name": "tall_sumac_tree_with_scarlet_autumn_leaves",
+  "category": "seasonal_trees",
+  "width": 52,
+  "height": 98,
+  "variants": null
+ },
+ {
+  "name": "tall_magnolia_tree_in_pale_pink_blossom",
+  "category": "seasonal_trees",
+  "width": 55,
+  "height": 97,
+  "variants": null
+ }
+]

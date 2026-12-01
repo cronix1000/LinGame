@@ -1,0 +1,222 @@
+{
+ "cell": 80,
+ "columns": 8,
+ "sprites": {
+  "bamboo_bench_with_a_straw_seat": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "basket_of_fresh_cucumbers": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "big_clay_water_jar_with_a_lid": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bonfire_of_stacked_logs": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "charcoal_brazier_with_a_grill": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "chopping_block_with_an_axe_in_it": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "covered_well_with_a_wooden_lid": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "hanging_bell_of_iron_on_a_wooden_frame": {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "heap_of_kabocha_squash_with_one_carved_face": {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hollow_tree_stump_with_orange_mushrooms": {
+   "x": 80,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "iron_fire_basket_on_three_legs": {
+   "x": 160,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_shelf_with_clay_jars": {
+   "x": 240,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "low_wooden_table_with_a_sake_set": {
+   "x": 320,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "mossy_river_rock_by_the_water": {
+   "x": 400,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "old_stone_well_with_a_rope_and_a_bucket": {
+   "x": 480,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "paper_floor_lantern_with_a_square_frame": {
+   "x": 560,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "pile_of_chestnuts_on_a_straw_mat": {
+   "x": 0,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "pile_of_firewood_bundles_tied_with_vines": {
+   "x": 80,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "rack_of_dried_squid_on_a_string": {
+   "x": 160,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "round_bamboo_tray_of_drying_mushrooms": {
+   "x": 240,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "row_of_three_umbrellas_drying_on_the_ground": {
+   "x": 320,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "stone_hand_basin_with_a_bamboo_spout": {
+   "x": 400,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "stone_statue_of_a_sitting_tanuki": {
+   "x": 480,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_basket_of_pampas_grass": {
+   "x": 560,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "straw_cushion_by_a_small_brazier": {
+   "x": 0,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "straw_mat_with_drying_red_peppers": {
+   "x": 80,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wicker_basket_of_autumn_mushrooms": {
+   "x": 160,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_barrel_of_pickled_radish": {
+   "x": 240,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_bird_cage_with_a_sparrow": {
+   "x": 320,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_crate_of_live_eels": {
+   "x": 400,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_garden_bench_with_a_backrest": {
+   "x": 480,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_handcart_loaded_with_sacks": {
+   "x": 560,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_laundry_pole_with_a_hanging_kimono": {
+   "x": 0,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_sake_cart_with_two_barrels": {
+   "x": 80,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_storage_chest_with_iron_corners": {
+   "x": 160,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "wooden_tub_of_water_with_a_ladle": {
+   "x": 240,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

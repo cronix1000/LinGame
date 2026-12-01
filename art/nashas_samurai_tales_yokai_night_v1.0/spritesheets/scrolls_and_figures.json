@@ -1,0 +1,96 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "carved_wooden_snake": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "carved_wooden_tanuki_statue": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "ceramic_cat_with_a_raised_paw": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "ceramic_rabbit_holding_a_rice_cake_mallet": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "clay_owl_figure": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "doll_with_long_black_hair_in_a_red_kimono": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folded_paper_ghost_doll": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "ghost_story_picture_scroll": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "hanging_scroll_of_a_waterfall": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "lucky_toad_figure_on_coins": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "scroll_painted_with_a_dragon": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "scroll_painted_with_a_kappa": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "scroll_painted_with_a_moon_and_bats": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "scroll_painted_with_a_white_fox": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_carving_of_a_frog": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

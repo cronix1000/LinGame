@@ -1,0 +1,60 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bronze_gong_on_a_stand": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "conch_shell_trumpet": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "festival_flute_with_red_cords": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "festival_hand_drum_on_a_stick": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "hand_bell_with_a_wooden_handle": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_drumsticks": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "set_of_fire_warning_clappers_on_a_rope": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "small_hand_drum_with_a_cord": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_whistle_shaped_like_a_bird": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

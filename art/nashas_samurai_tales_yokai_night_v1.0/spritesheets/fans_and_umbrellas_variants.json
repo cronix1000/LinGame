@@ -1,0 +1,318 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "black_folding_fan_with_silver_clouds__blue": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "black_folding_fan_with_silver_clouds__brown": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "black_folding_fan_with_silver_clouds__green": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "black_folding_fan_with_silver_clouds__navy": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dark_blue_umbrella_with_a_white_wave_pattern__beige": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dark_blue_umbrella_with_a_white_wave_pattern__brown": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dark_blue_umbrella_with_a_white_wave_pattern__green": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dark_blue_umbrella_with_a_white_wave_pattern__red": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__baby_blue": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__beige": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__blue": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__brown": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__burgundy": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__dusty_pink": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__green": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__lavender": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__mint": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__mustard": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__navy": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__olive": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__pink": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__purple": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__red": {
+   "x": 288,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__teal": {
+   "x": 336,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__turquoise": {
+   "x": 0,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper__yellow": {
+   "x": 48,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__baby_blue": {
+   "x": 96,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__beige": {
+   "x": 144,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__blue": {
+   "x": 192,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__brown": {
+   "x": 240,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__dusty_pink": {
+   "x": 288,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__green": {
+   "x": 336,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__mint": {
+   "x": 0,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__mustard": {
+   "x": 48,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__navy": {
+   "x": 96,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__pink": {
+   "x": 144,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__purple": {
+   "x": 192,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__teal": {
+   "x": 240,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__turquoise": {
+   "x": 288,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper__yellow": {
+   "x": 336,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__baby_blue": {
+   "x": 0,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__blue": {
+   "x": 48,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__brown": {
+   "x": 96,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__dusty_pink": {
+   "x": 144,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__green": {
+   "x": 192,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__navy": {
+   "x": 240,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__olive": {
+   "x": 288,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__purple": {
+   "x": 336,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__red": {
+   "x": 0,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__sage": {
+   "x": 48,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__teal": {
+   "x": 96,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves__turquoise": {
+   "x": 144,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

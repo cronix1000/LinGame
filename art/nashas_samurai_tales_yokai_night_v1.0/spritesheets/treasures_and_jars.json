@@ -1,0 +1,90 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bunch_of_dried_mugwort": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "bundle_of_dried_herbs_tied_with_string": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "clay_jar_sealed_with_paper": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "gold_coin_with_a_square_hole": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "jar_of_plum_wine_with_floating_plums": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "jar_of_sake_with_a_straw_cover": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_box_with_a_gold_crane": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "pile_of_gold_oval_coins": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_lacquered_sake_cup": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "silver_ingot_shaped_like_a_boat": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "smooth_river_stone_with_a_white_stripe": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_chest_of_black_lacquer": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}
