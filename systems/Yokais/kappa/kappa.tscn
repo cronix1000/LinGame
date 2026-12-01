@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://cxlhy46iv6v7l"]
 
 [ext_resource type="Script" uid="uid://d1eqabq2gd2lt" path="res://systems/Yokais/kappa/kappa.gd" id="1_kappa"]
+[ext_resource type="PackedScene" uid="uid://bc7sgq6tv3nck" path="res://systems/health/health.tscn" id="2_eup8o"]
+[ext_resource type="PackedScene" uid="uid://cxxt1iqjrmfnu" path="res://systems/inventory/item.tscn" id="2_jjqoc"]
+[ext_resource type="PackedScene" uid="uid://d01px3wpmuhbf" path="res://systems/health/boss_health.tscn" id="3_8lbki"]
+[ext_resource type="Script" uid="uid://bssphyssjgt18" path="res://systems/bullet_hell/bullet_hell.gd" id="5_nkbjv"]
+[ext_resource type="PackedScene" uid="uid://bjlwpycnqi7qf" path="res://systems/bullet_hell/enemy_projectile.tscn" id="6_nkbjv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_body"]
 radius = 8.0
@@ -9,8 +14,38 @@ radius = 8.0
 radius = 12.0
 
 [node name="Kappa" type="CharacterBody2D" unique_id=1408786953]
+collision_layer = 4
+collision_mask = 3
 motion_mode = 1
 script = ExtResource("1_kappa")
+rock_item_scene = ExtResource("2_jjqoc")
+water_attack_duration = null
+rocks_per_jump = null
+max_push_speed = null
+shove_fade = null
+drain_per_second = null
+refill_per_second = null
+windup_time = null
+jump_height = null
+jump_up_time = null
+jump_down_time = null
+land_offset = null
+leap_cooldown = null
+up_trans = null
+up_ease = null
+down_trans = null
+down_ease = null
+boss_name = null
+
+[node name="Health" parent="." unique_id=1180644435 instance=ExtResource("2_eup8o")]
+
+[node name="BossHealth" parent="." unique_id=1817922984 instance=ExtResource("3_8lbki")]
+position = Vector2(0, -18)
+
+[node name="BulletHell" type="Node2D" parent="." unique_id=734629836]
+script = ExtResource("5_nkbjv")
+bullet_scene = ExtResource("6_nkbjv")
+metadata/_custom_type_script = "uid://bssphyssjgt18"
 
 [node name="Visuals" type="Node2D" parent="." unique_id=1703095421]
 

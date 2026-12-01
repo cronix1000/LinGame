@@ -2,8 +2,26 @@ extends BossBase
 ## Kappa that the player can push around. Shoving it sloshes water out of
 ## the bowl on its head; floating in a "water"-group Area2D refills it.
 
-signal water_changed(level: float)  # 0.0 empty .. 1.0 full
-signal emptied                      # fired once when the bowl runs dry
+enum Phase { IDLE, CHASE, TO_WATER, WATER_ATTACK, TO_LAND, DEAD }
+var phase := Phase.IDLE
+
+@onready var collider := $CollisionShape2D
+
+@export var water_markers_parent: Node2D;
+@export var rock_markers_parent: Node2D;
+@export var rock_item_scene: PackedScene;
+@export var water_attack_duration:= 4;
+@export var rocks_per_jump := 4;
+
+@onready var health:Health = $Health;
+@onready var bullet_hell:BulletHell = $BulletHell;
+
+var _water_timer := 0.0
+var _water_spots: Array[Marker2D] = [] 
+var _rock_spots: Array[Marker2D] = []
+
+signal water_changed(level: float)  
+signal emptied                      
 
 @export var max_push_speed := 90.0
 @export var shove_fade := 4.0  # higher = a shove dies out sooner
@@ -46,13 +64,29 @@ var _shove := Vector2.ZERO
 const LARGE_SPLASH := preload("res://systems/Yokais/kappa/LargeSplash.tscn")
 const SMALL_SPLASH := preload("res://systems/Yokais/kappa/SmallSpash.tscn")
 
-
 func _physics_process(delta: float) -> void:
 	super._physics_process(delta)
+	if phase == Phase.WATER_ATTACK:
+		_water_timer -= delta;
+		if _water_timer <= 0: 
+			bullet_hell.stop()
+			_jump_out_of_water()
+func _ready() -> void:
+	super._ready()
+	if(water_markers_parent):
+		for child in water_markers_parent.get_children():
+			if child is Marker2D:
+				_water_spots.append(child);
+	if(rock_markers_parent):
+		for child in rock_markers_parent.get_children():
+			if child is Marker2D:
+				_rock_spots.append(child);
+	health.health_changed.connect(_on_hurt)
+	health.died.connect(_on_died)	
 
-## Called by the player when it collides with us. Strength = player speed.
-func push(direction: Vector2, strength: float) -> void:
-	_shove = direction.normalized() * minf(strength, max_push_speed)
+func _fight_started() -> void:
+	state = State.CHASE;
+	phase = Phase.CHASE;
 
 func _set_level(value: float) -> void:
 	var new_level := clampf(value, 0.0, 1.0)
@@ -82,23 +116,16 @@ func _chase(delta: float) -> void:
 	_leap_cooldown_left -= delta
 	if _leap_cooldown_left > 0.0:
 		return
-	start_leap()
+	var position := player.global_position
+	leap_to(position)
 
-func on_pushed() -> void:
-	pass;
-
-func start_leap() -> void:
-	if is_leaping:
-		return
+func leap_to(destination: Vector2, on_land: Callable = Callable()) -> void:
+	if _leap_tween and _leap_tween.is_running():
+		_leap_tween.kill()
+		
+	
 	start_pos = global_position
-	var to_player := player.global_position - start_pos
-	## Land a little short of the player; if they're that close already,
-	## just do a nervous hop in place instead of landing on top of them.
-	if to_player.length() > land_offset:
-		target_pos = player.global_position - to_player.normalized() * land_offset
-	else:
-		target_pos = start_pos
-
+	target_pos = destination
 	is_leaping = true
 	## Rise fast (ease out off the ground), hang at the apex, settle down slowly
 	
@@ -110,7 +137,10 @@ func start_leap() -> void:
 		.set_trans(up_trans).set_ease(up_ease)
 	_leap_tween.tween_method(_leap_step, 0.5, 1.0, jump_down_time) \
 		.set_trans(down_trans).set_ease(down_ease)
-	_leap_tween.tween_callback(_finish_leap)
+	_leap_tween.tween_callback(func(): 
+		_finish_leap() 
+		if on_land.is_valid(): 
+			on_land.call())
 
 ## Slides the body from start_pos to target_pos while the sprites ride a sine
 ## height arc, so the hop reads as a leap towards the player (the game is
@@ -130,3 +160,45 @@ func _splash(big: bool) -> void:
 	var fx: AnimatedSprite2D = (LARGE_SPLASH if big else SMALL_SPLASH).instantiate()
 	fx.global_position = global_position
 	get_parent().add_child(fx)   # world, not self — splash survives the kappa moving/dying
+
+func _on_hurt(_current: int, _max_hp: int) -> void:
+	if phase != Phase.CHASE:
+		return
+	phase = Phase.TO_WATER;
+	var spot: Marker2D = _water_spots.pick_random()
+	leap_to(spot.global_position, _on_landed_on_water)
+	
+func _on_landed_on_water()-> void:
+	_splash(true);
+	phase = Phase.WATER_ATTACK;
+	_water_timer = water_attack_duration;
+	bullet_hell.start_spiral();
+	collider.set_deferred("disabled", true)
+
+func _jump_out_of_water():
+	var position := global_position;
+	var target := player.global_position;
+	
+	_splash(true)
+	_fling_rocks(position, target)
+	leap_to(target, func(): 
+		_splash(false)
+	)
+	phase = Phase.CHASE
+	collider.set_deferred("disabled", false)
+func _on_died():
+	phase = Phase.DEAD
+	bullet_hell.stop()
+	if _leap_tween and _leap_tween.is_running(): _leap_tween.kill()
+	is_leaping = false;
+	velocity = Vector2.ZERO
+	boss_fight_ended.emit()
+
+func _fling_rocks(start_pos:Vector2, target_pos:Vector2)->void:
+	if _rock_spots.is_empty(): return
+	for i in rocks_per_jump:
+		var rock: Item = rock_item_scene.instantiate()	
+		get_tree().current_scene.add_child(rock)
+		var land = _rock_spots.pick_random().global_position + Vector2(randf_range(-16, 16), randf_range(-16, 16))	
+		rock.launch(start_pos, land, randf_range(24, 40), randf_range(0.45, 0.8))
+	return;

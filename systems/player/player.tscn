@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://dnq2wcsummimq" path="res://systems/chracters.png" id="1_2anqx"]
 [ext_resource type="Script" uid="uid://bs05so06grkma" path="res://systems/player/player_mover.gd" id="1_ktl23"]
+[ext_resource type="PackedScene" uid="uid://bc7sgq6tv3nck" path="res://systems/health/health.tscn" id="2_e4lrk"]
+[ext_resource type="PackedScene" uid="uid://k6jrw46aebh" path="res://systems/inventory/inventory.tscn" id="3_4khys"]
+[ext_resource type="PackedScene" uid="uid://byafvffj53ojo" path="res://systems/shooter/shooter.tscn" id="3_fqfg4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ktl23"]
 atlas = ExtResource("1_2anqx")
@@ -125,7 +128,13 @@ animations = [{
 size = Vector2(21, 19)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1883699681 groups=["player"]]
+collision_layer = 2
+collision_mask = 141
 script = ExtResource("1_ktl23")
+
+[node name="Health" parent="." unique_id=1180644435 instance=ExtResource("2_e4lrk")]
+
+[node name="Inventory" parent="." unique_id=1476434192 instance=ExtResource("3_4khys")]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=952058736]
 position = Vector2(-0.99999976, -0.99999976)
@@ -142,3 +151,9 @@ shape = SubResource("RectangleShape2D_o2m6f")
 zoom = Vector2(1.62, 1.62)
 
 [node name="Player" type="Node2D" parent="." unique_id=2062489982]
+
+[node name="Shooter" parent="." unique_id=500493614 instance=ExtResource("3_fqfg4")]
+position = Vector2(-1.9999981, -2)
+rotation = -0.0027179522
+min_throw_speed = 100.0
+max_throw_speed = 200.0

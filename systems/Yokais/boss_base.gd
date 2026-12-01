@@ -3,8 +3,11 @@ class_name BossBase
 extends CharacterBody2D
 
 enum State { IDLE, CHASE, ATTACK, HURT, DOWN }
-var state := State.CHASE
+var state := State.IDLE
 
+@export var boss_name: String = ""
+
+var is_invulnerable := true
 signal boss_fight_started;
 signal boss_fight_ended;
 

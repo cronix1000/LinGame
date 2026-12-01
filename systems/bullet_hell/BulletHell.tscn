@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://db6aqgccsx2lw"]
+
+[ext_resource type="Script" uid="uid://bssphyssjgt18" path="res://systems/bullet_hell/bullet_hell.gd" id="1_7bh4b"]
+
+[node name="BulletHell" type="Node2D" unique_id=120392408]
+script = ExtResource("1_7bh4b")

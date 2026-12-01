@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://i6nx3hruwgwr"]
+
+[ext_resource type="Script" uid="uid://d24ac0gxftmew" path="res://systems/inventory/items_db.gd" id="1_ksc6m"]
+[ext_resource type="Script" uid="uid://g1cdw16ukk26" path="res://systems/inventory/item_data.gd" id="2_qkb2d"]
+[ext_resource type="Texture2D" uid="uid://bf4wam0htqayo" path="res://systems/shooter/rock.png" id="3_ki8rk"]
+
+[sub_resource type="Resource" id="Resource_8iu8e"]
+script = ExtResource("2_qkb2d")
+display_name = "Rock"
+texture = ExtResource("3_ki8rk")
+description = "Rock"
+metadata/_custom_type_script = "uid://g1cdw16ukk26"
+
+[node name="ItemsDb" type="Node" unique_id=1341013549]
+script = ExtResource("1_ksc6m")
+all_items = Array[ExtResource("2_qkb2d")]([SubResource("Resource_8iu8e")])

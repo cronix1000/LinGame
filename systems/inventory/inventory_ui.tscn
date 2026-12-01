@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b4k406csaqowm"]
+
+[ext_resource type="Script" uid="uid://bpdmpgmnuqpxx" path="res://systems/inventory/inventory_ui.gd" id="1_rtwis"]
+[ext_resource type="PackedScene" uid="uid://crl5t6otvoe4l" path="res://systems/inventory/item_ui.tscn" id="2_5jykt"]
+[ext_resource type="Texture2D" uid="uid://c6i6d7jpxnv87" path="res://systems/inventory/Panel.png" id="2_l5lkd"]
+
+[node name="InventoryUi" type="Control" unique_id=1911833362]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 35.0
+offset_top = 12.0
+offset_right = 35.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rtwis")
+item_ui_scene = ExtResource("2_5jykt")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=947761151]
+texture_filter = 1
+layout_mode = 0
+offset_left = 238.99997
+offset_top = 563.0
+offset_right = 413.99997
+offset_bottom = 603.0
+scale = Vector2(3.4260554, 1.2345492)
+texture = ExtResource("2_l5lkd")
+patch_margin_left = 3
+patch_margin_top = 3
+patch_margin_right = 3
+patch_margin_bottom = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect" unique_id=849503594]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.081
+anchor_right = 0.98700005
+anchor_bottom = 0.93200004
+offset_left = 1.751297
+offset_top = 5.1259995e-05
+offset_right = 0.06846619
+offset_bottom = -0.019412994

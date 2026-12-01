@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmwesfyuvjre1"
-path="res://.godot/imported/Pond_right1.png-dacc9eb5abc0dccd4dcfdb94f1a9d052.ctex"
+path="res://.godot/imported/Pond_right1.png-f83f68054c8e392524564dcd2fa31f8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/Construct_your_own_pond/Right/Pond_right1.png"
-dest_files=["res://.godot/imported/Pond_right1.png-dacc9eb5abc0dccd4dcfdb94f1a9d052.ctex"]
+source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/Construct_your_own_pond/Right/Pond_right1.png"
+dest_files=["res://.godot/imported/Pond_right1.png-f83f68054c8e392524564dcd2fa31f8a.ctex"]
 
 [params]
 

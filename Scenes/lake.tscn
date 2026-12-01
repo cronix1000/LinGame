@@ -300,6 +300,7 @@
 [ext_resource type="PackedScene" uid="uid://dkhoxmel6d53r" path="res://systems/player/player.tscn" id="296_xir8q"]
 [ext_resource type="PackedScene" uid="uid://cxlhy46iv6v7l" path="res://systems/Yokais/kappa/kappa.tscn" id="297_kappa"]
 [ext_resource type="Shader" uid="uid://dt8r8o57gyuny" path="res://Art/VFX/water.gdshader" id="298_water"]
+[ext_resource type="PackedScene" uid="uid://byb4j53seeuax" path="res://systems/player/player_ui.tscn" id="301_i21pa"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_lakewater"]
 shader = ExtResource("298_water")
@@ -660,6 +661,7 @@ texture_region_size = Vector2i(32, 32)
 
 [sub_resource type="TileSet" id="TileSet_slu1q"]
 tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_rtkis")
 sources/1 = SubResource("TileSetAtlasSource_ypg8l")
 sources/2 = SubResource("TileSetAtlasSource_m4vhx")
@@ -4334,6 +4336,9 @@ tile_size = Vector2i(32, 32)
 sources/0 = SubResource("TileSetAtlasSource_wvy12")
 sources/1 = SubResource("TileSetAtlasSource_q0o57")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rik14"]
+size = Vector2(166, 39)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ytcmp"]
 texture = ExtResource("59_v844t")
 0:0/0 = 0
@@ -4504,6 +4509,26 @@ size = Vector2(11, 33)
 
 [node name="Lake Kappa Fight" type="Node2D" unique_id=1475879126]
 
+[node name="Control" type="CanvasLayer" parent="." unique_id=1777015802]
+
+[node name="PlayerUi" parent="Control" unique_id=1713783043 instance=ExtResource("301_i21pa")]
+anchors_preset = -1
+anchor_right = 28.789001
+anchor_bottom = 16.236
+offset_right = 0.4399414
+offset_bottom = -2.4400024
+mouse_filter = 2
+
+[node name="PlayerHealth" parent="Control/PlayerUi" index="0" unique_id=1085757175 node_paths=PackedStringArray("player_health")]
+offset_right = 1112.0
+offset_bottom = 607.0
+mouse_filter = 2
+player_health = NodePath("../../../Player/Health")
+
+[node name="InventoryUi" parent="Control/PlayerUi" index="1" unique_id=1911833362 node_paths=PackedStringArray("inventory")]
+mouse_filter = 2
+inventory = NodePath("../../../Player/Inventory")
+
 [node name="Lake" type="TileMapLayer" parent="." unique_id=1112849819]
 z_index = -5
 material = SubResource("ShaderMaterial_lakewater")
@@ -4552,8 +4577,18 @@ barrier = NodePath("BridgeBarrier")
 boss = NodePath("Kappa")
 metadata/_custom_type_script = "uid://chgr1l3uuibta"
 
-[node name="BridgeBarrier" parent="BossArena" unique_id=1558075028 node_paths=PackedStringArray("bridge") instance=ExtResource("277_i21pa")]
+[node name="BridgeBarrier" parent="BossArena" unique_id=1558075028 node_paths=PackedStringArray("bridge", "colider") instance=ExtResource("277_i21pa")]
 bridge = NodePath("BRIDGE")
+colider = NodePath("StaticBody2D2/CollisionShape2D")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="BossArena/BridgeBarrier" unique_id=1151182715]
+collision_layer = 128
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BossArena/BridgeBarrier/StaticBody2D2" unique_id=620373561]
+position = Vector2(137, 10.5)
+shape = SubResource("RectangleShape2D_rik14")
+disabled = true
 
 [node name="BRIDGE" type="TileMapLayer" parent="BossArena/BridgeBarrier" unique_id=883081873]
 modulate = Color(0.6144309, 0.8676426, 0.5928318, 1)
@@ -4573,22 +4608,82 @@ position = Vector2(-15, 24)
 tile_map_data = PackedByteArray("AAAHAAAABQAAAAAAAAAGAAAABAAAAAAAAAAFAAAABAAAAAAAAAAEAAAABAAAAAAAAAADAAAABAAAAAAAAAACAAAAAwAAAAAAAAAHAP//AgAAAAAAAAAGAP//AQAAAAAAAAAFAP//AQAAAAAAAAAEAP//AQAAAAAAAAADAP//AQAAAAAAAAACAP//AAAAAAAAAAA=")
 tile_set = SubResource("TileSet_2jnuk")
 
-[node name="Kappa" parent="BossArena" unique_id=272932720 node_paths=PackedStringArray("player") instance=ExtResource("297_kappa")]
-position = Vector2(240, 40)
+[node name="Kappa" parent="BossArena" unique_id=272932720 node_paths=PackedStringArray("water_markers_parent", "rock_markers_parent", "player") instance=ExtResource("297_kappa")]
+position = Vector2(-62, 9)
+water_markers_parent = NodePath("../WaterSpots")
+rock_markers_parent = NodePath("../LandSpots")
+water_attack_duration = 4
+rocks_per_jump = 4
+max_push_speed = 90.0
+shove_fade = 4.0
+drain_per_second = 0.15
+refill_per_second = 0.4
+windup_time = 0.5
+jump_height = 24.0
+jump_up_time = 0.3
+jump_down_time = 0.6
+land_offset = 24.0
+leap_cooldown = 1.0
+up_trans = 4
+up_ease = 1
+down_trans = 1
+down_ease = 2
+boss_name = ""
 player = NodePath("../../Player")
 
-[node name="WaterZone" type="Area2D" parent="BossArena" unique_id=39369451 groups=["water"]]
-position = Vector2(-48, 0)
+[node name="StaticBody2D" type="StaticBody2D" parent="BossArena" unique_id=1633184784]
 collision_layer = 8
 collision_mask = 0
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BossArena/WaterZone" unique_id=607875647 groups=["water"]]
-polygon = PackedVector2Array(103, -12, 102, -65, 101, -73, -119, -72, -129, -68, -127, 88, -123, 95, 103, 92, 102, 33, 262, 32, 257, 66, 226, 81, 193, 67, 180, 47, 139, 50, 130, 121, 108, 144, -149, 149, -158, 138, -157, 113, -232, 115, -252, 101, -246, 80, -224, 73, -227, 4, -195, -23, -194, -46, -162, -52, -163, -70, -147, -79, -136, -82, -128, -103, -46, -114, -31, -134, -29, -148, 39, -148, 64, -125, 77, -113, 118, -111, 132, -92, 159, -70, 166, -51, 175, -48, 254, -48, 262, -15)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BossArena/StaticBody2D" unique_id=607875647 groups=["water"]]
+position = Vector2(-48, 0)
+polygon = PackedVector2Array(103, -12, 102, -65, 101, -69, -120, -69, -123, -66, -123, 88, -123, 90, 101, 91, 102, 33, 262, 32, 257, 66, 226, 81, 193, 67, 180, 47, 139, 50, 130, 121, 108, 144, -149, 149, -158, 138, -157, 113, -232, 115, -252, 101, -246, 80, -224, 73, -227, 4, -195, -23, -194, -46, -162, -52, -163, -70, -147, -79, -136, -82, -128, -103, -46, -114, -31, -134, -29, -148, 39, -148, 64, -125, 77, -113, 118, -111, 132, -92, 159, -70, 166, -51, 175, -48, 254, -48, 262, -15)
 
 [node name="aggro_zone" type="Area2D" parent="BossArena" unique_id=1287807371]
+collision_layer = 0
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossArena/aggro_zone" unique_id=403265664]
 position = Vector2(45.5, 15.5)
 shape = SubResource("RectangleShape2D_o2m6f")
 
+[node name="WaterSpots" type="Node2D" parent="BossArena" unique_id=1194967658]
+
+[node name="Marker2D" type="Marker2D" parent="BossArena/WaterSpots" unique_id=955685011]
+
+[node name="Marker2D2" type="Marker2D" parent="BossArena/WaterSpots" unique_id=1426148720]
+position = Vector2(-215, 13)
+
+[node name="Marker2D3" type="Marker2D" parent="BossArena/WaterSpots" unique_id=1546657655]
+position = Vector2(-60, 112)
+
+[node name="LandSpots" type="Node2D" parent="BossArena" unique_id=1711679402]
+position = Vector2(-31, -92)
+
+[node name="Marker2D" type="Marker2D" parent="BossArena/LandSpots" unique_id=1658947623]
+position = Vector2(-124, 94)
+
+[node name="Marker2D2" type="Marker2D" parent="BossArena/LandSpots" unique_id=1719009255]
+position = Vector2(-113, 71)
+
+[node name="Marker2D3" type="Marker2D" parent="BossArena/LandSpots" unique_id=2000855441]
+position = Vector2(-97, 146)
+
+[node name="Marker2D4" type="Marker2D" parent="BossArena/LandSpots" unique_id=1761128802]
+position = Vector2(-8, 160)
+
+[node name="Marker2D5" type="Marker2D" parent="BossArena/LandSpots" unique_id=652766309]
+position = Vector2(-16, 43)
+
+[node name="Marker2D6" type="Marker2D" parent="BossArena/LandSpots" unique_id=1169696230]
+position = Vector2(-79, 48)
+
+[node name="Marker2D7" type="Marker2D" parent="BossArena/LandSpots" unique_id=1076182078]
+position = Vector2(56, 50)
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=991299600]
+
 [connection signal="body_entered" from="BossArena/aggro_zone" to="BossArena" method="_on_aggro_zone_body_entered"]
+
+[editable path="Control/PlayerUi"]
+[editable path="Player"]

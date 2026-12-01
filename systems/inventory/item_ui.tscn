@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://crl5t6otvoe4l"]
+
+[ext_resource type="Script" uid="uid://d4a6e0c3aqmb2" path="res://systems/inventory/item_ui.gd" id="1_l8gul"]
+[ext_resource type="Texture2D" uid="uid://bf4wam0htqayo" path="res://systems/shooter/rock.png" id="2_l7vuo"]
+[ext_resource type="Texture2D" uid="uid://21sx762a0874" path="res://systems/inventory/FrameDigitalA.png" id="3_dhcs4"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_o2m6f"]
+
+[node name="ItemUi" type="Control" unique_id=1657946502]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l8gul")
+
+[node name="ItemSprite" type="TextureRect" parent="." unique_id=1923543762]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0050000004
+anchor_top = 0.009000001
+anchor_right = 0.028
+anchor_bottom = 0.049000002
+offset_left = -2.7600002
+offset_top = -2.8320003
+offset_right = 3.7439995
+offset_bottom = 4.247999
+texture = ExtResource("2_l7vuo")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1105483463]
+texture_filter = 1
+material = SubResource("CanvasItemMaterial_o2m6f")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_dhcs4")
+region_rect = Rect2(0, 0, 32, 32)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=747392148]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 19.0
+offset_right = 50.0
+offset_bottom = 44.0
+text = "10"
+structured_text_bidi_override_options = [null]

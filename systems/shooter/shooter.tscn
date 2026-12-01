@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://byafvffj53ojo"]
+
+[ext_resource type="Script" uid="uid://ccfa58j3npxjl" path="res://systems/shooter/shooter.gd" id="1_v8qrq"]
+[ext_resource type="Texture2D" uid="uid://cr5ncunhy4mrw" path="res://systems/shooter/spling.png" id="2_o0c54"]
+[ext_resource type="Texture2D" uid="uid://bjx38osusgy6g" path="res://systems/shooter/arm.png" id="3_j82og"]
+[ext_resource type="Texture2D" uid="uid://bguk3fw6foom2" path="res://systems/shooter/arrow.png" id="4_fswo2"]
+
+[node name="Shooter" type="Node2D" unique_id=500493614]
+script = ExtResource("1_v8qrq")
+
+[node name="SlingPivot" type="Node2D" parent="." unique_id=945285768]
+
+[node name="Sling" type="Sprite2D" parent="SlingPivot" unique_id=198768577]
+texture_filter = 1
+position = Vector2(14.714834, 0)
+rotation = -0.025605222
+scale = Vector2(0.53125, 0.53125)
+texture = ExtResource("2_o0c54")
+
+[node name="Arm" type="Sprite2D" parent="SlingPivot" unique_id=282289572]
+texture_filter = 1
+position = Vector2(14.714834, 0)
+scale = Vector2(0.5, 0.53125)
+texture = ExtResource("3_j82og")
+flip_h = true
+
+[node name="AimArrow" type="Sprite2D" parent="SlingPivot" unique_id=1322302486]
+texture_filter = 1
+position = Vector2(-31, 3.539023e-08)
+rotation = -3.1594996
+scale = Vector2(0.24036853, 0.20684558)
+texture = ExtResource("4_fswo2")
+
+[node name="Muzzle" type="Marker2D" parent="SlingPivot" unique_id=155375364]
+position = Vector2(-25.796494, -10.638504)
+rotation = -3.1594996
+scale = Vector2(0.51278615, 0.42703608)

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv2tsax1ndht4"
-path="res://.godot/imported/Fountaintop2.png-83aebf3203bedd6d7f6831301a13fc73.ctex"
+path="res://.godot/imported/Fountaintop2.png-8034669f723322ded7c56ca0fb0d9b42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/FullFountain/Fountaintop2.png"
-dest_files=["res://.godot/imported/Fountaintop2.png-83aebf3203bedd6d7f6831301a13fc73.ctex"]
+source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/FullFountain/Fountaintop2.png"
+dest_files=["res://.godot/imported/Fountaintop2.png-8034669f723322ded7c56ca0fb0d9b42.ctex"]
 
 [params]
 

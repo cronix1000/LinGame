@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://che7mcm1iv2b7"
-path="res://.godot/imported/PaperPattern2.png-bd7f28cbd84499f92978a0bdeb0105b4.ctex"
+path="res://.godot/imported/PaperPattern2.png-ca7d625326c91df6d9865a92b4cef4b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/PaperPattern/PaperPattern2.png"
-dest_files=["res://.godot/imported/PaperPattern2.png-bd7f28cbd84499f92978a0bdeb0105b4.ctex"]
+source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/PaperPattern/PaperPattern2.png"
+dest_files=["res://.godot/imported/PaperPattern2.png-ca7d625326c91df6d9865a92b4cef4b3.ctex"]
 
 [params]
 

@@ -1,11 +1,11 @@
 [gd_scene format=4 uid="uid://dcug0lc5vtlrt"]
 
-[ext_resource type="Texture2D" uid="uid://cfurhj55vdkjl" path="res://art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/MainTileMap_Shadows.png" id="1_psm53"]
-[ext_resource type="Texture2D" uid="uid://b5wynb2jk2g7n" path="res://art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/Floors.png" id="2_2rnn3"]
-[ext_resource type="Texture2D" uid="uid://dud7f8lks32g1" path="res://art/Festival/GuttyKreum_Festival_v1/Tilemap/Maintilemap.png" id="3_jjrww"]
-[ext_resource type="Texture2D" uid="uid://5cxnssyd3xnt" path="res://art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/Buildings_Decorations_Shadows.png" id="4_a0avj"]
-[ext_resource type="Texture2D" uid="uid://dwrqjuiuxx0k7" path="res://art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesShrines_v2/Non-RPGMaker_Tilemap/Main_Tilemap.png" id="5_jmr5d"]
-[ext_resource type="Texture2D" uid="uid://blj3hoc82ebnm" path="res://art/Overgrown Backstreets/GuttyKreum_OvergrownBackstreets_v1/Tilemap/MainTileMap.png" id="6_2rnn3"]
+[ext_resource type="Texture2D" uid="uid://cfurhj55vdkjl" path="res://Art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/MainTileMap_Shadows.png" id="1_psm53"]
+[ext_resource type="Texture2D" uid="uid://b5wynb2jk2g7n" path="res://Art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/Floors.png" id="2_2rnn3"]
+[ext_resource type="Texture2D" uid="uid://dud7f8lks32g1" path="res://Art/Festival/GuttyKreum_Festival_v1/Tilemap/Maintilemap.png" id="3_jjrww"]
+[ext_resource type="Texture2D" uid="uid://5cxnssyd3xnt" path="res://Art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/MainTileMap/Buildings_Decorations_Shadows.png" id="4_a0avj"]
+[ext_resource type="Texture2D" uid="uid://dwrqjuiuxx0k7" path="res://Art/GuttyKreum_JapaneseCity_Freev1/Temple & Shrine/GuttyKreum_TemplesShrines_v2/Non-RPGMaker_Tilemap/Main_Tilemap.png" id="5_jmr5d"]
+[ext_resource type="Texture2D" uid="uid://blj3hoc82ebnm" path="res://Art/Overgrown Backstreets/GuttyKreum_OvergrownBackstreets_v1/Tilemap/MainTileMap.png" id="6_2rnn3"]
 [ext_resource type="Texture2D" uid="uid://djioefmkx7iyh" path="res://Train Station Ext/Non-RPGMaker/Maintilemap.png" id="7_ns1mx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jjrww"]

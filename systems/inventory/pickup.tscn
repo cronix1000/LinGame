@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://757f1joc1ctw"]
+
+[ext_resource type="Script" uid="uid://dh1bnr3o07wdr" path="res://systems/inventory/pickup.gd" id="1_g3i7k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o2m6f"]
+size = Vector2(12, 11.5)
+
+[node name="Pickup" type="Node2D" unique_id=2034341700]
+script = ExtResource("1_g3i7k")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=317121900]
+collision_layer = 64
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1902116838]
+shape = SubResource("RectangleShape2D_o2m6f")
+
+[node name="Prompt" type="Node2D" parent="." unique_id=439644511]
+
+[node name="Item" type="Sprite2D" parent="Prompt" unique_id=1530178050]
+
+[node name="Key" type="Sprite2D" parent="Prompt" unique_id=1487612542]
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

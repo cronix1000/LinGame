@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://d01px3wpmuhbf"]
+
+[ext_resource type="Script" path="res://systems/health/boss_health.gd" id="1_o622f"]
+[ext_resource type="Texture2D" uid="uid://p7h8aisf68lb" path="res://systems/health/SliderFullEmpty.png" id="2_s8yti"]
+[ext_resource type="Texture2D" uid="uid://dhheab387sbc8" path="res://systems/health/SliderFull.png" id="3_uye2o"]
+
+[node name="BossHealth" type="Node2D" unique_id=1817922984]
+z_index = 10
+script = ExtResource("1_o622f")
+
+[node name="Healthy2" type="Node2D" parent="." unique_id=1512959062]
+
+[node name="Bar1" type="NinePatchRect" parent="Healthy2" unique_id=300265877]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -5.0
+offset_right = 26.0
+offset_bottom = 4.0
+texture = ExtResource("2_s8yti")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar2" type="NinePatchRect" parent="Healthy2" unique_id=293890248]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -14.0
+offset_right = 26.0
+offset_bottom = -5.0
+texture = ExtResource("2_s8yti")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar3" type="NinePatchRect" parent="Healthy2" unique_id=1695762703]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -23.0
+offset_right = 26.0
+offset_bottom = -14.0
+texture = ExtResource("2_s8yti")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar4" type="NinePatchRect" parent="Healthy2" unique_id=1797425881]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -32.0
+offset_right = 26.0
+offset_bottom = -23.0
+texture = ExtResource("2_s8yti")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Healthy" type="Node2D" parent="." unique_id=185790906]
+
+[node name="Bar1" type="NinePatchRect" parent="Healthy" unique_id=2130272386]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -5.0
+offset_right = 26.0
+offset_bottom = 4.0
+texture = ExtResource("3_uye2o")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar2" type="NinePatchRect" parent="Healthy" unique_id=1052741430]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -14.0
+offset_right = 26.0
+offset_bottom = -5.0
+texture = ExtResource("3_uye2o")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar3" type="NinePatchRect" parent="Healthy" unique_id=277191095]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -23.0
+offset_right = 26.0
+offset_bottom = -14.0
+texture = ExtResource("3_uye2o")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="Bar4" type="NinePatchRect" parent="Healthy" unique_id=1869678401]
+texture_filter = 1
+offset_left = -26.0
+offset_top = -32.0
+offset_right = 26.0
+offset_bottom = -23.0
+texture = ExtResource("3_uye2o")
+patch_margin_left = 2
+patch_margin_top = 3
+patch_margin_right = 6
+patch_margin_bottom = 4
