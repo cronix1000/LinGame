@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pfg8653qopyv"
-path="res://.godot/imported/Heater1.png-a2015ba439ce966f30ce871b45c1b379.ctex"
+path="res://.godot/imported/Heater1.png-9cab814225a2e1583998b9238be93be3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/Animated/Heater/Heater1.png"
-dest_files=["res://.godot/imported/Heater1.png-a2015ba439ce966f30ce871b45c1b379.ctex"]
+source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/Animated/Heater/Heater1.png"
+dest_files=["res://.godot/imported/Heater1.png-9cab814225a2e1583998b9238be93be3.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b034dqj35atq4"
-path="res://.godot/imported/TilemapDay.png-9581636d59847693401712292171e516.ctex"
+path="res://.godot/imported/TilemapDay.png-cae559d77a17f5d6af5dd3480a430c8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/TilemapDay.png"
-dest_files=["res://.godot/imported/TilemapDay.png-9581636d59847693401712292171e516.ctex"]
+source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/TilemapDay.png"
+dest_files=["res://.godot/imported/TilemapDay.png-cae559d77a17f5d6af5dd3480a430c8a.ctex"]
 
 [params]
 

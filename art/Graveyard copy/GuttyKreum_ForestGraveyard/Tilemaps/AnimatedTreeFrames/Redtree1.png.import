@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://hg4im3rdqoul"
-path="res://.godot/imported/Redtree1.png-99086b69e2b119c495943822609f320a.ctex"
+path="res://.godot/imported/Redtree1.png-8db8d9cb0d5ba9c140c51eecad2880d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Graveyard copy/GuttyKreum_ForestGraveyard/Tilemaps/AnimatedTreeFrames/Redtree1.png"
-dest_files=["res://.godot/imported/Redtree1.png-99086b69e2b119c495943822609f320a.ctex"]
+source_file="res://Art/Graveyard copy/GuttyKreum_ForestGraveyard/Tilemaps/AnimatedTreeFrames/Redtree1.png"
+dest_files=["res://.godot/imported/Redtree1.png-8db8d9cb0d5ba9c140c51eecad2880d7.ctex"]
 
 [params]
 

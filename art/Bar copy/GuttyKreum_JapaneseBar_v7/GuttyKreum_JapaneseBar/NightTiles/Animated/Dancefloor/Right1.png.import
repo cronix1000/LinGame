@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwjbx0pmwd41f"
-path="res://.godot/imported/Right1.png-007bf43bf8a1d3ece568fcb778a125a7.ctex"
+path="res://.godot/imported/Right1.png-cdbe382bf4954599008fcc508e821356.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/Animated/Dancefloor/Right1.png"
-dest_files=["res://.godot/imported/Right1.png-007bf43bf8a1d3ece568fcb778a125a7.ctex"]
+source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/Animated/Dancefloor/Right1.png"
+dest_files=["res://.godot/imported/Right1.png-cdbe382bf4954599008fcc508e821356.ctex"]
 
 [params]
 
