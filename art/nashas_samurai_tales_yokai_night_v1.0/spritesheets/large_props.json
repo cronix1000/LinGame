@@ -1,0 +1,48 @@
+{
+ "cell": 80,
+ "columns": 7,
+ "sprites": {
+  "wide_black_lacquered_palanquin": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_drying_rack_hung_with_straw_raincoats": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_futon_under_a_green_mosquito_net": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_low_table_set_with_rows_of_lit_candles": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_rack_of_persimmons_drying_under_the_eaves": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_ox_cart_with_big_wheels": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_woodpile_under_a_straw_roof": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

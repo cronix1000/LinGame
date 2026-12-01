@@ -1,0 +1,54 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bottle_gourd_painted_red": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "crab_claw": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "hollow_gourd_bottle": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "kappas_spare_turtle_shell": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "large_seashell": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "shark_tooth": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "starfish": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "white_snake_skin": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

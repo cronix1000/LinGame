@@ -1,0 +1,42 @@
+{
+ "cell": 48,
+ "columns": 6,
+ "sprites": {
+  "bat_hanging_upside_down": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "black_cat_arching_its_back": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "crow_perched_on_a_stick": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "green_frog_on_a_lily_pad": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "horned_eagle_owl_on_a_branch": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "white_snake_coiled": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

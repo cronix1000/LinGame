@@ -1,0 +1,48 @@
+{
+ "cell": 80,
+ "columns": 7,
+ "sprites": {
+  "wide_black_lacquered_palanquin__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_low_table_set_with_rows_of_lit_candles__black_paint": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_low_table_set_with_rows_of_lit_candles__blue_paint": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_low_table_set_with_rows_of_lit_candles__sage_paint": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_ox_cart_with_big_wheels__black_paint": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_ox_cart_with_big_wheels__blue_paint": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_ox_cart_with_big_wheels__white_paint": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "cell": 48,
+ "columns": 3,
+ "sprites": {
+  "heavy_iron_club_with_studs": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "old_katana_with_a_frayed_hilt_wrap": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "rusty_spear_tip": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

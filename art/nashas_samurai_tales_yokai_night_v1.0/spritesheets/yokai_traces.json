@@ -1,0 +1,24 @@
+{
+ "cell": 32,
+ "columns": 3,
+ "sprites": {
+  "ghostly_white_hand_print_on_paper": {
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32
+  },
+  "set_of_three_claw_marks_on_a_board": {
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32
+  },
+  "yokai_footprint_in_mud": {
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32
+  }
+ }
+}

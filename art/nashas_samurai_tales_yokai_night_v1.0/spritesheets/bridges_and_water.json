@@ -1,0 +1,48 @@
+{
+ "cell": 80,
+ "columns": 7,
+ "sprites": {
+  "wide_misty_stream_with_a_small_waterfall": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_pond_with_water_lilies_and_reeds": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_reed_marsh_with_cattails": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_river_boat_with_a_lantern_at_the_bow": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_rope_bridge_of_wooden_planks": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_vermilion_arched_bridge": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_footbridge_over_a_dark_stream": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

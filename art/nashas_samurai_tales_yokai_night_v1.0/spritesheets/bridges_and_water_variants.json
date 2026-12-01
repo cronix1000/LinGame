@@ -1,0 +1,42 @@
+{
+ "cell": 80,
+ "columns": 6,
+ "sprites": {
+  "wide_river_boat_with_a_lantern_at_the_bow__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_river_boat_with_a_lantern_at_the_bow__blue_paint": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_river_boat_with_a_lantern_at_the_bow__white_paint": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_footbridge_over_a_dark_stream__black_paint": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_footbridge_over_a_dark_stream__blue_paint": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_wooden_footbridge_over_a_dark_stream__white_paint": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

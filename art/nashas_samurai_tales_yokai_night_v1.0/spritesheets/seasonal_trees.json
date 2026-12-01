@@ -1,0 +1,168 @@
+{
+ "cell": 112,
+ "columns": 8,
+ "sprites": {
+  "tall_apricot_tree_in_pale_pink_blossom": {
+   "x": 0,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_birch_tree_covered_in_snow": {
+   "x": 112,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_black_pine_covered_in_snow": {
+   "x": 224,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_clump_of_bamboo_covered_in_snow": {
+   "x": 336,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_ginkgo_tree_covered_in_snow": {
+   "x": 448,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_gnarled_plum_tree_in_white_and_pink_blossom": {
+   "x": 560,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_gnarled_willow_stump_covered_in_snow": {
+   "x": 672,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_horse_chestnut_tree_with_orange_autumn_leaves": {
+   "x": 784,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "tall_japanese_cedar_covered_in_snow": {
+   "x": 0,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_japanese_maple_tree_covered_in_snow": {
+   "x": 112,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_japanese_maple_tree_with_crimson_autumn_leaves": {
+   "x": 224,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_japanese_maple_tree_with_orange_autumn_leaves": {
+   "x": 336,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_linden_tree_with_yellow_autumn_leaves": {
+   "x": 448,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_magnolia_tree_in_pale_pink_blossom": {
+   "x": 560,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_mountain_ash_tree_with_red_berries_in_autumn": {
+   "x": 672,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_mountain_cherry_tree_with_pink_blossom_and_red_young_leaves": {
+   "x": 784,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "tall_oak_tree_with_brown_autumn_leaves": {
+   "x": 0,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_pampas_grass_clump_covered_in_snow": {
+   "x": 112,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_pampas_grass_clump_in_golden_autumn": {
+   "x": 224,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_paulownia_tree_with_brown_autumn_leaves": {
+   "x": 336,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_pear_tree_in_white_spring_blossom": {
+   "x": 448,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_persimmon_tree_covered_in_snow": {
+   "x": 560,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_sumac_tree_with_scarlet_autumn_leaves": {
+   "x": 672,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_weeping_cherry_tree_in_pale_pink_blossom": {
+   "x": 784,
+   "y": 224,
+   "w": 112,
+   "h": 112
+  },
+  "tall_weeping_willow_tree_covered_in_snow": {
+   "x": 0,
+   "y": 336,
+   "w": 112,
+   "h": 112
+  },
+  "tall_weeping_willow_tree_with_yellow_autumn_leaves": {
+   "x": 112,
+   "y": 336,
+   "w": 112,
+   "h": 112
+  },
+  "tall_zelkova_tree_covered_in_snow": {
+   "x": 224,
+   "y": 336,
+   "w": 112,
+   "h": 112
+  }
+ }
+}

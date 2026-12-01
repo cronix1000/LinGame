@@ -1,0 +1,240 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "cloth_ball_with_a_stitched_pattern__baby_blue": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__beige": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__blue": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__brown": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__green": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__mint": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__mustard": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__navy": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__pink": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__purple": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__teal": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern__yellow": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__baby_blue": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__beige": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__blue": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__brown": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__dusty_pink": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__green": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__lavender": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__mint": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__mustard": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__navy": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__olive": {
+   "x": 288,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__pink": {
+   "x": 336,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__purple": {
+   "x": 0,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__teal": {
+   "x": 48,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__turquoise": {
+   "x": 96,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade__yellow": {
+   "x": 144,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_box_of_festival_sweets__black_paint": {
+   "x": 192,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_box_of_festival_sweets__gray_paint": {
+   "x": 240,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood__black_paint": {
+   "x": 288,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood__blue_paint": {
+   "x": 336,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood__cherry": {
+   "x": 0,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood__sage_paint": {
+   "x": 48,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood__white_paint": {
+   "x": 96,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_pull_toy_shaped_like_a_horse__black_paint": {
+   "x": 144,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_pull_toy_shaped_like_a_horse__blue_paint": {
+   "x": 192,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_pull_toy_shaped_like_a_horse__sage_paint": {
+   "x": 240,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_pull_toy_shaped_like_a_horse__white_paint": {
+   "x": 288,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

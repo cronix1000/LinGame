@@ -1,0 +1,222 @@
+{
+ "cell": 80,
+ "columns": 8,
+ "sprites": {
+  "bandit_sneaking_off_with_a_stolen_sack": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bon_dancer_in_a_yukata_and_a_straw_hat": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "bon_festival_drummer_beating_a_taiko_drum": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "boy_hiding_behind_a_straw_basket": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "boy_holding_out_a_cucumber_for_the_kappa": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "child_in_a_festival_yukata_holding_a_goldfish_bag": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "ferryman_holding_a_lantern_on_a_long_pole": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "fireman_with_a_long_fire_hook": {
+   "x": 560,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "fisherman_with_a_lantern_on_his_shoulder": {
+   "x": 0,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "frightened_farmer_dropping_his_basket": {
+   "x": 80,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "girl_catching_fireflies_with_a_small_net": {
+   "x": 160,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "girl_in_a_summer_yukata_with_a_round_paper_fan": {
+   "x": 240,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "grandmother_carrying_a_sleeping_child_on_her_back": {
+   "x": 320,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "hunter_with_a_bow_and_a_fur_vest_at_night": {
+   "x": 400,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "innkeeper_holding_a_lantern_at_the_door": {
+   "x": 480,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "lantern_maker_painting_a_paper_lantern": {
+   "x": 560,
+   "y": 80,
+   "w": 80,
+   "h": 80
+  },
+  "lantern_peddler_with_a_carrying_pole_of_lanterns": {
+   "x": 0,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "night_watchman_calling_out_with_a_lantern_on_a_stick": {
+   "x": 80,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "ninja_crouching_in_the_dark_with_a_short_sword": {
+   "x": 160,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "old_man_sleeping_by_a_lantern_with_a_sake_cup": {
+   "x": 240,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "old_woman_telling_ghost_stories_by_a_brazier": {
+   "x": 320,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "painter_drawing_yokai_on_a_long_paper_scroll": {
+   "x": 400,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "puppeteer_with_a_little_ghost_puppet_on_a_stick": {
+   "x": 480,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "rice_farmer_with_a_sickle_at_dusk": {
+   "x": 560,
+   "y": 160,
+   "w": 80,
+   "h": 80
+  },
+  "ronin_in_a_straw_hat_walking_at_night_with_a_torch": {
+   "x": 0,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "sake_seller_with_a_big_jug_on_his_back": {
+   "x": 80,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "samurai_guard_on_night_patrol_with_a_spear_and_a_lantern": {
+   "x": 160,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "samurai_lady_guarding_the_house_with_a_naginata": {
+   "x": 240,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "samurai_lord_on_a_night_stroll_with_a_folding_fan": {
+   "x": 320,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "samurai_yokai_hunter_with_a_lantern_and_a_katana": {
+   "x": 400,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "scared_merchant_running_with_his_sandals_in_his_hand": {
+   "x": 480,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "traveller_warming_his_hands_at_a_small_fire": {
+   "x": 560,
+   "y": 240,
+   "w": 80,
+   "h": 80
+  },
+  "village_storyteller_holding_a_candle": {
+   "x": 0,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "woman_holding_a_paper_lantern_on_a_bamboo_pole": {
+   "x": 80,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "woodcutter_carrying_firewood_at_dusk": {
+   "x": 160,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  },
+  "young_couple_sharing_a_paper_umbrella": {
+   "x": 240,
+   "y": 320,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

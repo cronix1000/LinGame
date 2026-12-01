@@ -1,0 +1,102 @@
+{
+ "cell": 112,
+ "columns": 8,
+ "sprites": {
+  "baku_dream_eater_with_an_elephant_trunk_and_tiger_legs": {
+   "x": 0,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "black_okuri_inu_wolf_with_red_eyes": {
+   "x": 112,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "giant_bakekani_crab_spirit_with_huge_claws": {
+   "x": 224,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "giant_omukade_centipede_with_red_legs": {
+   "x": 336,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "giant_toad_spirit_with_warty_brown_skin": {
+   "x": 448,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "giant_tsuchigumo_earth_spider_with_striped_legs": {
+   "x": 560,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "great_tengu_lord_with_wide_black_wings_and_a_feather_fan": {
+   "x": 672,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "great_white_serpent_spirit_coiled_in_a_ring": {
+   "x": 784,
+   "y": 0,
+   "w": 112,
+   "h": 112
+  },
+  "gyuki_ox_spider_with_curved_horns": {
+   "x": 0,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "nine_tailed_golden_fox_spirit": {
+   "x": 112,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "nue_chimera_with_a_monkey_face_tiger_legs_and_a_snake_tail": {
+   "x": 224,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "nurikabe_living_plaster_wall_yokai_with_small_eyes": {
+   "x": 336,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "oboroguruma_ghost_ox_cart_with_a_misty_face": {
+   "x": 448,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "raiju_thunder_wolf_with_dark_blue_fur_and_yellow_lightning": {
+   "x": 560,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "umibozu_sea_giant_emerging_from_a_dark_wave": {
+   "x": 672,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  },
+  "wanyudo_flaming_ox_cart_wheel_with_a_stern_face": {
+   "x": 784,
+   "y": 112,
+   "w": 112,
+   "h": 112
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "black_and_white_striped_parasol": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "black_folding_fan_with_silver_clouds": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dark_blue_umbrella_with_a_white_wave_pattern": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "fan_of_woven_palm_leaf": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_gold_paper": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_of_red_paper": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "large_red_festival_parasol_with_a_long_handle": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "oiled_paper_umbrella_with_a_snake_eye_ring": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "paper_ghost_cut_out_on_a_stick": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "round_paper_fan_with_a_blue_wave": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "round_paper_fan_with_a_red_goldfish": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "round_paper_fan_with_a_white_rabbit": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "white_umbrella_with_falling_maple_leaves": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

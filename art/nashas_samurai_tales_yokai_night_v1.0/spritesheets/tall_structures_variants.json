@@ -1,0 +1,48 @@
+{
+ "cell": 96,
+ "columns": 7,
+ "sprites": {
+  "tall_paper_floor_lantern_on_a_wooden_frame__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_paper_floor_lantern_on_a_wooden_frame__blue_paint": {
+   "x": 96,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_paper_floor_lantern_on_a_wooden_frame__sage_paint": {
+   "x": 192,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_paper_floor_lantern_on_a_wooden_frame__walnut": {
+   "x": 288,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_ladder_against_a_beam__black_paint": {
+   "x": 384,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_ladder_against_a_beam__blue_paint": {
+   "x": 480,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_ladder_against_a_beam__white_paint": {
+   "x": 576,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  }
+ }
+}

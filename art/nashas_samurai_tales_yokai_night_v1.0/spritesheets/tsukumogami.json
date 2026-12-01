@@ -1,0 +1,1056 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "abacus_spirit_with_counting_rods_for_teeth": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "anvil_spirit_with_a_flat_stern_face": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "armour_box_spirit_walking_on_short_legs": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "arrow_quiver_spirit_with_feather_hair": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "awl_spirit_with_a_pointy_nose": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "axe_spirit_with_a_split_log_in_its_mouth": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "back_scratcher_spirit_with_a_claw_hand": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "bamboo_blind_spirit_rolling_up_its_face": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "bamboo_hat_rack_spirit": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "bamboo_whisk_spirit_with_wild_bristle_hair": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "battledore_paddle_spirit_with_a_painted_face": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "bellows_spirit_puffing_its_cheeks": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "big_iron_pot_spirit_with_ladle_arms": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "big_taiko_drum_spirit_with_drumstick_arms": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "boat_oar_spirit_paddling_the_air": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "book_spirit_with_blank_flapping_pages": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "bow_case_spirit_with_strap_arms": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "bow_spirit_with_a_string_mouth": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "bundle_of_firewood_spirit_with_twig_arms": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "candle_stand_spirit_with_a_dripping_wax_beard": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "carp_streamer_spirit_swimming_in_the_air": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "carpenters_plane_spirit_with_a_blade_grin": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "carpenters_square_spirit_bent_like_an_elbow": {
+   "x": 288,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "cart_wheel_spirit_rolling_with_a_face": {
+   "x": 336,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "charcoal_brazier_spirit_with_coal_black_eyes": {
+   "x": 0,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "chisel_spirit_with_a_sharp_chin": {
+   "x": 48,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "clapper_spirit_pair_snapping_like_jaws": {
+   "x": 96,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "clay_jar_spirit_with_a_paper_seal_on_its_mouth": {
+   "x": 144,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "clay_teapot_spirit_with_a_wide_grin": {
+   "x": 192,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_spirit_with_a_stitched_face": {
+   "x": 240,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "clothing_chest_spirit_with_drawer_eyes": {
+   "x": 288,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_spirit_with_a_coin_tongue": {
+   "x": 336,
+   "y": 144,
+   "w": 48,
+   "h": 48
+  },
+  "cotton_towel_spirit_floating_in_the_air": {
+   "x": 0,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "crab_trap_spirit_with_a_crab_inside": {
+   "x": 48,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "cricket_cage_spirit_with_bamboo_bars_for_teeth": {
+   "x": 96,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "cutting_board_spirit_with_knife_marks_for_a_mouth": {
+   "x": 144,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "dustpan_spirit_with_a_wide_mouth": {
+   "x": 192,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "fan_spirit_with_a_painted_face": {
+   "x": 240,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "feather_duster_spirit_with_a_feather_crest": {
+   "x": 288,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "fence_post_spirit_with_a_knot_eye": {
+   "x": 336,
+   "y": 192,
+   "w": 48,
+   "h": 48
+  },
+  "fishing_float_spirit_bobbing": {
+   "x": 0,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "fishing_net_spirit_with_float_eyes": {
+   "x": 48,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "fishing_rod_spirit_with_a_hook_nose": {
+   "x": 96,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "flail_spirit_swinging_its_arm": {
+   "x": 144,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "floating_lantern_boat_spirit": {
+   "x": 192,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "floor_cushion_spirit_with_a_stitched_mouth": {
+   "x": 240,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "floor_lantern_spirit_with_a_square_paper_face": {
+   "x": 288,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "flower_vase_spirit_with_a_single_branch": {
+   "x": 336,
+   "y": 240,
+   "w": 48,
+   "h": 48
+  },
+  "flute_spirit_with_holes_for_eyes": {
+   "x": 0,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "folding_fan_spirit_flapping_like_a_bird": {
+   "x": 48,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "folding_screen_spirit_with_painted_eyes": {
+   "x": 96,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "futon_spirit_with_a_pillow_for_a_face": {
+   "x": 144,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "go_board_spirit_with_stone_eyes": {
+   "x": 192,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "goldfish_bag_spirit_with_a_goldfish_inside": {
+   "x": 240,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "gong_spirit_with_a_round_angry_face": {
+   "x": 288,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "grater_spirit_with_sharp_copper_teeth": {
+   "x": 336,
+   "y": 288,
+   "w": 48,
+   "h": 48
+  },
+  "hairpin_spirit_with_a_dangling_silk_tassel": {
+   "x": 0,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "hakama_trouser_spirit_walking_on_its_own": {
+   "x": 48,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "hammer_spirit_with_a_round_iron_face": {
+   "x": 96,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "hand_bell_spirit_with_a_clapper_tongue": {
+   "x": 144,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "hand_lantern_spirit_on_a_hopping_stick": {
+   "x": 192,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "haori_jacket_spirit_with_empty_sleeves": {
+   "x": 240,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "hearth_spirit_with_fire_tongs_for_arms": {
+   "x": 288,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "helmet_spirit_with_crescent_horns": {
+   "x": 336,
+   "y": 336,
+   "w": 48,
+   "h": 48
+  },
+  "herb_mortar_spirit_with_a_green_tongue": {
+   "x": 0,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "hoe_spirit_hopping_on_its_handle": {
+   "x": 48,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "hood_spirit_with_two_eyes_in_the_dark": {
+   "x": 96,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "horse_bit_spirit_with_a_jingling_grin": {
+   "x": 144,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "hourglass_drum_spirit_with_cord_arms": {
+   "x": 192,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "ink_line_reel_spirit_with_a_long_tongue": {
+   "x": 240,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "ink_stone_spirit_with_an_ink_puddle_mouth": {
+   "x": 288,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face": {
+   "x": 336,
+   "y": 384,
+   "w": 48,
+   "h": 48
+  },
+  "katana_spirit_floating_out_of_its_scabbard": {
+   "x": 0,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "kendama_spirit_with_a_red_ball_on_its_nose": {
+   "x": 48,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "kettle_hook_spirit_hanging_by_its_claw": {
+   "x": 96,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "kimono_spirit_with_empty_sleeves": {
+   "x": 144,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "koto_harp_spirit_with_thirteen_strings": {
+   "x": 192,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "kusarigama_spirit_with_a_chain_tail": {
+   "x": 240,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_tray_spirit_with_tiny_arms": {
+   "x": 288,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "ladder_spirit_walking_on_its_rungs": {
+   "x": 336,
+   "y": 432,
+   "w": 48,
+   "h": 48
+  },
+  "lantern_hook_spirit_curled_like_a_question_mark": {
+   "x": 0,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "loom_spirit_with_threads_for_a_beard": {
+   "x": 48,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "low_shelf_spirit_with_jars_for_eyes": {
+   "x": 96,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "lunch_box_spirit_with_three_stacked_layers": {
+   "x": 144,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "medicine_box_spirit_with_tiny_drawers": {
+   "x": 192,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "millstone_spirit_with_a_round_heavy_face": {
+   "x": 240,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "miso_barrel_spirit_with_a_rope_belt": {
+   "x": 288,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "money_box_spirit_with_a_slot_mouth": {
+   "x": 336,
+   "y": 480,
+   "w": 48,
+   "h": 48
+  },
+  "mortar_spirit_with_a_pestle_club": {
+   "x": 0,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "mosquito_net_spirit_drifting_like_a_ghost": {
+   "x": 48,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "naginata_spirit_with_a_curved_blade_nose": {
+   "x": 96,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "needle_and_thread_spirit_sewing_the_air": {
+   "x": 144,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "noren_curtain_spirit_with_split_cloth_legs": {
+   "x": 192,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "oil_lamp_spirit_with_a_wick_topknot": {
+   "x": 240,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "padlock_spirit_with_a_shackle_smile": {
+   "x": 288,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_chopsticks_spirits_walking_together": {
+   "x": 336,
+   "y": 528,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_dice_spirits_with_dot_eyes": {
+   "x": 0,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_fire_tongs_spirit_snapping": {
+   "x": 48,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "pair_of_scissors_spirit_opening_its_jaws": {
+   "x": 96,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "palanquin_spirit_with_curtain_eyes": {
+   "x": 144,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "paper_kite_spirit_with_a_long_tail": {
+   "x": 192,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "paperweight_spirit_with_a_frog_shape": {
+   "x": 240,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "pickle_barrel_spirit_with_a_stone_hat": {
+   "x": 288,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "pinwheel_spirit_with_a_spinning_face": {
+   "x": 336,
+   "y": 576,
+   "w": 48,
+   "h": 48
+  },
+  "red_parasol_spirit_spinning_on_its_tip": {
+   "x": 0,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "rice_bowl_spirit_with_chopsticks_for_arms": {
+   "x": 48,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "rice_paddle_spirit_with_a_wide_face": {
+   "x": 96,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "rice_pot_spirit_with_a_lid_hat_and_two_little_feet": {
+   "x": 144,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "roof_tile_spirit_with_a_curled_lip": {
+   "x": 192,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "rope_coil_spirit_with_a_knot_nose": {
+   "x": 240,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "rope_ladder_spirit_dangling": {
+   "x": 288,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "round_paper_fan_spirit_with_a_big_mouth": {
+   "x": 336,
+   "y": 624,
+   "w": 48,
+   "h": 48
+  },
+  "saddle_spirit_with_stirrup_feet": {
+   "x": 0,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "sake_bottle_spirit_with_rosy_cheeks": {
+   "x": 48,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "sake_cup_spirit_with_stubby_legs": {
+   "x": 96,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "sandal_shelf_spirit_with_sandals_for_teeth": {
+   "x": 144,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "sash_spirit_coiling_like_a_snake": {
+   "x": 192,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "saw_spirit_with_a_jagged_grin": {
+   "x": 240,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "scarecrow_spirit_hopping_on_one_pole": {
+   "x": 288,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "scroll_spirit_unrolling_its_long_tongue": {
+   "x": 336,
+   "y": 672,
+   "w": 48,
+   "h": 48
+  },
+  "seal_stamp_spirit_with_a_square_face": {
+   "x": 0,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "sewing_box_spirit_with_pins_for_hair": {
+   "x": 48,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "shamisen_spirit_with_three_strings_for_hair": {
+   "x": 96,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "shuttlecock_spirit_with_feather_hair": {
+   "x": 144,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "sickle_spirit_with_a_curved_grin": {
+   "x": 192,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "sieve_spirit_with_many_tiny_holes_for_eyes": {
+   "x": 240,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "sliding_paper_door_spirit_with_eyes_in_the_paper": {
+   "x": 288,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "smoke_bomb_spirit_with_a_fuse_topknot": {
+   "x": 336,
+   "y": 720,
+   "w": 48,
+   "h": 48
+  },
+  "snow_lantern_spirit_with_an_icicle_beard": {
+   "x": 0,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "snowman_spirit_made_of_two_snowballs": {
+   "x": 48,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "sock_spirit_with_split_toe_ears": {
+   "x": 96,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "soup_bowl_spirit_with_a_round_lid": {
+   "x": 144,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "spear_spirit_with_a_red_tassel_beard": {
+   "x": 192,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_spirit_wobbling_on_its_point": {
+   "x": 240,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_wheel_spirit_with_spokes_for_hair": {
+   "x": 288,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "steamer_basket_spirit_with_round_open_eyes": {
+   "x": 336,
+   "y": 768,
+   "w": 48,
+   "h": 48
+  },
+  "stone_basin_spirit_with_a_ladle_tongue": {
+   "x": 0,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_basket_spirit_with_a_woven_grin": {
+   "x": 48,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_boot_spirit_stomping_through_snow": {
+   "x": 96,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_broom_spirit_with_straw_hair": {
+   "x": 144,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_doll_spirit_walking_stiffly": {
+   "x": 192,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_hat_spirit_with_a_face_under_the_brim": {
+   "x": 240,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_horse_toy_spirit": {
+   "x": 288,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_raincoat_spirit_with_straw_arms": {
+   "x": 336,
+   "y": 816,
+   "w": 48,
+   "h": 48
+  },
+  "straw_rice_bale_spirit_with_rope_belt": {
+   "x": 0,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "straw_target_spirit_with_an_arrow_in_it": {
+   "x": 48,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "sword_guard_spirit_with_a_round_face": {
+   "x": 96,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "tatami_mat_spirit_rolling_along": {
+   "x": 144,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "tea_caddy_spirit_with_a_lid_hat": {
+   "x": 192,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "teacup_spirit_with_one_big_eye": {
+   "x": 240,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "thimble_spirit_with_a_dimpled_face": {
+   "x": 288,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "throwing_star_spirit_spinning": {
+   "x": 336,
+   "y": 864,
+   "w": 48,
+   "h": 48
+  },
+  "tobacco_pipe_spirit_with_a_brass_nose": {
+   "x": 0,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "toy_drum_spirit_with_two_swinging_cords": {
+   "x": 48,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "travel_cape_spirit_flapping_in_the_wind": {
+   "x": 96,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_box_spirit_with_a_gold_tooth_grin": {
+   "x": 144,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "umbrella_rack_spirit_with_umbrellas_for_arms": {
+   "x": 192,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "walking_staff_spirit_with_a_knob_nose": {
+   "x": 240,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "war_conch_spirit_blowing_itself": {
+   "x": 288,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "war_fan_spirit_with_a_moon_design": {
+   "x": 336,
+   "y": 912,
+   "w": 48,
+   "h": 48
+  },
+  "wash_tub_spirit_with_water_splashing": {
+   "x": 0,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "water_jar_spirit_with_a_ladle_tongue": {
+   "x": 48,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "well_bucket_spirit_climbing_its_rope": {
+   "x": 96,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "wind_chime_spirit_ringing_its_tongue": {
+   "x": 144,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "winnowing_basket_spirit_with_a_wide_mouth": {
+   "x": 192,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_bucket_spirit_with_rope_arms": {
+   "x": 240,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_carrying_frame_spirit_walking_on_its_straps": {
+   "x": 288,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_clog_spirit_with_a_long_tongue": {
+   "x": 336,
+   "y": 960,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_comb_spirit_with_a_toothy_grin": {
+   "x": 0,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_doll_spirit_with_a_painted_smile": {
+   "x": 48,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_gate_bar_spirit_sliding_sideways": {
+   "x": 96,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_key_spirit_with_a_keyhole_eye": {
+   "x": 144,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_ladle_spirit_hopping_on_its_handle": {
+   "x": 192,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_shield_spirit_with_knot_eyes": {
+   "x": 240,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  },
+  "writing_brush_spirit_with_a_black_tuft": {
+   "x": 288,
+   "y": 1008,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

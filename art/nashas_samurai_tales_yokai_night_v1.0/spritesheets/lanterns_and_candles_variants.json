@@ -1,0 +1,42 @@
+{
+ "cell": 48,
+ "columns": 6,
+ "sprites": {
+  "square_paper_lantern_with_a_wooden_frame__black_paint": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "square_paper_lantern_with_a_wooden_frame__blue_paint": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "square_paper_lantern_with_a_wooden_frame__sage_paint": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_lamp_stand_with_a_paper_shade__black_paint": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_lamp_stand_with_a_paper_shade__blue_paint": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_lamp_stand_with_a_paper_shade__sage_paint": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

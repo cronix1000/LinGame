@@ -1,0 +1,108 @@
+{
+ "cell": 96,
+ "columns": 8,
+ "sprites": {
+  "tall_bundle_of_bamboo_poles_leaning_on_a_rack": {
+   "x": 0,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_carved_wooden_post_with_a_lantern_hook": {
+   "x": 96,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_fire_watch_tower_of_wood_with_a_bell": {
+   "x": 192,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_folding_screen_of_plain_gold_paper": {
+   "x": 288,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_lookout_platform_of_bamboo_with_a_ladder": {
+   "x": 384,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_noren_curtain_hanging_from_a_wooden_frame": {
+   "x": 480,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_paper_floor_lantern_on_a_wooden_frame": {
+   "x": 576,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_rack_of_drying_fishing_nets": {
+   "x": 672,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  "tall_rack_of_hanging_daikon_radishes": {
+   "x": 0,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_reed_fence_panel": {
+   "x": 96,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_scarecrow_with_a_one_eyed_paper_face": {
+   "x": 192,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_stone_lantern_overgrown_with_ivy_and_ferns": {
+   "x": 288,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_stone_pillar_with_ivy": {
+   "x": 384,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_well_frame_with_a_pulley_and_a_rope": {
+   "x": 480,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_ladder_against_a_beam": {
+   "x": 576,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_pole_with_a_hanging_iron_lantern": {
+   "x": 672,
+   "y": 96,
+   "w": 96,
+   "h": 96
+  },
+  "tall_wooden_shelf_of_drying_gourds": {
+   "x": 0,
+   "y": 192,
+   "w": 96,
+   "h": 96
+  }
+ }
+}

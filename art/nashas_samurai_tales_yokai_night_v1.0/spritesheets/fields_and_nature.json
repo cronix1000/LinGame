@@ -1,0 +1,48 @@
+{
+ "cell": 80,
+ "columns": 7,
+ "sprites": {
+  "wide_bamboo_thicket_with_a_narrow_path": {
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_fallen_log_covered_in_moss_and_mushrooms": {
+   "x": 80,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_flooded_rice_paddy_with_young_green_shoots": {
+   "x": 160,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_garden_of_tall_pampas_grass": {
+   "x": 240,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_haystack_under_a_straw_cover": {
+   "x": 320,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_heap_of_red_and_gold_autumn_leaves": {
+   "x": 400,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  },
+  "wide_patch_of_green_kabocha_squash_on_the_vine": {
+   "x": 480,
+   "y": 0,
+   "w": 80,
+   "h": 80
+  }
+ }
+}

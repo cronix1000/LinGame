@@ -1,0 +1,78 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bamboo_water_squirt_toy": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cloth_ball_with_a_stitched_pattern": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "coin_purse_of_red_brocade": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folded_paper_frog": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "folded_paper_helmet": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "lacquered_box_of_festival_sweets": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "paper_scoop_for_catching_goldfish": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "pinwheel_of_red_and_white_paper": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "spinning_top_of_painted_wood": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "string_of_square_holed_coins": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "toy_wooden_sword_with_a_red_handle": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "wooden_pull_toy_shaped_like_a_horse": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

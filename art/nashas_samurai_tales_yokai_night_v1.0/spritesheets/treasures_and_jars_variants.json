@@ -1,0 +1,138 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "red_silk_pouch_tied_with_cord__baby_blue": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__beige": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__blue": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__brown": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__green": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__mint": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__navy": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__olive": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__pastel_pink": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__purple": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__teal": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__turquoise": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "red_silk_pouch_tied_with_cord__yellow": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord__black_paint": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord__blue_paint": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord__cherry": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord__gray_paint": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "small_wooden_box_tied_with_red_cord__sage_paint": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_chest_of_black_lacquer__black_paint": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_chest_of_black_lacquer__blue_paint": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_chest_of_black_lacquer__walnut": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "treasure_chest_of_black_lacquer__white_paint": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

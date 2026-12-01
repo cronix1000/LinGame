@@ -1,0 +1,138 @@
+{
+ "cell": 48,
+ "columns": 8,
+ "sprites": {
+  "bamboo_shoot_spirit_peeking_from_its_husk": {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "chestnut_spirit_with_a_spiky_burr_hat": {
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "clam_shell_spirit_with_a_pearl_tongue": {
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "cucumber_spirit_running_away": {
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "dumpling_skewer_spirit_with_three_dumpling_faces": {
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "eggplant_spirit_with_a_purple_belly": {
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "fried_tofu_spirit_with_a_fox_ear_shape": {
+   "x": 288,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "grilled_fish_spirit_on_its_own_skewer": {
+   "x": 336,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  "mushroom_spirit_with_a_spotted_cap": {
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "octopus_pot_spirit_with_a_tentacle_hand": {
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "persimmon_spirit_with_a_leaf_cap": {
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "radish_spirit_with_leafy_hair": {
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "rice_ball_spirit_with_a_seaweed_belt": {
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "rice_cake_mallet_spirit_pounding": {
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "rice_cake_mortar_spirit_with_a_sticky_mouth": {
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "salt_jar_spirit_sprinkling_salt": {
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48
+  },
+  "sea_urchin_spirit_with_needle_hair": {
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "soy_sauce_jug_spirit_with_a_cork_nose": {
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "squash_spirit_with_a_carved_grin": {
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "squid_spirit_drying_on_a_string": {
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "sugar_candy_stick_spirit_with_a_swirl_face": {
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  },
+  "sweet_potato_spirit_with_a_roasted_brown_skin": {
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48
+  }
+ }
+}
