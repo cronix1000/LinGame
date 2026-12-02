@@ -3,7 +3,7 @@ extends Node2D
 
 @export var barrier: BossBarrier
 @export var boss: BossBase
-@onready var entrance : Area2D
+@onready var entrance: Area2D = $aggro_zone
 
 signal boss_fight_started;
 signal boss_fight_ended;
@@ -11,6 +11,10 @@ signal boss_fight_ended;
 var _fight_active := false
 
 #@onready var _ui_layer: CanvasLayer = $UILayer
+
+func _ready() -> void:
+	if boss:
+		boss.boss_fight_ended.connect(_end_fight)
 
 func _start_fight() -> void:
 	if _fight_active:
@@ -26,6 +30,7 @@ func _end_fight() -> void:
 		return;
 	_fight_active = false
 	barrier.deactivate();
+	entrance.set_deferred("monitoring", false)
 
 func _on_aggro_zone_body_entered(body: Node2D) -> void:
 	print("hit")

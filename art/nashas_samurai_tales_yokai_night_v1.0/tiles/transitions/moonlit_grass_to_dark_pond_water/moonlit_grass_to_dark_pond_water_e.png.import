@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6dqy0620ia84"
-path="res://.godot/imported/moonlit_grass_to_dark_pond_water_e.png-9ab8698e3de217dc7be62aa790a35bbd.ctex"
+path="res://.godot/imported/moonlit_grass_to_dark_pond_water_e.png-07567e97e5fcd49b2136fc5d0248da9d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/moonlit_grass_to_dark_pond_water/moonlit_grass_to_dark_pond_water_e.png"
-dest_files=["res://.godot/imported/moonlit_grass_to_dark_pond_water_e.png-9ab8698e3de217dc7be62aa790a35bbd.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/moonlit_grass_to_dark_pond_water/moonlit_grass_to_dark_pond_water_e.png"
+dest_files=["res://.godot/imported/moonlit_grass_to_dark_pond_water_e.png-07567e97e5fcd49b2136fc5d0248da9d.ctex"]
 
 [params]
 

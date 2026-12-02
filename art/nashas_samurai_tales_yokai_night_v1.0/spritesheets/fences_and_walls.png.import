@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7klhmoarx3tt"
-path="res://.godot/imported/fences_and_walls.png-a5e7f66d4de1a889a1fdd4a294b2acec.ctex"
+path="res://.godot/imported/fences_and_walls.png-a6a9b549057477e34e32f30594cb3631.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/fences_and_walls.png"
-dest_files=["res://.godot/imported/fences_and_walls.png-a5e7f66d4de1a889a1fdd4a294b2acec.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/fences_and_walls.png"
+dest_files=["res://.godot/imported/fences_and_walls.png-a6a9b549057477e34e32f30594cb3631.ctex"]
 
 [params]
 

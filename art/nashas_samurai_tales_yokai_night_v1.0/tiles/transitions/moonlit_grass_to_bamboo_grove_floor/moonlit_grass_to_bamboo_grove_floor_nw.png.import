@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://g3yffr2bu46i"
-path="res://.godot/imported/moonlit_grass_to_bamboo_grove_floor_nw.png-2f0020bc6446b227b6987a53d05b8621.ctex"
+path="res://.godot/imported/moonlit_grass_to_bamboo_grove_floor_nw.png-856e8b780a28daefadebe5ed660454e4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/moonlit_grass_to_bamboo_grove_floor/moonlit_grass_to_bamboo_grove_floor_nw.png"
-dest_files=["res://.godot/imported/moonlit_grass_to_bamboo_grove_floor_nw.png-2f0020bc6446b227b6987a53d05b8621.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/moonlit_grass_to_bamboo_grove_floor/moonlit_grass_to_bamboo_grove_floor_nw.png"
+dest_files=["res://.godot/imported/moonlit_grass_to_bamboo_grove_floor_nw.png-856e8b780a28daefadebe5ed660454e4.ctex"]
 
 [params]
 

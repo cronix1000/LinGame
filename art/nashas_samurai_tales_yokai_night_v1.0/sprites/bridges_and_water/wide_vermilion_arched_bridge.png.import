@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1ipf4eejkosg"
-path="res://.godot/imported/wide_vermilion_arched_bridge.png-04f3bcec2c62c899bfaf716611724e24.ctex"
+path="res://.godot/imported/wide_vermilion_arched_bridge.png-589db256b06a8b6e722b1fbe12d4ad52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/bridges_and_water/wide_vermilion_arched_bridge.png"
-dest_files=["res://.godot/imported/wide_vermilion_arched_bridge.png-04f3bcec2c62c899bfaf716611724e24.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/bridges_and_water/wide_vermilion_arched_bridge.png"
+dest_files=["res://.godot/imported/wide_vermilion_arched_bridge.png-589db256b06a8b6e722b1fbe12d4ad52.ctex"]
 
 [params]
 

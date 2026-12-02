@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cclkil58le38a"
-path="res://.godot/imported/black_crow_feather.png-e90847f4a920b9a286401dc29a1f6127.ctex"
+path="res://.godot/imported/black_crow_feather.png-c4e5d5aa2e1b3153e74a5f5afbc6b296.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/black_crow_feather.png"
-dest_files=["res://.godot/imported/black_crow_feather.png-e90847f4a920b9a286401dc29a1f6127.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/black_crow_feather.png"
+dest_files=["res://.godot/imported/black_crow_feather.png-c4e5d5aa2e1b3153e74a5f5afbc6b296.ctex"]
 
 [params]
 

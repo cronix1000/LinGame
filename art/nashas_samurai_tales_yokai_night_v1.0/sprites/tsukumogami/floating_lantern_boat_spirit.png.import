@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dt434i55tuvem"
-path="res://.godot/imported/floating_lantern_boat_spirit.png-7d1317d92cf379e5ad6393d7073dd855.ctex"
+path="res://.godot/imported/floating_lantern_boat_spirit.png-20bc726f337f4af238c5f2a74523b580.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/floating_lantern_boat_spirit.png"
-dest_files=["res://.godot/imported/floating_lantern_boat_spirit.png-7d1317d92cf379e5ad6393d7073dd855.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/floating_lantern_boat_spirit.png"
+dest_files=["res://.godot/imported/floating_lantern_boat_spirit.png-20bc726f337f4af238c5f2a74523b580.ctex"]
 
 [params]
 

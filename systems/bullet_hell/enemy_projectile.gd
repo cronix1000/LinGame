@@ -2,6 +2,9 @@ extends Area2D
 
 @export var damage = 1;
 @export var spin_speed := 10;
+@export var timer_total := 3
+
+var timer := 0.0
 var velocity = Vector2.ZERO
 
 @onready var sprite : Sprite2D = $Sprite2D
@@ -13,6 +16,9 @@ func shoot(start_pos: Vector2, dir: Vector2, speed: float) -> void:
 func _physics_process(delta: float) -> void:
 	global_position += velocity * delta
 	sprite.rotation += spin_speed * delta
+	timer += delta
+	if(timer >= timer_total):
+		queue_free()
 
 
 func _on_body_entered(body: Node2D) -> void:
@@ -20,3 +26,4 @@ func _on_body_entered(body: Node2D) -> void:
 	if hp:
 		hp.take_damage(damage)
 	queue_free()
+	

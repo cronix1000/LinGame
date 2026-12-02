@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfxp7je6gqrqj"
-path="res://.godot/imported/wooden_crate_of_live_eels.png-42dc48afcf3fc11ca8df5a2b973149e0.ctex"
+path="res://.godot/imported/wooden_crate_of_live_eels.png-cc2ae817168053e88a471a521249cc2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_crate_of_live_eels.png"
-dest_files=["res://.godot/imported/wooden_crate_of_live_eels.png-42dc48afcf3fc11ca8df5a2b973149e0.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_crate_of_live_eels.png"
+dest_files=["res://.godot/imported/wooden_crate_of_live_eels.png-cc2ae817168053e88a471a521249cc2c.ctex"]
 
 [params]
 

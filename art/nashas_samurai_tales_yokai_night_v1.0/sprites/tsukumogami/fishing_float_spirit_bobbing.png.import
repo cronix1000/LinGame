@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c28qdygp6kksr"
-path="res://.godot/imported/fishing_float_spirit_bobbing.png-78fa83d3f86e0d85cfde8eebe8961236.ctex"
+path="res://.godot/imported/fishing_float_spirit_bobbing.png-4f9df6b3dcf961a45f27507a3a933c81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_float_spirit_bobbing.png"
-dest_files=["res://.godot/imported/fishing_float_spirit_bobbing.png-78fa83d3f86e0d85cfde8eebe8961236.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_float_spirit_bobbing.png"
+dest_files=["res://.godot/imported/fishing_float_spirit_bobbing.png-4f9df6b3dcf961a45f27507a3a933c81.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byo5yivt7537"
-path="res://.godot/imported/treasures_and_jars.png-9feffb9bea761be63c7e40a03a50f1de.ctex"
+path="res://.godot/imported/treasures_and_jars.png-f406ca6af700fa5134693b9ba24e2e03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/treasures_and_jars.png"
-dest_files=["res://.godot/imported/treasures_and_jars.png-9feffb9bea761be63c7e40a03a50f1de.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/treasures_and_jars.png"
+dest_files=["res://.godot/imported/treasures_and_jars.png-f406ca6af700fa5134693b9ba24e2e03.ctex"]
 
 [params]
 

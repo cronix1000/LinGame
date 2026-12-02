@@ -4,19 +4,20 @@
 [ext_resource type="Texture2D" uid="uid://bf4wam0htqayo" path="res://systems/shooter/rock.png" id="2_bey7g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o2m6f"]
-size = Vector2(15, 15)
+size = Vector2(8, 7.875)
 
 [node name="Item" type="Node2D" unique_id=658017414]
 script = ExtResource("1_jdtlw")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2051708015]
 texture_filter = 1
-scale = Vector2(0.5, 0.5)
+position = Vector2(1.1920929e-07, 2.9802322e-08)
+scale = Vector2(0.23437503, 0.21875)
 texture = ExtResource("2_bey7g")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1940084243]
 collision_layer = 64
-collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1829894137]
+position = Vector2(0, 0.0625)
 shape = SubResource("RectangleShape2D_o2m6f")

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnly1u08w3abg"
-path="res://.godot/imported/floor_lantern_spirit_with_a_square_paper_face.png-e3b25fcce05ea3d55804f3f9b858073c.ctex"
+path="res://.godot/imported/floor_lantern_spirit_with_a_square_paper_face.png-da81d098eabb49f27088761ddc03d89d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/floor_lantern_spirit_with_a_square_paper_face.png"
-dest_files=["res://.godot/imported/floor_lantern_spirit_with_a_square_paper_face.png-e3b25fcce05ea3d55804f3f9b858073c.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/floor_lantern_spirit_with_a_square_paper_face.png"
+dest_files=["res://.godot/imported/floor_lantern_spirit_with_a_square_paper_face.png-da81d098eabb49f27088761ddc03d89d.ctex"]
 
 [params]
 

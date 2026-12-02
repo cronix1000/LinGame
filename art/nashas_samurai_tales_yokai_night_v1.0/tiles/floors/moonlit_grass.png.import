@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byme4yum00ukj"
-path="res://.godot/imported/moonlit_grass.png-00b7669bcd8c83a37e5562ab6d74ccef.ctex"
+path="res://.godot/imported/moonlit_grass.png-0bf3b58199a501e3ed9f789c2493e48d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/moonlit_grass.png"
-dest_files=["res://.godot/imported/moonlit_grass.png-00b7669bcd8c83a37e5562ab6d74ccef.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/moonlit_grass.png"
+dest_files=["res://.godot/imported/moonlit_grass.png-0bf3b58199a501e3ed9f789c2493e48d.ctex"]
 
 [params]
 

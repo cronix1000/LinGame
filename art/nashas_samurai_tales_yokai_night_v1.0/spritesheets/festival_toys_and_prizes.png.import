@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nrss72a3c7ax"
-path="res://.godot/imported/festival_toys_and_prizes.png-b498f28dd702dc1429a259d2abfa6aaa.ctex"
+path="res://.godot/imported/festival_toys_and_prizes.png-3e3b26cc91b8d8858f68ccd4b489fdf6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/festival_toys_and_prizes.png"
-dest_files=["res://.godot/imported/festival_toys_and_prizes.png-b498f28dd702dc1429a259d2abfa6aaa.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/festival_toys_and_prizes.png"
+dest_files=["res://.godot/imported/festival_toys_and_prizes.png-3e3b26cc91b8d8858f68ccd4b489fdf6.ctex"]
 
 [params]
 

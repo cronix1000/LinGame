@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pg0pg7lqlkn"
-path="res://.godot/imported/fish_shaped_weather_vane.png-247068f7b26f2ce3f52f2af8045f31c6.ctex"
+path="res://.godot/imported/fish_shaped_weather_vane.png-0d62a3ae55141b6b42a5b2fef7c22904.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/fish_shaped_weather_vane.png"
-dest_files=["res://.godot/imported/fish_shaped_weather_vane.png-247068f7b26f2ce3f52f2af8045f31c6.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/fish_shaped_weather_vane.png"
+dest_files=["res://.godot/imported/fish_shaped_weather_vane.png-0d62a3ae55141b6b42a5b2fef7c22904.ctex"]
 
 [params]
 

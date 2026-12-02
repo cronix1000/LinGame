@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfon7wbmr08jy"
-path="res://.godot/imported/sake_cup_with_a_moon_reflection.png-6d1a67071f197e47d44d1ad86b2f25da.ctex"
+path="res://.godot/imported/sake_cup_with_a_moon_reflection.png-59deea7b37b9d5efe8e281def1b081b4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/sake_cup_with_a_moon_reflection.png"
-dest_files=["res://.godot/imported/sake_cup_with_a_moon_reflection.png-6d1a67071f197e47d44d1ad86b2f25da.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/sake_cup_with_a_moon_reflection.png"
+dest_files=["res://.godot/imported/sake_cup_with_a_moon_reflection.png-59deea7b37b9d5efe8e281def1b081b4.ctex"]
 
 [params]
 

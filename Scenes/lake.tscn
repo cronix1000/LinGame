@@ -280,6 +280,7 @@
 [ext_resource type="Texture2D" uid="uid://dj1rrcx0rplxa" path="res://Trees/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_070.png" id="277_b18yy"]
 [ext_resource type="PackedScene" uid="uid://5e21yk688rb0" path="res://systems/Yokais/kappa/bridge_barrier.tscn" id="277_i21pa"]
 [ext_resource type="Texture2D" uid="uid://wduc3boi8ohv" path="res://Trees/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_071.png" id="278_0evgy"]
+[ext_resource type="PackedScene" uid="uid://cxxt1iqjrmfnu" path="res://systems/inventory/item.tscn" id="279_g3lth"]
 [ext_resource type="Texture2D" uid="uid://ca6d4udcjtfcw" path="res://Trees/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_072.png" id="279_ox37a"]
 [ext_resource type="Texture2D" uid="uid://ddfsken46clfb" path="res://Trees/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_073.png" id="280_kyasx"]
 [ext_resource type="Texture2D" uid="uid://5lgy1rknnr7g" path="res://Trees/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_074.png" id="281_0qv30"]
@@ -4337,7 +4338,7 @@ sources/0 = SubResource("TileSetAtlasSource_wvy12")
 sources/1 = SubResource("TileSetAtlasSource_q0o57")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rik14"]
-size = Vector2(166, 39)
+size = Vector2(171, 27)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ytcmp"]
 texture = ExtResource("59_v844t")
@@ -4510,6 +4511,7 @@ size = Vector2(11, 33)
 [node name="Lake Kappa Fight" type="Node2D" unique_id=1475879126]
 
 [node name="Control" type="CanvasLayer" parent="." unique_id=1777015802]
+visible = false
 
 [node name="PlayerUi" parent="Control" unique_id=1713783043 instance=ExtResource("301_i21pa")]
 anchors_preset = -1
@@ -4566,7 +4568,7 @@ color = Color(0.40539926, 0.059615314, 0.99999994, 1)
 energy = 0.58
 
 [node name="Player" parent="." unique_id=2062489982 instance=ExtResource("296_xir8q")]
-position = Vector2(335, -3)
+position = Vector2(193, 16)
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=46124859]
 zoom = Vector2(1.78, 1.78)
@@ -4582,11 +4584,13 @@ bridge = NodePath("BRIDGE")
 colider = NodePath("StaticBody2D2/CollisionShape2D")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="BossArena/BridgeBarrier" unique_id=1151182715]
+position = Vector2(8, -2.0000005)
+scale = Vector2(1, 0.67999953)
 collision_layer = 128
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossArena/BridgeBarrier/StaticBody2D2" unique_id=620373561]
-position = Vector2(137, 10.5)
+position = Vector2(132.5, 14.5)
 shape = SubResource("RectangleShape2D_rik14")
 disabled = true
 
@@ -4603,7 +4607,7 @@ tile_map_data = PackedByteArray("AAAHAP//CAAAAAAAAAAGAP//BwAAAAAAAAAFAP//BwAAAAA
 tile_set = SubResource("TileSet_2jnuk")
 
 [node name="Railing2" type="TileMapLayer" parent="BossArena/BridgeBarrier/BRIDGE" unique_id=1617215948]
-z_index = 1
+z_index = 2
 position = Vector2(-15, 24)
 tile_map_data = PackedByteArray("AAAHAAAABQAAAAAAAAAGAAAABAAAAAAAAAAFAAAABAAAAAAAAAAEAAAABAAAAAAAAAADAAAABAAAAAAAAAACAAAAAwAAAAAAAAAHAP//AgAAAAAAAAAGAP//AQAAAAAAAAAFAP//AQAAAAAAAAAEAP//AQAAAAAAAAADAP//AQAAAAAAAAACAP//AAAAAAAAAAA=")
 tile_set = SubResource("TileSet_2jnuk")
@@ -4614,6 +4618,7 @@ water_markers_parent = NodePath("../WaterSpots")
 rock_markers_parent = NodePath("../LandSpots")
 water_attack_duration = 4
 rocks_per_jump = 4
+time_before_self_jump_total = 5
 max_push_speed = 90.0
 shove_fade = 4.0
 drain_per_second = 0.15
@@ -4644,7 +4649,7 @@ collision_layer = 0
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BossArena/aggro_zone" unique_id=403265664]
-position = Vector2(45.5, 15.5)
+position = Vector2(42, 16)
 shape = SubResource("RectangleShape2D_o2m6f")
 
 [node name="WaterSpots" type="Node2D" parent="BossArena" unique_id=1194967658]
@@ -4682,6 +4687,12 @@ position = Vector2(-79, 48)
 position = Vector2(56, 50)
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=991299600]
+
+[node name="Item" parent="." unique_id=1296836601 instance=ExtResource("279_g3lth")]
+position = Vector2(30, 0)
+
+[node name="Item2" parent="." unique_id=658017414 instance=ExtResource("279_g3lth")]
+position = Vector2(34, 7)
 
 [connection signal="body_entered" from="BossArena/aggro_zone" to="BossArena" method="_on_aggro_zone_body_entered"]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bh74s0jt7614"
-path="res://.godot/imported/covered_well_with_a_wooden_lid.png-9aa8b0fc2d6039061ffb0b46a3a2f7cc.ctex"
+path="res://.godot/imported/covered_well_with_a_wooden_lid.png-ae03536fcd071e3865e244cdd518c872.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/covered_well_with_a_wooden_lid.png"
-dest_files=["res://.godot/imported/covered_well_with_a_wooden_lid.png-9aa8b0fc2d6039061ffb0b46a3a2f7cc.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/covered_well_with_a_wooden_lid.png"
+dest_files=["res://.godot/imported/covered_well_with_a_wooden_lid.png-ae03536fcd071e3865e244cdd518c872.ctex"]
 
 [params]
 

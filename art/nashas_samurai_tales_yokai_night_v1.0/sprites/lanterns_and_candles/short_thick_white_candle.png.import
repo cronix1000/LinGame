@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmvgk788g6h0i"
-path="res://.godot/imported/short_thick_white_candle.png-1a14393553aa432d4f61fe2ea3437b16.ctex"
+path="res://.godot/imported/short_thick_white_candle.png-5533a6b8044c57003a38187c8795fca4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/short_thick_white_candle.png"
-dest_files=["res://.godot/imported/short_thick_white_candle.png-1a14393553aa432d4f61fe2ea3437b16.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/short_thick_white_candle.png"
+dest_files=["res://.godot/imported/short_thick_white_candle.png-5533a6b8044c57003a38187c8795fca4.ctex"]
 
 [params]
 

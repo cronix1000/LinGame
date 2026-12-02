@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://beemxh7m4omot"
-path="res://.godot/imported/wicker_basket_of_autumn_mushrooms.png-f7441acdba2f4469fae6caa538ecbbd7.ctex"
+path="res://.godot/imported/wicker_basket_of_autumn_mushrooms.png-b39d3906494d5ade915218685a8b9752.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wicker_basket_of_autumn_mushrooms.png"
-dest_files=["res://.godot/imported/wicker_basket_of_autumn_mushrooms.png-f7441acdba2f4469fae6caa538ecbbd7.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wicker_basket_of_autumn_mushrooms.png"
+dest_files=["res://.godot/imported/wicker_basket_of_autumn_mushrooms.png-b39d3906494d5ade915218685a8b9752.ctex"]
 
 [params]
 

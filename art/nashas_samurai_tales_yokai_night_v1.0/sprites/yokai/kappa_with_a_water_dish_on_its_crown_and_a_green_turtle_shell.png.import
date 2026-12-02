@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhii3jvvicg6a"
-path="res://.godot/imported/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png-9c9ca725ef3ef48ad39ea6cab3eb5bd2.ctex"
+path="res://.godot/imported/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png-c3a20aa20f70a361371757c3caded9c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png"
-dest_files=["res://.godot/imported/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png-9c9ca725ef3ef48ad39ea6cab3eb5bd2.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png"
+dest_files=["res://.godot/imported/kappa_with_a_water_dish_on_its_crown_and_a_green_turtle_shell.png-c3a20aa20f70a361371757c3caded9c2.ctex"]
 
 [params]
 

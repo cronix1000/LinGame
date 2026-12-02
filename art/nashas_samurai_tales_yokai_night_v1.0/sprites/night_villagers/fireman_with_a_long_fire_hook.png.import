@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://umtepxo8qcsp"
-path="res://.godot/imported/fireman_with_a_long_fire_hook.png-607e69b36487f1494f1344f1c1134424.ctex"
+path="res://.godot/imported/fireman_with_a_long_fire_hook.png-fff78c903281163e2203d5c32308624f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/fireman_with_a_long_fire_hook.png"
-dest_files=["res://.godot/imported/fireman_with_a_long_fire_hook.png-607e69b36487f1494f1344f1c1134424.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/fireman_with_a_long_fire_hook.png"
+dest_files=["res://.godot/imported/fireman_with_a_long_fire_hook.png-fff78c903281163e2203d5c32308624f.ctex"]
 
 [params]
 

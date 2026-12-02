@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sw504ki52pux"
-path="res://.godot/imported/scoop_of_red_azuki_beans.png-6ae0f49837f578e6a899c60a6f523ecc.ctex"
+path="res://.godot/imported/scoop_of_red_azuki_beans.png-277d3889684e93c058f7d1711a79c605.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/scoop_of_red_azuki_beans.png"
-dest_files=["res://.godot/imported/scoop_of_red_azuki_beans.png-6ae0f49837f578e6a899c60a6f523ecc.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/scoop_of_red_azuki_beans.png"
+dest_files=["res://.godot/imported/scoop_of_red_azuki_beans.png-277d3889684e93c058f7d1711a79c605.ctex"]
 
 [params]
 

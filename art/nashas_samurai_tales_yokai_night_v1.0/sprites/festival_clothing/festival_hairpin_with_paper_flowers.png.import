@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://db7ewyi0712n5"
-path="res://.godot/imported/festival_hairpin_with_paper_flowers.png-0e9f28d28578f8b9c483dbd4dcbe2b24.ctex"
+path="res://.godot/imported/festival_hairpin_with_paper_flowers.png-612edd885ebf01a71160e85bed56648b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/festival_hairpin_with_paper_flowers.png"
-dest_files=["res://.godot/imported/festival_hairpin_with_paper_flowers.png-0e9f28d28578f8b9c483dbd4dcbe2b24.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/festival_hairpin_with_paper_flowers.png"
+dest_files=["res://.godot/imported/festival_hairpin_with_paper_flowers.png-612edd885ebf01a71160e85bed56648b.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7vg08rjgcq56"
-path="res://.godot/imported/Witch_nohat_6.png-63bdca03da8f700796bea71b06c733ec.ctex"
+path="res://.godot/imported/Witch_nohat_6.png-bd5edb78b8641e657950b432c7d9d7c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Bar copy/Halloween2019/Witch_nohat/Witch_nohat_6.png"
-dest_files=["res://.godot/imported/Witch_nohat_6.png-63bdca03da8f700796bea71b06c733ec.ctex"]
+source_file="res://Art/Bar copy/Halloween2019/Witch_nohat/Witch_nohat_6.png"
+dest_files=["res://.godot/imported/Witch_nohat_6.png-bd5edb78b8641e657950b432c7d9d7c7.ctex"]
 
 [params]
 

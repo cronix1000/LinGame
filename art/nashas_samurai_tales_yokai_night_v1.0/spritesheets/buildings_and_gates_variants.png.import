@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkv4thp3iy4u4"
-path="res://.godot/imported/buildings_and_gates_variants.png-e6b8c4bc10872f34e4ee3e2616ad8cfb.ctex"
+path="res://.godot/imported/buildings_and_gates_variants.png-90ec06104c3ba6756ffd4e3da28822f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/buildings_and_gates_variants.png"
-dest_files=["res://.godot/imported/buildings_and_gates_variants.png-e6b8c4bc10872f34e4ee3e2616ad8cfb.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/buildings_and_gates_variants.png"
+dest_files=["res://.godot/imported/buildings_and_gates_variants.png-90ec06104c3ba6756ffd4e3da28822f8.ctex"]
 
 [params]
 

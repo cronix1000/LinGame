@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djheto1uqc0vh"
-path="res://.godot/imported/white_fox_tail_tuft.png-366e95a4822e7aa4f08d4a09e6d808b7.ctex"
+path="res://.godot/imported/white_fox_tail_tuft.png-9680c7c08311d1898adb5ade2b5c03a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/white_fox_tail_tuft.png"
-dest_files=["res://.godot/imported/white_fox_tail_tuft.png-366e95a4822e7aa4f08d4a09e6d808b7.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/white_fox_tail_tuft.png"
+dest_files=["res://.godot/imported/white_fox_tail_tuft.png-9680c7c08311d1898adb5ade2b5c03a3.ctex"]
 
 [params]
 

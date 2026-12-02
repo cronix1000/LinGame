@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chc16prf637h7"
-path="res://.godot/imported/long_white_kimono_sleeve.png-53fafce0e0be11f2e35ecf8f2a74bd04.ctex"
+path="res://.godot/imported/long_white_kimono_sleeve.png-24ffdc0d08a39dc0cfb9f0b65d92c4a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/long_white_kimono_sleeve.png"
-dest_files=["res://.godot/imported/long_white_kimono_sleeve.png-53fafce0e0be11f2e35ecf8f2a74bd04.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/long_white_kimono_sleeve.png"
+dest_files=["res://.godot/imported/long_white_kimono_sleeve.png-24ffdc0d08a39dc0cfb9f0b65d92c4a7.ctex"]
 
 [params]
 

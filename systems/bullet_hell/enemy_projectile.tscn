@@ -4,20 +4,22 @@
 [ext_resource type="Texture2D" uid="uid://bva7w40y58drp" path="res://systems/bullet_hell/pickle.png" id="2_ey2y3"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o2m6f"]
-radius = 6.0
+radius = 2.041623
+height = 8.166492
 
 [node name="EnemyProjectile" type="Area2D" unique_id=677918639]
+collision_layer = 32
+collision_mask = 2
 script = ExtResource("1_a0duw")
-damage = null
-spin_speed = null
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=385130724]
 scale = Vector2(1, 0.9796127)
 shape = SubResource("CapsuleShape2D_o2m6f")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1833747908]
+position = Vector2(-0.03356144, 0.06712568)
 rotation = -0.74238384
-scale = Vector2(0.35383168, 0.44869596)
+scale = Vector2(0.13713469, 0.14629856)
 texture = ExtResource("2_ey2y3")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

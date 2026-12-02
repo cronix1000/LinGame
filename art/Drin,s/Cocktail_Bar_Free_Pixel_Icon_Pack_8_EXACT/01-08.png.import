@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkon6tnqt1bl"
-path="res://.godot/imported/01-08.png-16f016f40ec53caac45d1dc32c574284.ctex"
+path="res://.godot/imported/01-08.png-f43b86677bb8ad41f05a14ee3ce62395.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Drin,s/Cocktail_Bar_Free_Pixel_Icon_Pack_8_EXACT/01-08.png"
-dest_files=["res://.godot/imported/01-08.png-16f016f40ec53caac45d1dc32c574284.ctex"]
+source_file="res://Art/Drin,s/Cocktail_Bar_Free_Pixel_Icon_Pack_8_EXACT/01-08.png"
+dest_files=["res://.godot/imported/01-08.png-f43b86677bb8ad41f05a14ee3ce62395.ctex"]
 
 [params]
 

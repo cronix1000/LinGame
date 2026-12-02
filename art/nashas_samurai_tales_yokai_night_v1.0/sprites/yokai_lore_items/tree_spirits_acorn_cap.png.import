@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://38gei55mejmc"
-path="res://.godot/imported/tree_spirits_acorn_cap.png-68068fe667be6d94a042bb7b04b15171.ctex"
+path="res://.godot/imported/tree_spirits_acorn_cap.png-dd004cc1a8ca839e10c98afad8e98bd1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/tree_spirits_acorn_cap.png"
-dest_files=["res://.godot/imported/tree_spirits_acorn_cap.png-68068fe667be6d94a042bb7b04b15171.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/tree_spirits_acorn_cap.png"
+dest_files=["res://.godot/imported/tree_spirits_acorn_cap.png-dd004cc1a8ca839e10c98afad8e98bd1.ctex"]
 
 [params]
 

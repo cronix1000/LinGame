@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://en0wmd8cyevc"
-path="res://.godot/imported/small_brazier_of_glowing_charcoal.png-4f9aa3b2bad74d431d16bbefd7c1ac0e.ctex"
+path="res://.godot/imported/small_brazier_of_glowing_charcoal.png-c3fcda1fe7665a10834651f7dfe2fb0a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/small_brazier_of_glowing_charcoal.png"
-dest_files=["res://.godot/imported/small_brazier_of_glowing_charcoal.png-4f9aa3b2bad74d431d16bbefd7c1ac0e.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/small_brazier_of_glowing_charcoal.png"
+dest_files=["res://.godot/imported/small_brazier_of_glowing_charcoal.png-c3fcda1fe7665a10834651f7dfe2fb0a.ctex"]
 
 [params]
 

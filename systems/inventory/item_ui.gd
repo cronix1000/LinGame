@@ -4,7 +4,15 @@ class_name ItemUI
 @onready var sprite = $ItemSprite
 @onready var counter = $RichTextLabel
 
-func update_label(amount: int = 1) -> void:
-	counter = amount;
-func update_sprite(sprite_string: Texture2D) -> void:
-	sprite.texture = sprite_string
+var item_id := -1   # -1 = slot is empty
+
+func update_label(amount: int) -> void:
+	counter.text = str(amount)
+
+func update_sprite(texture: Texture2D) -> void:
+	sprite.texture = texture
+
+func clear() -> void:
+	item_id = -1
+	sprite.texture = null
+	counter.text = ""

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byvnl66a3cb6e"
-path="res://.godot/imported/chopping_block_with_an_axe_in_it.png-56397d5f064fd519383fa16c22e674a1.ctex"
+path="res://.godot/imported/chopping_block_with_an_axe_in_it.png-e76788385dff3589aec0ffeb41db1722.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/chopping_block_with_an_axe_in_it.png"
-dest_files=["res://.godot/imported/chopping_block_with_an_axe_in_it.png-56397d5f064fd519383fa16c22e674a1.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/chopping_block_with_an_axe_in_it.png"
+dest_files=["res://.godot/imported/chopping_block_with_an_axe_in_it.png-e76788385dff3589aec0ffeb41db1722.ctex"]
 
 [params]
 

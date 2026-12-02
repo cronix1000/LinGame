@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bc7sgq6tv3nck" path="res://systems/health/health.tscn" id="2_e4lrk"]
 [ext_resource type="PackedScene" uid="uid://k6jrw46aebh" path="res://systems/inventory/inventory.tscn" id="3_4khys"]
 [ext_resource type="PackedScene" uid="uid://byafvffj53ojo" path="res://systems/shooter/shooter.tscn" id="3_fqfg4"]
+[ext_resource type="PackedScene" uid="uid://757f1joc1ctw" path="res://systems/inventory/pickup.tscn" id="6_4khys"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ktl23"]
 atlas = ExtResource("1_2anqx")
@@ -157,3 +158,6 @@ position = Vector2(-1.9999981, -2)
 rotation = -0.0027179522
 min_throw_speed = 100.0
 max_throw_speed = 200.0
+
+[node name="Pickup" parent="." unique_id=2034341700 node_paths=PackedStringArray("inventory") instance=ExtResource("6_4khys")]
+inventory = NodePath("../Inventory")

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://de3anxn5dv71g"
-path="res://.godot/imported/hexagonal_paper_lantern_with_red_tassels.png-5f061e70c745a0a54e6d29e474414e72.ctex"
+path="res://.godot/imported/hexagonal_paper_lantern_with_red_tassels.png-ea7ebb7f605a697c1903e0ec2038cb65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/hexagonal_paper_lantern_with_red_tassels.png"
-dest_files=["res://.godot/imported/hexagonal_paper_lantern_with_red_tassels.png-5f061e70c745a0a54e6d29e474414e72.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/hexagonal_paper_lantern_with_red_tassels.png"
+dest_files=["res://.godot/imported/hexagonal_paper_lantern_with_red_tassels.png-ea7ebb7f605a697c1903e0ec2038cb65.ctex"]
 
 [params]
 

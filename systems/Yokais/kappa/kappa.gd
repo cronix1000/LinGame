@@ -12,10 +12,13 @@ var phase := Phase.IDLE
 @export var rock_item_scene: PackedScene;
 @export var water_attack_duration:= 4;
 @export var rocks_per_jump := 4;
+@export var time_before_self_jump_total  := 5;
+
 
 @onready var health:Health = $Health;
 @onready var bullet_hell:BulletHell = $BulletHell;
 
+var _jump_timer := 0.0;
 var _water_timer := 0.0
 var _water_spots: Array[Marker2D] = [] 
 var _rock_spots: Array[Marker2D] = []
@@ -71,6 +74,17 @@ func _physics_process(delta: float) -> void:
 		if _water_timer <= 0: 
 			bullet_hell.stop()
 			_jump_out_of_water()
+	if phase == Phase.CHASE and not is_leaping:
+		_jump_timer += delta;
+		if _jump_timer >= time_before_self_jump_total:
+			_jump_timer = 0.0;
+			_dive_to_water()
+	else:
+		_jump_timer = 0.0
+		
+func _dive_to_water() -> void:
+	phase = Phase.TO_WATER
+	leap_to(_water_spots.pick_random().global_position, _on_landed_on_water)
 func _ready() -> void:
 	super._ready()
 	if(water_markers_parent):
@@ -111,6 +125,8 @@ func _attack(_delta: float) -> void:
 	
 func _chase(delta: float) -> void:
 	if is_leaping:
+		return
+	if phase != Phase.CHASE:
 		return
 	## Wait out the cooldown, then hop at the player again
 	_leap_cooldown_left -= delta
@@ -164,9 +180,12 @@ func _splash(big: bool) -> void:
 func _on_hurt(_current: int, _max_hp: int) -> void:
 	if phase != Phase.CHASE:
 		return
+	if _current <= 0:
+		return
 	phase = Phase.TO_WATER;
 	var spot: Marker2D = _water_spots.pick_random()
 	leap_to(spot.global_position, _on_landed_on_water)
+	_jump_timer = 0;
 	
 func _on_landed_on_water()-> void:
 	_splash(true);
@@ -188,6 +207,7 @@ func _jump_out_of_water():
 	collider.set_deferred("disabled", false)
 func _on_died():
 	phase = Phase.DEAD
+	state = State.IDLE
 	bullet_hell.stop()
 	if _leap_tween and _leap_tween.is_running(): _leap_tween.kill()
 	is_leaping = false;

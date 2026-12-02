@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://duacnw5obi28b"
-path="res://.godot/imported/samurai_yokai_hunter_with_a_lantern_and_a_katana.png-b400dcbc88d43a02475d0c938a7dbacc.ctex"
+path="res://.godot/imported/samurai_yokai_hunter_with_a_lantern_and_a_katana.png-0a8fdc02016533acb4b89f9be4320efd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/samurai_yokai_hunter_with_a_lantern_and_a_katana.png"
-dest_files=["res://.godot/imported/samurai_yokai_hunter_with_a_lantern_and_a_katana.png-b400dcbc88d43a02475d0c938a7dbacc.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/samurai_yokai_hunter_with_a_lantern_and_a_katana.png"
+dest_files=["res://.godot/imported/samurai_yokai_hunter_with_a_lantern_and_a_katana.png-0a8fdc02016533acb4b89f9be4320efd.ctex"]
 
 [params]
 

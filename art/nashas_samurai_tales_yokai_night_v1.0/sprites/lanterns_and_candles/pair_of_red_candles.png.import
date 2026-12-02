@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbqme10iytmmb"
-path="res://.godot/imported/pair_of_red_candles.png-f46e7a7f606009fe2c183ad785a4df11.ctex"
+path="res://.godot/imported/pair_of_red_candles.png-3cda609887d5635efb17f5fb4763e3ae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/pair_of_red_candles.png"
-dest_files=["res://.godot/imported/pair_of_red_candles.png-f46e7a7f606009fe2c183ad785a4df11.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/pair_of_red_candles.png"
+dest_files=["res://.godot/imported/pair_of_red_candles.png-3cda609887d5635efb17f5fb4763e3ae.ctex"]
 
 [params]
 

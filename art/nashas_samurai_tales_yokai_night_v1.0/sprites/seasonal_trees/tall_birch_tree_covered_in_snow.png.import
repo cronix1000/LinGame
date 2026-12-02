@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8fo5jbgxn48c"
-path="res://.godot/imported/tall_birch_tree_covered_in_snow.png-8c9622e2e5ace32156b9c86fc238dccd.ctex"
+path="res://.godot/imported/tall_birch_tree_covered_in_snow.png-7f4c1b4abf72f980d03fb1e66171e0db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_birch_tree_covered_in_snow.png"
-dest_files=["res://.godot/imported/tall_birch_tree_covered_in_snow.png-8c9622e2e5ace32156b9c86fc238dccd.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_birch_tree_covered_in_snow.png"
+dest_files=["res://.godot/imported/tall_birch_tree_covered_in_snow.png-7f4c1b4abf72f980d03fb1e66171e0db.ctex"]
 
 [params]
 

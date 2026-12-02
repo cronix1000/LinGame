@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3pvar0u82nmf"
-path="res://.godot/imported/fishing_net_spirit_with_float_eyes.png-5469ad3351ae7ce824bb7ad1862088d9.ctex"
+path="res://.godot/imported/fishing_net_spirit_with_float_eyes.png-53ad0e6fca5bd022214b082481986001.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_net_spirit_with_float_eyes.png"
-dest_files=["res://.godot/imported/fishing_net_spirit_with_float_eyes.png-5469ad3351ae7ce824bb7ad1862088d9.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_net_spirit_with_float_eyes.png"
+dest_files=["res://.godot/imported/fishing_net_spirit_with_float_eyes.png-53ad0e6fca5bd022214b082481986001.ctex"]
 
 [params]
 

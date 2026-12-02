@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d23e7j655obvc"
-path="res://.godot/imported/small_oil_jug_for_lamps.png-d7e6c7a93993d3e7191edd289eb32363.ctex"
+path="res://.godot/imported/small_oil_jug_for_lamps.png-165d32325ac5c72014874130927c2f45.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/small_oil_jug_for_lamps.png"
-dest_files=["res://.godot/imported/small_oil_jug_for_lamps.png-d7e6c7a93993d3e7191edd289eb32363.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/small_oil_jug_for_lamps.png"
+dest_files=["res://.godot/imported/small_oil_jug_for_lamps.png-165d32325ac5c72014874130927c2f45.ctex"]
 
 [params]
 

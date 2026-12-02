@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4xlrdom26kxf"
-path="res://.godot/imported/cloth_ball_with_a_stitched_pattern__purple.png-ea905d27f6ef3eafb909ac41a920a892.ctex"
+path="res://.godot/imported/cloth_ball_with_a_stitched_pattern__purple.png-725c40ba2e002f0e0471c3bde3f312ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/variants/cloth_ball_with_a_stitched_pattern__purple.png"
-dest_files=["res://.godot/imported/cloth_ball_with_a_stitched_pattern__purple.png-ea905d27f6ef3eafb909ac41a920a892.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/variants/cloth_ball_with_a_stitched_pattern__purple.png"
+dest_files=["res://.godot/imported/cloth_ball_with_a_stitched_pattern__purple.png-725c40ba2e002f0e0471c3bde3f312ef.ctex"]
 
 [params]
 

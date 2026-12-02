@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8q3p5f5nux0k"
-path="res://.godot/imported/cucumber_spirit_running_away.png-207b3432b79c539951a3c89f95b0b32e.ctex"
+path="res://.godot/imported/cucumber_spirit_running_away.png-5a687029d407451a63a84412c9af9dd3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/cucumber_spirit_running_away.png"
-dest_files=["res://.godot/imported/cucumber_spirit_running_away.png-207b3432b79c539951a3c89f95b0b32e.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/cucumber_spirit_running_away.png"
+dest_files=["res://.godot/imported/cucumber_spirit_running_away.png-5a687029d407451a63a84412c9af9dd3.ctex"]
 
 [params]
 

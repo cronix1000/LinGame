@@ -21,6 +21,7 @@ script = ExtResource("1_kappa")
 rock_item_scene = ExtResource("2_jjqoc")
 water_attack_duration = null
 rocks_per_jump = null
+time_before_self_jump_total = null
 max_push_speed = null
 shove_fade = null
 drain_per_second = null
@@ -45,6 +46,8 @@ position = Vector2(0, -18)
 [node name="BulletHell" type="Node2D" parent="." unique_id=734629836]
 script = ExtResource("5_nkbjv")
 bullet_scene = ExtResource("6_nkbjv")
+fire_interval = 0.2
+bullet_speed = 100
 metadata/_custom_type_script = "uid://bssphyssjgt18"
 
 [node name="Visuals" type="Node2D" parent="." unique_id=1703095421]

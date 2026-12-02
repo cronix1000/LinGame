@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dngn2wahjyllq"
-path="res://.godot/imported/GK_Trees_071.png-fb77c5c56af02387ca29763ec3449e8d.ctex"
+path="res://.godot/imported/GK_Trees_071.png-9f7acdd0467a81b4a923a7f25e899a01.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Trees copy/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_071.png"
-dest_files=["res://.godot/imported/GK_Trees_071.png-fb77c5c56af02387ca29763ec3449e8d.ctex"]
+source_file="res://Art/Trees copy/GuttyKreum_Trees_vol1_v1/Tiles/GK_Trees_071.png"
+dest_files=["res://.godot/imported/GK_Trees_071.png-9f7acdd0467a81b4a923a7f25e899a01.ctex"]
 
 [params]
 

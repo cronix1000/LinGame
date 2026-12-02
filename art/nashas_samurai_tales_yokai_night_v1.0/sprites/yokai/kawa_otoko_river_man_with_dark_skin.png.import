@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfveil1hfs02p"
-path="res://.godot/imported/kawa_otoko_river_man_with_dark_skin.png-67bac3b4cdfc86f5b0ddeff902cd5b00.ctex"
+path="res://.godot/imported/kawa_otoko_river_man_with_dark_skin.png-5cc07efe75f8e6518fd0b603984943ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kawa_otoko_river_man_with_dark_skin.png"
-dest_files=["res://.godot/imported/kawa_otoko_river_man_with_dark_skin.png-67bac3b4cdfc86f5b0ddeff902cd5b00.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kawa_otoko_river_man_with_dark_skin.png"
+dest_files=["res://.godot/imported/kawa_otoko_river_man_with_dark_skin.png-5cc07efe75f8e6518fd0b603984943ea.ctex"]
 
 [params]
 

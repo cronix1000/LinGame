@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cicxwbfsgfgih"
-path="res://.godot/imported/dark_board_wall.png-a861ad83907e16609e6df2a6f35967e6.ctex"
+path="res://.godot/imported/dark_board_wall.png-344771347a3c4f3f49a3e55a51e17d28.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/walls/dark_board_wall.png"
-dest_files=["res://.godot/imported/dark_board_wall.png-a861ad83907e16609e6df2a6f35967e6.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/walls/dark_board_wall.png"
+dest_files=["res://.godot/imported/dark_board_wall.png-344771347a3c4f3f49a3e55a51e17d28.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6ab2pf0xfh6a"
-path="res://.godot/imported/silver_hairpin_with_a_dangle.png-1911c0ca112ec0c35f080bb8c97d7317.ctex"
+path="res://.godot/imported/silver_hairpin_with_a_dangle.png-6ab21a0ab4aa59ccaaf281249f3fb79f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/silver_hairpin_with_a_dangle.png"
-dest_files=["res://.godot/imported/silver_hairpin_with_a_dangle.png-1911c0ca112ec0c35f080bb8c97d7317.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/silver_hairpin_with_a_dangle.png"
+dest_files=["res://.godot/imported/silver_hairpin_with_a_dangle.png-6ab21a0ab4aa59ccaaf281249f3fb79f.ctex"]
 
 [params]
 

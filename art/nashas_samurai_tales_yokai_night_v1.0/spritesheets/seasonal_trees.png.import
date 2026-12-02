@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k78p45vrjcc8"
-path="res://.godot/imported/seasonal_trees.png-ef3b135cf6d13778272b2729d2cd1031.ctex"
+path="res://.godot/imported/seasonal_trees.png-099998703a4ecfb07ba2f92c2d7ef4cf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/seasonal_trees.png"
-dest_files=["res://.godot/imported/seasonal_trees.png-ef3b135cf6d13778272b2729d2cd1031.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/seasonal_trees.png"
+dest_files=["res://.godot/imported/seasonal_trees.png-099998703a4ecfb07ba2f92c2d7ef4cf.ctex"]
 
 [params]
 

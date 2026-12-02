@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csy686v57e5o1"
-path="res://.godot/imported/tray_of_seven_small_candles.png-9f022ec12f5b5e9d2b58d8b2a8b06dcc.ctex"
+path="res://.godot/imported/tray_of_seven_small_candles.png-55c73e494e49ec921b42e67903896f6a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/tray_of_seven_small_candles.png"
-dest_files=["res://.godot/imported/tray_of_seven_small_candles.png-9f022ec12f5b5e9d2b58d8b2a8b06dcc.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/tray_of_seven_small_candles.png"
+dest_files=["res://.godot/imported/tray_of_seven_small_candles.png-55c73e494e49ec921b42e67903896f6a.ctex"]
 
 [params]
 

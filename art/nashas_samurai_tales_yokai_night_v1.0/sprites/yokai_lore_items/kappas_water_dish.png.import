@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2a5y3yowywc7"
-path="res://.godot/imported/kappas_water_dish.png-00bfe971f03f09948ee59ef8ec57118c.ctex"
+path="res://.godot/imported/kappas_water_dish.png-e83b709523d3ba4077c54a82c4c14fa3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/kappas_water_dish.png"
-dest_files=["res://.godot/imported/kappas_water_dish.png-00bfe971f03f09948ee59ef8ec57118c.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/kappas_water_dish.png"
+dest_files=["res://.godot/imported/kappas_water_dish.png-e83b709523d3ba4077c54a82c4c14fa3.ctex"]
 
 [params]
 

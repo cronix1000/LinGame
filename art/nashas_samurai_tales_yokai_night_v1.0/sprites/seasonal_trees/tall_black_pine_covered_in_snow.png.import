@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dn8sorooq0g76"
-path="res://.godot/imported/tall_black_pine_covered_in_snow.png-23085e259876fc455859c4023a2ad779.ctex"
+path="res://.godot/imported/tall_black_pine_covered_in_snow.png-a72bb3c56ebb306205aab8db3f89a1bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_black_pine_covered_in_snow.png"
-dest_files=["res://.godot/imported/tall_black_pine_covered_in_snow.png-23085e259876fc455859c4023a2ad779.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_black_pine_covered_in_snow.png"
+dest_files=["res://.godot/imported/tall_black_pine_covered_in_snow.png-a72bb3c56ebb306205aab8db3f89a1bc.ctex"]
 
 [params]
 

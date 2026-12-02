@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dgj78gm81punn"
-path="res://.godot/imported/large_props_variants.png-ff06397bd06a0347b68c553434c427df.ctex"
+path="res://.godot/imported/large_props_variants.png-5d606ee88aaa4f4bc2bbecf2e6decadf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/large_props_variants.png"
-dest_files=["res://.godot/imported/large_props_variants.png-ff06397bd06a0347b68c553434c427df.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/large_props_variants.png"
+dest_files=["res://.godot/imported/large_props_variants.png-5d606ee88aaa4f4bc2bbecf2e6decadf.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drsls238ldmoy"
-path="res://.godot/imported/tall_clump_of_green_bamboo.png-58e43892935f766bb00e15a351b49f2a.ctex"
+path="res://.godot/imported/tall_clump_of_green_bamboo.png-7198aacd688ea330f3555da2ad12d42a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_clump_of_green_bamboo.png"
-dest_files=["res://.godot/imported/tall_clump_of_green_bamboo.png-58e43892935f766bb00e15a351b49f2a.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_clump_of_green_bamboo.png"
+dest_files=["res://.godot/imported/tall_clump_of_green_bamboo.png-7198aacd688ea330f3555da2ad12d42a.ctex"]
 
 [params]
 

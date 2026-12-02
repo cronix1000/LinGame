@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0k08x2mfohms"
-path="res://.godot/imported/mizuchi_water_dragon_serpent.png-8faf3c9b67d113b64d64209d33fb8819.ctex"
+path="res://.godot/imported/mizuchi_water_dragon_serpent.png-f3324ae6d07b10621540522bb26ffcdd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/mizuchi_water_dragon_serpent.png"
-dest_files=["res://.godot/imported/mizuchi_water_dragon_serpent.png-8faf3c9b67d113b64d64209d33fb8819.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/mizuchi_water_dragon_serpent.png"
+dest_files=["res://.godot/imported/mizuchi_water_dragon_serpent.png-f3324ae6d07b10621540522bb26ffcdd.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3i4tw1ukql4j"
-path="res://.godot/imported/crow_perched_on_a_stick.png-addc5da34e821c6a72dfee5287d12dc9.ctex"
+path="res://.godot/imported/crow_perched_on_a_stick.png-43fc2647195b5e2b152612b940f0ad9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/crow_perched_on_a_stick.png"
-dest_files=["res://.godot/imported/crow_perched_on_a_stick.png-addc5da34e821c6a72dfee5287d12dc9.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/crow_perched_on_a_stick.png"
+dest_files=["res://.godot/imported/crow_perched_on_a_stick.png-43fc2647195b5e2b152612b940f0ad9c.ctex"]
 
 [params]
 

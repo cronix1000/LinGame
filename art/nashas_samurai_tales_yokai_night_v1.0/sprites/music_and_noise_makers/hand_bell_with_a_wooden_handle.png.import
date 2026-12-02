@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blv0nwega5roc"
-path="res://.godot/imported/hand_bell_with_a_wooden_handle.png-cfb941eb76079975044e072578675888.ctex"
+path="res://.godot/imported/hand_bell_with_a_wooden_handle.png-ac9cdcdba55e7dd438acc6f8bd420ff4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/music_and_noise_makers/hand_bell_with_a_wooden_handle.png"
-dest_files=["res://.godot/imported/hand_bell_with_a_wooden_handle.png-cfb941eb76079975044e072578675888.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/music_and_noise_makers/hand_bell_with_a_wooden_handle.png"
+dest_files=["res://.godot/imported/hand_bell_with_a_wooden_handle.png-ac9cdcdba55e7dd438acc6f8bd420ff4.ctex"]
 
 [params]
 

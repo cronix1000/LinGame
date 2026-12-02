@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqdd571mloncx"
-path="res://.godot/imported/red_maple_leaf_path.png-5ac0c44251f85c8ceb84a2a44a67ff91.ctex"
+path="res://.godot/imported/red_maple_leaf_path.png-31c9a2eb43c083f6687996c391b2beb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/red_maple_leaf_path.png"
-dest_files=["res://.godot/imported/red_maple_leaf_path.png-5ac0c44251f85c8ceb84a2a44a67ff91.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/red_maple_leaf_path.png"
+dest_files=["res://.godot/imported/red_maple_leaf_path.png-31c9a2eb43c083f6687996c391b2beb6.ctex"]
 
 [params]
 

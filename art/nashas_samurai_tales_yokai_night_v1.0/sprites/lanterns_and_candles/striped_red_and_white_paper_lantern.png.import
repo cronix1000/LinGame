@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csvy0dlpqyw77"
-path="res://.godot/imported/striped_red_and_white_paper_lantern.png-66812fd5dd2feb7ef1764b6c6112914d.ctex"
+path="res://.godot/imported/striped_red_and_white_paper_lantern.png-bb9aa3512a0e69b9344964d3179f4dbe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/striped_red_and_white_paper_lantern.png"
-dest_files=["res://.godot/imported/striped_red_and_white_paper_lantern.png-66812fd5dd2feb7ef1764b6c6112914d.ctex"]
+source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/striped_red_and_white_paper_lantern.png"
+dest_files=["res://.godot/imported/striped_red_and_white_paper_lantern.png-bb9aa3512a0e69b9344964d3179f4dbe.ctex"]
 
 [params]
 
