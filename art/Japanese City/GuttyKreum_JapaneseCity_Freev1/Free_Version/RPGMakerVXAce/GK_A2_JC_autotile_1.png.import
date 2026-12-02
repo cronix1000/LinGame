@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkvnxb61lgp0m"
-path="res://.godot/imported/GK_A2_JC_autotile_1.png-a818d300ecf3514f479c4f192d6cac99.ctex"
+path="res://.godot/imported/GK_A2_JC_autotile_1.png-a5528cf8370cc0056b22fa38b8df93ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Japanese City/GuttyKreum_JapaneseCity_Freev1/Free_Version/RPGMakerVXAce/GK_A2_JC_autotile_1.png"
-dest_files=["res://.godot/imported/GK_A2_JC_autotile_1.png-a818d300ecf3514f479c4f192d6cac99.ctex"]
+source_file="res://art/Japanese City/GuttyKreum_JapaneseCity_Freev1/Free_Version/RPGMakerVXAce/GK_A2_JC_autotile_1.png"
+dest_files=["res://.godot/imported/GK_A2_JC_autotile_1.png-a5528cf8370cc0056b22fa38b8df93ed.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4lrx34qifuq3"
-path="res://.godot/imported/wide_tea_house_porch_with_a_red_bench__sage_paint.png-9d4bbe1adb62138d38caf4a282e8ca6f.ctex"
+path="res://.godot/imported/wide_tea_house_porch_with_a_red_bench__sage_paint.png-304ab04b45c110525048266b994b8077.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/buildings_and_gates/variants/wide_tea_house_porch_with_a_red_bench__sage_paint.png"
-dest_files=["res://.godot/imported/wide_tea_house_porch_with_a_red_bench__sage_paint.png-9d4bbe1adb62138d38caf4a282e8ca6f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/buildings_and_gates/variants/wide_tea_house_porch_with_a_red_bench__sage_paint.png"
+dest_files=["res://.godot/imported/wide_tea_house_porch_with_a_red_bench__sage_paint.png-304ab04b45c110525048266b994b8077.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://di1n03r4ithtx"
-path="res://.godot/imported/wooden_handcart_loaded_with_sacks.png-8b32eaf964c1404ed15282a9775a5fe3.ctex"
+path="res://.godot/imported/wooden_handcart_loaded_with_sacks.png-6bdb9a9ec507eaa17eae207b60f8374c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_handcart_loaded_with_sacks.png"
-dest_files=["res://.godot/imported/wooden_handcart_loaded_with_sacks.png-8b32eaf964c1404ed15282a9775a5fe3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_handcart_loaded_with_sacks.png"
+dest_files=["res://.godot/imported/wooden_handcart_loaded_with_sacks.png-6bdb9a9ec507eaa17eae207b60f8374c.ctex"]
 
 [params]
 

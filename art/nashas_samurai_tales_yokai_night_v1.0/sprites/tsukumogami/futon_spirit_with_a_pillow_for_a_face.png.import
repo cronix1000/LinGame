@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ul17i62fqagt"
-path="res://.godot/imported/futon_spirit_with_a_pillow_for_a_face.png-675cd1c4805a622ab94e709ea4a42083.ctex"
+path="res://.godot/imported/futon_spirit_with_a_pillow_for_a_face.png-4085646fe8f12ebe7c79162ba6f1a7af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/futon_spirit_with_a_pillow_for_a_face.png"
-dest_files=["res://.godot/imported/futon_spirit_with_a_pillow_for_a_face.png-675cd1c4805a622ab94e709ea4a42083.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/futon_spirit_with_a_pillow_for_a_face.png"
+dest_files=["res://.godot/imported/futon_spirit_with_a_pillow_for_a_face.png-4085646fe8f12ebe7c79162ba6f1a7af.ctex"]
 
 [params]
 

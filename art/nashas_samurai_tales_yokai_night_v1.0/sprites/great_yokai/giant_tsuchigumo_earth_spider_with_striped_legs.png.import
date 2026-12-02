@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4krd4clrks31"
-path="res://.godot/imported/giant_tsuchigumo_earth_spider_with_striped_legs.png-2d106de9a6935b764ae931f7a99927d3.ctex"
+path="res://.godot/imported/giant_tsuchigumo_earth_spider_with_striped_legs.png-0b1f13456f5301c894ded9f05d3e6ace.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/giant_tsuchigumo_earth_spider_with_striped_legs.png"
-dest_files=["res://.godot/imported/giant_tsuchigumo_earth_spider_with_striped_legs.png-2d106de9a6935b764ae931f7a99927d3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/giant_tsuchigumo_earth_spider_with_striped_legs.png"
+dest_files=["res://.godot/imported/giant_tsuchigumo_earth_spider_with_striped_legs.png-0b1f13456f5301c894ded9f05d3e6ace.ctex"]
 
 [params]
 

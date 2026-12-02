@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clfu51snb1h54"
-path="res://.godot/imported/mossy_river_rock_by_the_water.png-4b78eec945489227a7b21fce59e849a4.ctex"
+path="res://.godot/imported/mossy_river_rock_by_the_water.png-5358cef59e713883cd8003a356179afd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/mossy_river_rock_by_the_water.png"
-dest_files=["res://.godot/imported/mossy_river_rock_by_the_water.png-4b78eec945489227a7b21fce59e849a4.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/mossy_river_rock_by_the_water.png"
+dest_files=["res://.godot/imported/mossy_river_rock_by_the_water.png-5358cef59e713883cd8003a356179afd.ctex"]
 
 [params]
 

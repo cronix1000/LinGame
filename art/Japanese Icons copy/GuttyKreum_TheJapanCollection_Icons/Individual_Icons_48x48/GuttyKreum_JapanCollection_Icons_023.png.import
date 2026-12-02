@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dd5g4due3hfrd"
-path="res://.godot/imported/GuttyKreum_JapanCollection_Icons_023.png-623bad0de2650585b52be46cfd52bd15.ctex"
+path="res://.godot/imported/GuttyKreum_JapanCollection_Icons_023.png-ca50a01b8a1024c0d785d7372c333c53.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Japanese Icons copy/GuttyKreum_TheJapanCollection_Icons/Individual_Icons_48x48/GuttyKreum_JapanCollection_Icons_023.png"
-dest_files=["res://.godot/imported/GuttyKreum_JapanCollection_Icons_023.png-623bad0de2650585b52be46cfd52bd15.ctex"]
+source_file="res://art/Japanese Icons copy/GuttyKreum_TheJapanCollection_Icons/Individual_Icons_48x48/GuttyKreum_JapanCollection_Icons_023.png"
+dest_files=["res://.godot/imported/GuttyKreum_JapanCollection_Icons_023.png-ca50a01b8a1024c0d785d7372c333c53.ctex"]
 
 [params]
 

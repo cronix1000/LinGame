@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6tx7o1inwgjn"
-path="res://.godot/imported/bakeneko_cat_spirit_standing_on_its_hind_legs.png-cb9c6fc8ba1e83e4793c9a9935f4fa67.ctex"
+path="res://.godot/imported/bakeneko_cat_spirit_standing_on_its_hind_legs.png-e05bd5c124cb2638f8ef7322dff55975.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/bakeneko_cat_spirit_standing_on_its_hind_legs.png"
-dest_files=["res://.godot/imported/bakeneko_cat_spirit_standing_on_its_hind_legs.png-cb9c6fc8ba1e83e4793c9a9935f4fa67.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/bakeneko_cat_spirit_standing_on_its_hind_legs.png"
+dest_files=["res://.godot/imported/bakeneko_cat_spirit_standing_on_its_hind_legs.png-e05bd5c124cb2638f8ef7322dff55975.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wdqvkjjoue4m"
-path="res://.godot/imported/bow_case_spirit_with_strap_arms.png-d9b5758c2668610ebef9b6003ce39fa2.ctex"
+path="res://.godot/imported/bow_case_spirit_with_strap_arms.png-4839d0289a75a9e2e20bb7cd5e13a8a1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/bow_case_spirit_with_strap_arms.png"
-dest_files=["res://.godot/imported/bow_case_spirit_with_strap_arms.png-d9b5758c2668610ebef9b6003ce39fa2.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/bow_case_spirit_with_strap_arms.png"
+dest_files=["res://.godot/imported/bow_case_spirit_with_strap_arms.png-4839d0289a75a9e2e20bb7cd5e13a8a1.ctex"]
 
 [params]
 

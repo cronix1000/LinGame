@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0b8ccfuphol5"
-path="res://.godot/imported/tall_paulownia_tree_with_big_leaves.png-3059aa2f2e4d268cf26888c35e9974a8.ctex"
+path="res://.godot/imported/tall_paulownia_tree_with_big_leaves.png-d5703e0f4060287bef91e8e1e00b7552.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_paulownia_tree_with_big_leaves.png"
-dest_files=["res://.godot/imported/tall_paulownia_tree_with_big_leaves.png-3059aa2f2e4d268cf26888c35e9974a8.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_paulownia_tree_with_big_leaves.png"
+dest_files=["res://.godot/imported/tall_paulownia_tree_with_big_leaves.png-d5703e0f4060287bef91e8e1e00b7552.ctex"]
 
 [params]
 

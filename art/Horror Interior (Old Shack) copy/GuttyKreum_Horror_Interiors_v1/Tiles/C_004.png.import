@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0w3tjehkmjtu"
-path="res://.godot/imported/C_004.png-a4a0d07f7c4a0628d902eb1fc18cad10.ctex"
+path="res://.godot/imported/C_004.png-e1c1ba9b0181346275b011e77cc84dee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Horror Interior (Old Shack) copy/GuttyKreum_Horror_Interiors_v1/Tiles/C_004.png"
-dest_files=["res://.godot/imported/C_004.png-a4a0d07f7c4a0628d902eb1fc18cad10.ctex"]
+source_file="res://art/Horror Interior (Old Shack) copy/GuttyKreum_Horror_Interiors_v1/Tiles/C_004.png"
+dest_files=["res://.godot/imported/C_004.png-e1c1ba9b0181346275b011e77cc84dee.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://baqvrtw64aslk"
-path="res://.godot/imported/wooden_garden_bench_with_a_backrest__blue_paint.png-52b2ed3ab80e9edfbe98fd4d87dcfdbb.ctex"
+path="res://.godot/imported/wooden_garden_bench_with_a_backrest__blue_paint.png-5b75545a9190f353d44b80e33cb687fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/wooden_garden_bench_with_a_backrest__blue_paint.png"
-dest_files=["res://.godot/imported/wooden_garden_bench_with_a_backrest__blue_paint.png-52b2ed3ab80e9edfbe98fd4d87dcfdbb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/wooden_garden_bench_with_a_backrest__blue_paint.png"
+dest_files=["res://.godot/imported/wooden_garden_bench_with_a_backrest__blue_paint.png-5b75545a9190f353d44b80e33cb687fb.ctex"]
 
 [params]
 

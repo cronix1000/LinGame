@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7y7kul137w8c"
-path="res://.godot/imported/fishing_rod_spirit_with_a_hook_nose.png-e3880dc3e2fd27c444b65ef6ccdc0a08.ctex"
+path="res://.godot/imported/fishing_rod_spirit_with_a_hook_nose.png-a7a0ef5f752e2d3b40ac6793c5c61c22.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_rod_spirit_with_a_hook_nose.png"
-dest_files=["res://.godot/imported/fishing_rod_spirit_with_a_hook_nose.png-e3880dc3e2fd27c444b65ef6ccdc0a08.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fishing_rod_spirit_with_a_hook_nose.png"
+dest_files=["res://.godot/imported/fishing_rod_spirit_with_a_hook_nose.png-a7a0ef5f752e2d3b40ac6793c5c61c22.ctex"]
 
 [params]
 

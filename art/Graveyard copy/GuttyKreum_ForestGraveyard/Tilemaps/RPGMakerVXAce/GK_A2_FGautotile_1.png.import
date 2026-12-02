@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi7kxgoces5d0"
-path="res://.godot/imported/GK_A2_FGautotile_1.png-78c1c9a61965611de91cf3a85fa7d4e9.ctex"
+path="res://.godot/imported/GK_A2_FGautotile_1.png-54fe5f71bd7a35571f227241a75196a4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Graveyard copy/GuttyKreum_ForestGraveyard/Tilemaps/RPGMakerVXAce/GK_A2_FGautotile_1.png"
-dest_files=["res://.godot/imported/GK_A2_FGautotile_1.png-78c1c9a61965611de91cf3a85fa7d4e9.ctex"]
+source_file="res://art/Graveyard copy/GuttyKreum_ForestGraveyard/Tilemaps/RPGMakerVXAce/GK_A2_FGautotile_1.png"
+dest_files=["res://.godot/imported/GK_A2_FGautotile_1.png-54fe5f71bd7a35571f227241a75196a4.ctex"]
 
 [params]
 

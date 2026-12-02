@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnfxqqvcdax27"
-path="res://.godot/imported/bowl_of_fried_tofu.png-091310c5aef45f2a0dea6c95dde58689.ctex"
+path="res://.godot/imported/bowl_of_fried_tofu.png-5c729977052f8c6e8c63b7ac952b804c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/bowl_of_fried_tofu.png"
-dest_files=["res://.godot/imported/bowl_of_fried_tofu.png-091310c5aef45f2a0dea6c95dde58689.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/bowl_of_fried_tofu.png"
+dest_files=["res://.godot/imported/bowl_of_fried_tofu.png-5c729977052f8c6e8c63b7ac952b804c.ctex"]
 
 [params]
 

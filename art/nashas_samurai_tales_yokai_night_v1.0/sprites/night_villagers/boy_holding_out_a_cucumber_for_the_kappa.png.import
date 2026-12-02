@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3mqqmnlh2ei3"
-path="res://.godot/imported/boy_holding_out_a_cucumber_for_the_kappa.png-83d6f506a9087a0baad19634a57d3600.ctex"
+path="res://.godot/imported/boy_holding_out_a_cucumber_for_the_kappa.png-7d7bd67e56c44a163b10053a2c7518e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/boy_holding_out_a_cucumber_for_the_kappa.png"
-dest_files=["res://.godot/imported/boy_holding_out_a_cucumber_for_the_kappa.png-83d6f506a9087a0baad19634a57d3600.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/boy_holding_out_a_cucumber_for_the_kappa.png"
+dest_files=["res://.godot/imported/boy_holding_out_a_cucumber_for_the_kappa.png-7d7bd67e56c44a163b10053a2c7518e2.ctex"]
 
 [params]
 

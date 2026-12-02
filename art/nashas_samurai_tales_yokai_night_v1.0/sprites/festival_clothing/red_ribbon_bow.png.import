@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvhk8arnxfk76"
-path="res://.godot/imported/red_ribbon_bow.png-bf05d45cc50f306f88e71ebf98a55660.ctex"
+path="res://.godot/imported/red_ribbon_bow.png-b562bba5bdbc07e705e21b284b4d8f71.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/red_ribbon_bow.png"
-dest_files=["res://.godot/imported/red_ribbon_bow.png-bf05d45cc50f306f88e71ebf98a55660.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/red_ribbon_bow.png"
+dest_files=["res://.godot/imported/red_ribbon_bow.png-b562bba5bdbc07e705e21b284b4d8f71.ctex"]
 
 [params]
 

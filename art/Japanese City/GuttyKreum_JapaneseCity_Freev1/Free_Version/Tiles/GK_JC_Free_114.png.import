@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvpie48cdecou"
-path="res://.godot/imported/GK_JC_Free_114.png-a8ef4e512f81d517a37526db8367b973.ctex"
+path="res://.godot/imported/GK_JC_Free_114.png-ab5b73ff01dccfa644705a3f02198a35.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Japanese City/GuttyKreum_JapaneseCity_Freev1/Free_Version/Tiles/GK_JC_Free_114.png"
-dest_files=["res://.godot/imported/GK_JC_Free_114.png-a8ef4e512f81d517a37526db8367b973.ctex"]
+source_file="res://art/Japanese City/GuttyKreum_JapaneseCity_Freev1/Free_Version/Tiles/GK_JC_Free_114.png"
+dest_files=["res://.godot/imported/GK_JC_Free_114.png-ab5b73ff01dccfa644705a3f02198a35.ctex"]
 
 [params]
 

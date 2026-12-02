@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwe1g4oiduvjb"
-path="res://.godot/imported/lantern_painted_with_an_orange_carp.png-18b2be51b7707e2c3184f09f271d79fc.ctex"
+path="res://.godot/imported/lantern_painted_with_an_orange_carp.png-3f0b422dcac620caabe7f54e2d2b729f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_painted_with_an_orange_carp.png"
-dest_files=["res://.godot/imported/lantern_painted_with_an_orange_carp.png-18b2be51b7707e2c3184f09f271d79fc.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_painted_with_an_orange_carp.png"
+dest_files=["res://.godot/imported/lantern_painted_with_an_orange_carp.png-3f0b422dcac620caabe7f54e2d2b729f.ctex"]
 
 [params]
 

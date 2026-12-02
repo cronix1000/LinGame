@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dq3yu22noustq"
-path="res://.godot/imported/Vent.png-379491bb3eebbf886b1bdd2b63aa9b29.ctex"
+path="res://.godot/imported/Vent.png-e500b979235362f3580af879f055c20e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/Animated/Vent/Vent.png"
-dest_files=["res://.godot/imported/Vent.png-379491bb3eebbf886b1bdd2b63aa9b29.ctex"]
+source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/Animated/Vent/Vent.png"
+dest_files=["res://.godot/imported/Vent.png-e500b979235362f3580af879f055c20e.ctex"]
 
 [params]
 

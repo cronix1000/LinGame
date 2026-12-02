@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhq1n62gmw2r"
-path="res://.godot/imported/tall_japanese_cedar_covered_in_snow.png-1333ce18aed2fc83ff9f18481332d497.ctex"
+path="res://.godot/imported/tall_japanese_cedar_covered_in_snow.png-4eef02e5ebce30fa4b62e6a1a18ee59c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_japanese_cedar_covered_in_snow.png"
-dest_files=["res://.godot/imported/tall_japanese_cedar_covered_in_snow.png-1333ce18aed2fc83ff9f18481332d497.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_japanese_cedar_covered_in_snow.png"
+dest_files=["res://.godot/imported/tall_japanese_cedar_covered_in_snow.png-4eef02e5ebce30fa4b62e6a1a18ee59c.ctex"]
 
 [params]
 

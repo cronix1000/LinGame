@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4krbgwnp4qtd"
-path="res://.godot/imported/Sturdy3.png-bfade8c6595a00f3fbe2078b5e1958aa.ctex"
+path="res://.godot/imported/Sturdy3.png-5186629f61856da5b126516e09538489.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/Sturdy/Sturdy3.png"
-dest_files=["res://.godot/imported/Sturdy3.png-bfade8c6595a00f3fbe2078b5e1958aa.ctex"]
+source_file="res://art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/Sturdy/Sturdy3.png"
+dest_files=["res://.godot/imported/Sturdy3.png-5186629f61856da5b126516e09538489.ctex"]
 
 [params]
 

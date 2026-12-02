@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjj44ec7m8kgv"
-path="res://.godot/imported/ladder_spirit_walking_on_its_rungs.png-edb7830cc5d71b30168a0c6de3ef0a91.ctex"
+path="res://.godot/imported/ladder_spirit_walking_on_its_rungs.png-e6fe4a520a7f7e862cdc9e9cdcdb7450.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/ladder_spirit_walking_on_its_rungs.png"
-dest_files=["res://.godot/imported/ladder_spirit_walking_on_its_rungs.png-edb7830cc5d71b30168a0c6de3ef0a91.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/ladder_spirit_walking_on_its_rungs.png"
+dest_files=["res://.godot/imported/ladder_spirit_walking_on_its_rungs.png-e6fe4a520a7f7e862cdc9e9cdcdb7450.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfsbug4vhknpq"
-path="res://.godot/imported/oil_lamp_in_a_clay_dish_with_a_wick.png-8d02468d67abb213ff21e5409788155f.ctex"
+path="res://.godot/imported/oil_lamp_in_a_clay_dish_with_a_wick.png-0d1e2617437e88b71173d5a81ac1d3da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/oil_lamp_in_a_clay_dish_with_a_wick.png"
-dest_files=["res://.godot/imported/oil_lamp_in_a_clay_dish_with_a_wick.png-8d02468d67abb213ff21e5409788155f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/oil_lamp_in_a_clay_dish_with_a_wick.png"
+dest_files=["res://.godot/imported/oil_lamp_in_a_clay_dish_with_a_wick.png-0d1e2617437e88b71173d5a81ac1d3da.ctex"]
 
 [params]
 

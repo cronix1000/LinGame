@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dird60irrc0wr"
-path="res://.godot/imported/Beamtop.png-d578ffabcd4d53f91f40f814bd9deb96.ctex"
+path="res://.godot/imported/Beamtop.png-224508d80a711ca9562d57955b3b5d93.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/Animated/Largewindowlightbeam/Beamtop.png"
-dest_files=["res://.godot/imported/Beamtop.png-d578ffabcd4d53f91f40f814bd9deb96.ctex"]
+source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/Animated/Largewindowlightbeam/Beamtop.png"
+dest_files=["res://.godot/imported/Beamtop.png-224508d80a711ca9562d57955b3b5d93.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://mtt7js66hukl"
-path="res://.godot/imported/wind_chime_spirit_ringing_its_tongue.png-22282110860d1aaa4efd087120eb9d8b.ctex"
+path="res://.godot/imported/wind_chime_spirit_ringing_its_tongue.png-b540263a6ac846446f25b5a253c98439.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/wind_chime_spirit_ringing_its_tongue.png"
-dest_files=["res://.godot/imported/wind_chime_spirit_ringing_its_tongue.png-22282110860d1aaa4efd087120eb9d8b.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/wind_chime_spirit_ringing_its_tongue.png"
+dest_files=["res://.godot/imported/wind_chime_spirit_ringing_its_tongue.png-b540263a6ac846446f25b5a253c98439.ctex"]
 
 [params]
 

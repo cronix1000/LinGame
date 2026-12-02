@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://davs1j3wmfke"
-path="res://.godot/imported/tall_carved_wooden_post_with_a_lantern_hook.png-c8899ef8b1938d15f33ae148cd9f9a74.ctex"
+path="res://.godot/imported/tall_carved_wooden_post_with_a_lantern_hook.png-b58b78a5137544e1d4c0739ee7acae4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_carved_wooden_post_with_a_lantern_hook.png"
-dest_files=["res://.godot/imported/tall_carved_wooden_post_with_a_lantern_hook.png-c8899ef8b1938d15f33ae148cd9f9a74.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_carved_wooden_post_with_a_lantern_hook.png"
+dest_files=["res://.godot/imported/tall_carved_wooden_post_with_a_lantern_hook.png-b58b78a5137544e1d4c0739ee7acae4f.ctex"]
 
 [params]
 

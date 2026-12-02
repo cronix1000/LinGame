@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3fvnxyyi1k04"
-path="res://.godot/imported/charcoal_brazier_with_a_grill.png-a3173fd00648c4887b369cba7544121a.ctex"
+path="res://.godot/imported/charcoal_brazier_with_a_grill.png-379b9dbc9145cc5b59fc265bad47f5cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/charcoal_brazier_with_a_grill.png"
-dest_files=["res://.godot/imported/charcoal_brazier_with_a_grill.png-a3173fd00648c4887b369cba7544121a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/charcoal_brazier_with_a_grill.png"
+dest_files=["res://.godot/imported/charcoal_brazier_with_a_grill.png-379b9dbc9145cc5b59fc265bad47f5cc.ctex"]
 
 [params]
 

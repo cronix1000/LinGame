@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmnal8edboq5g"
-path="res://.godot/imported/nurarihyon_old_yokai_lord_in_a_fine_kimono.png-35f07baccfbc9f017469d05afd4e6a78.ctex"
+path="res://.godot/imported/nurarihyon_old_yokai_lord_in_a_fine_kimono.png-b7a15f636ca13a98a3499dad5c62f222.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/nurarihyon_old_yokai_lord_in_a_fine_kimono.png"
-dest_files=["res://.godot/imported/nurarihyon_old_yokai_lord_in_a_fine_kimono.png-35f07baccfbc9f017469d05afd4e6a78.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/nurarihyon_old_yokai_lord_in_a_fine_kimono.png"
+dest_files=["res://.godot/imported/nurarihyon_old_yokai_lord_in_a_fine_kimono.png-b7a15f636ca13a98a3499dad5c62f222.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7hqwkt7ubga"
-path="res://.godot/imported/hitodama_ghost_flame_of_pale_green_fire.png-e1aee4fbaf0f7f9a8983fa5b67210348.ctex"
+path="res://.godot/imported/hitodama_ghost_flame_of_pale_green_fire.png-f0ed51e4dd7024e32c8b243aa3d1840b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/hitodama_ghost_flame_of_pale_green_fire.png"
-dest_files=["res://.godot/imported/hitodama_ghost_flame_of_pale_green_fire.png-e1aee4fbaf0f7f9a8983fa5b67210348.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/hitodama_ghost_flame_of_pale_green_fire.png"
+dest_files=["res://.godot/imported/hitodama_ghost_flame_of_pale_green_fire.png-f0ed51e4dd7024e32c8b243aa3d1840b.ctex"]
 
 [params]
 

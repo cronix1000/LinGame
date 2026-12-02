@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bd4q48yltuh2t"
-path="res://.godot/imported/paper_kite_spirit_with_a_long_tail.png-af015a73a25a554c36cd1d5afa8be62c.ctex"
+path="res://.godot/imported/paper_kite_spirit_with_a_long_tail.png-3f9a3731f8beff4954501c50705fafbb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/paper_kite_spirit_with_a_long_tail.png"
-dest_files=["res://.godot/imported/paper_kite_spirit_with_a_long_tail.png-af015a73a25a554c36cd1d5afa8be62c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/paper_kite_spirit_with_a_long_tail.png"
+dest_files=["res://.godot/imported/paper_kite_spirit_with_a_long_tail.png-3f9a3731f8beff4954501c50705fafbb.ctex"]
 
 [params]
 

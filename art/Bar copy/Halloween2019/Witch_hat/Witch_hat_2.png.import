@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crs32s0jcmkrj"
-path="res://.godot/imported/Witch_hat_2.png-ef9742c3bc882680b9f6e7c11527fd1f.ctex"
+path="res://.godot/imported/Witch_hat_2.png-e2d815a6c1680caf1d03e5293a54d6f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/Halloween2019/Witch_hat/Witch_hat_2.png"
-dest_files=["res://.godot/imported/Witch_hat_2.png-ef9742c3bc882680b9f6e7c11527fd1f.ctex"]
+source_file="res://art/Bar copy/Halloween2019/Witch_hat/Witch_hat_2.png"
+dest_files=["res://.godot/imported/Witch_hat_2.png-e2d815a6c1680caf1d03e5293a54d6f1.ctex"]
 
 [params]
 

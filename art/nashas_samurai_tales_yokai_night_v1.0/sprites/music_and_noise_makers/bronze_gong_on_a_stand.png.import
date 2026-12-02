@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://jp0o0jyy8270"
-path="res://.godot/imported/bronze_gong_on_a_stand.png-72eec0386bd970504ef8a2dfddfa7522.ctex"
+path="res://.godot/imported/bronze_gong_on_a_stand.png-58a79b006dcd2bc3089aa4063ef12b32.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/music_and_noise_makers/bronze_gong_on_a_stand.png"
-dest_files=["res://.godot/imported/bronze_gong_on_a_stand.png-72eec0386bd970504ef8a2dfddfa7522.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/music_and_noise_makers/bronze_gong_on_a_stand.png"
+dest_files=["res://.godot/imported/bronze_gong_on_a_stand.png-58a79b006dcd2bc3089aa4063ef12b32.ctex"]
 
 [params]
 

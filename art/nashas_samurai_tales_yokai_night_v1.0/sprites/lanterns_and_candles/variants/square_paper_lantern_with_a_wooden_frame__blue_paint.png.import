@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgbcb86rc2vu6"
-path="res://.godot/imported/square_paper_lantern_with_a_wooden_frame__blue_paint.png-86592e455b29e76f3ee901feecddc30b.ctex"
+path="res://.godot/imported/square_paper_lantern_with_a_wooden_frame__blue_paint.png-42380a5454cf7666510b83b8f28cee85.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/variants/square_paper_lantern_with_a_wooden_frame__blue_paint.png"
-dest_files=["res://.godot/imported/square_paper_lantern_with_a_wooden_frame__blue_paint.png-86592e455b29e76f3ee901feecddc30b.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/variants/square_paper_lantern_with_a_wooden_frame__blue_paint.png"
+dest_files=["res://.godot/imported/square_paper_lantern_with_a_wooden_frame__blue_paint.png-42380a5454cf7666510b83b8f28cee85.ctex"]
 
 [params]
 

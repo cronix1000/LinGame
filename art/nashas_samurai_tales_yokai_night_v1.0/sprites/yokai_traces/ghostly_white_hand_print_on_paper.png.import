@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cshawtsrg1dfu"
-path="res://.godot/imported/ghostly_white_hand_print_on_paper.png-8ce1527c5637f1b9fb997b2cff3061e0.ctex"
+path="res://.godot/imported/ghostly_white_hand_print_on_paper.png-c279ad1c1ae0d2e8b331f3337c2addf7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_traces/ghostly_white_hand_print_on_paper.png"
-dest_files=["res://.godot/imported/ghostly_white_hand_print_on_paper.png-8ce1527c5637f1b9fb997b2cff3061e0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_traces/ghostly_white_hand_print_on_paper.png"
+dest_files=["res://.godot/imported/ghostly_white_hand_print_on_paper.png-c279ad1c1ae0d2e8b331f3337c2addf7.ctex"]
 
 [params]
 

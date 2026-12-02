@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csmc6miyak3rr"
-path="res://.godot/imported/boat_oar_spirit_paddling_the_air.png-d4e99922165a11e47cba1b69851b9873.ctex"
+path="res://.godot/imported/boat_oar_spirit_paddling_the_air.png-9ab30f0b4c57fd35158b0629111266ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/boat_oar_spirit_paddling_the_air.png"
-dest_files=["res://.godot/imported/boat_oar_spirit_paddling_the_air.png-d4e99922165a11e47cba1b69851b9873.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/boat_oar_spirit_paddling_the_air.png"
+dest_files=["res://.godot/imported/boat_oar_spirit_paddling_the_air.png-9ab30f0b4c57fd35158b0629111266ef.ctex"]
 
 [params]
 

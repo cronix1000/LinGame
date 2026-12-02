@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://tmyhbvc436bl"
-path="res://.godot/imported/tall_thicket_of_wild_bush_clover.png-e567137531d4713494041ffd2296b577.ctex"
+path="res://.godot/imported/tall_thicket_of_wild_bush_clover.png-becb9250f165265a782d6b09595ecf78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_thicket_of_wild_bush_clover.png"
-dest_files=["res://.godot/imported/tall_thicket_of_wild_bush_clover.png-e567137531d4713494041ffd2296b577.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/trees_and_plants/tall_thicket_of_wild_bush_clover.png"
+dest_files=["res://.godot/imported/tall_thicket_of_wild_bush_clover.png-becb9250f165265a782d6b09595ecf78.ctex"]
 
 [params]
 

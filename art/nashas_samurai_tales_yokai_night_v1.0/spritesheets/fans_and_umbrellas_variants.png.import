@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ltbhbr38umgg"
-path="res://.godot/imported/fans_and_umbrellas_variants.png-7af22a2d628f36a6c6295c5abf0f0553.ctex"
+path="res://.godot/imported/fans_and_umbrellas_variants.png-b1e4349fa2a0d09f01e067eec58c484d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/fans_and_umbrellas_variants.png"
-dest_files=["res://.godot/imported/fans_and_umbrellas_variants.png-7af22a2d628f36a6c6295c5abf0f0553.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/fans_and_umbrellas_variants.png"
+dest_files=["res://.godot/imported/fans_and_umbrellas_variants.png-b1e4349fa2a0d09f01e067eec58c484d.ctex"]
 
 [params]
 

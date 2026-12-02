@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1m2tiv3mjq42"
-path="res://.godot/imported/tall_lookout_platform_of_bamboo_with_a_ladder.png-d193f318162a05b77e92c548b903fbcb.ctex"
+path="res://.godot/imported/tall_lookout_platform_of_bamboo_with_a_ladder.png-d1957e24d6235f52f2c6dc61dca6d38d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_lookout_platform_of_bamboo_with_a_ladder.png"
-dest_files=["res://.godot/imported/tall_lookout_platform_of_bamboo_with_a_ladder.png-d193f318162a05b77e92c548b903fbcb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_lookout_platform_of_bamboo_with_a_ladder.png"
+dest_files=["res://.godot/imported/tall_lookout_platform_of_bamboo_with_a_ladder.png-d1957e24d6235f52f2c6dc61dca6d38d.ctex"]
 
 [params]
 

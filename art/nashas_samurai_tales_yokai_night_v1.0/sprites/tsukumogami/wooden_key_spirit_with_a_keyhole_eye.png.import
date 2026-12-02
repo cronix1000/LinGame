@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://x2u0dt8ksxfl"
-path="res://.godot/imported/wooden_key_spirit_with_a_keyhole_eye.png-709a6d1fa83fa478c3778023b7264280.ctex"
+path="res://.godot/imported/wooden_key_spirit_with_a_keyhole_eye.png-124476bafd54b6aa523fc1f798d1bc7f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/wooden_key_spirit_with_a_keyhole_eye.png"
-dest_files=["res://.godot/imported/wooden_key_spirit_with_a_keyhole_eye.png-709a6d1fa83fa478c3778023b7264280.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/wooden_key_spirit_with_a_keyhole_eye.png"
+dest_files=["res://.godot/imported/wooden_key_spirit_with_a_keyhole_eye.png-124476bafd54b6aa523fc1f798d1bc7f.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cv5vitdvtq7k0"
-path="res://.godot/imported/big_pale_moth_with_eye_spots.png-110390e7263dc2bd45180d6270677aa2.ctex"
+path="res://.godot/imported/big_pale_moth_with_eye_spots.png-835cb1403ad4c29e9afb59fbe98df269.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/big_pale_moth_with_eye_spots.png"
-dest_files=["res://.godot/imported/big_pale_moth_with_eye_spots.png-110390e7263dc2bd45180d6270677aa2.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/big_pale_moth_with_eye_spots.png"
+dest_files=["res://.godot/imported/big_pale_moth_with_eye_spots.png-835cb1403ad4c29e9afb59fbe98df269.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpxqa1pneri5o"
-path="res://.godot/imported/rice_farmer_with_a_sickle_at_dusk.png-ef71c7d928ff530f8eb6c7276b88d3d3.ctex"
+path="res://.godot/imported/rice_farmer_with_a_sickle_at_dusk.png-00a168ebff6a1cb60197f04534edef0a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/rice_farmer_with_a_sickle_at_dusk.png"
-dest_files=["res://.godot/imported/rice_farmer_with_a_sickle_at_dusk.png-ef71c7d928ff530f8eb6c7276b88d3d3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/rice_farmer_with_a_sickle_at_dusk.png"
+dest_files=["res://.godot/imported/rice_farmer_with_a_sickle_at_dusk.png-00a168ebff6a1cb60197f04534edef0a.ctex"]
 
 [params]
 

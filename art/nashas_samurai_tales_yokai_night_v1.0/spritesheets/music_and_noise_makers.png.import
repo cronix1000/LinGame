@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj8vbn8d2axbx"
-path="res://.godot/imported/music_and_noise_makers.png-af35f394d0ca955b43e7caf6a8b8ee65.ctex"
+path="res://.godot/imported/music_and_noise_makers.png-295a7f20fd5bdba9807791b891edd6be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/music_and_noise_makers.png"
-dest_files=["res://.godot/imported/music_and_noise_makers.png-af35f394d0ca955b43e7caf6a8b8ee65.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/music_and_noise_makers.png"
+dest_files=["res://.godot/imported/music_and_noise_makers.png-295a7f20fd5bdba9807791b891edd6be.ctex"]
 
 [params]
 

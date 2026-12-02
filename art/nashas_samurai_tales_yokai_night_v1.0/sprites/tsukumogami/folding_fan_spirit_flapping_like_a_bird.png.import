@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8b01juk6suw0"
-path="res://.godot/imported/folding_fan_spirit_flapping_like_a_bird.png-cdaed9a77112e55406fef640371c3d75.ctex"
+path="res://.godot/imported/folding_fan_spirit_flapping_like_a_bird.png-1a5c2ba3d23901b5968bed300ba7cf9d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/folding_fan_spirit_flapping_like_a_bird.png"
-dest_files=["res://.godot/imported/folding_fan_spirit_flapping_like_a_bird.png-cdaed9a77112e55406fef640371c3d75.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/folding_fan_spirit_flapping_like_a_bird.png"
+dest_files=["res://.godot/imported/folding_fan_spirit_flapping_like_a_bird.png-1a5c2ba3d23901b5968bed300ba7cf9d.ctex"]
 
 [params]
 

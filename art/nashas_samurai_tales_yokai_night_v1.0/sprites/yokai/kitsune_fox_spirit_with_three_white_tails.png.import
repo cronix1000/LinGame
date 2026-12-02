@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://jlo37g5u01mc"
-path="res://.godot/imported/kitsune_fox_spirit_with_three_white_tails.png-4be2a529516656d2d4c1e1b7a151235f.ctex"
+path="res://.godot/imported/kitsune_fox_spirit_with_three_white_tails.png-0b6a466003c227c848ac4bb5ee1672ac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kitsune_fox_spirit_with_three_white_tails.png"
-dest_files=["res://.godot/imported/kitsune_fox_spirit_with_three_white_tails.png-4be2a529516656d2d4c1e1b7a151235f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kitsune_fox_spirit_with_three_white_tails.png"
+dest_files=["res://.godot/imported/kitsune_fox_spirit_with_three_white_tails.png-0b6a466003c227c848ac4bb5ee1672ac.ctex"]
 
 [params]
 

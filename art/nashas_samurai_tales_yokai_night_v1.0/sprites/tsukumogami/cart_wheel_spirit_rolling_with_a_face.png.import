@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://caro7t3qv5622"
-path="res://.godot/imported/cart_wheel_spirit_rolling_with_a_face.png-5abd7a3c009202dbf39a9bc94f304312.ctex"
+path="res://.godot/imported/cart_wheel_spirit_rolling_with_a_face.png-1ab3c17f64330ceb3263123ac5f16d41.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/cart_wheel_spirit_rolling_with_a_face.png"
-dest_files=["res://.godot/imported/cart_wheel_spirit_rolling_with_a_face.png-5abd7a3c009202dbf39a9bc94f304312.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/cart_wheel_spirit_rolling_with_a_face.png"
+dest_files=["res://.godot/imported/cart_wheel_spirit_rolling_with_a_face.png-1ab3c17f64330ceb3263123ac5f16d41.ctex"]
 
 [params]
 

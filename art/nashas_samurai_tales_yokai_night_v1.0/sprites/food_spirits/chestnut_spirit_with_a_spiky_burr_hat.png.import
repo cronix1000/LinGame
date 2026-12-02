@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yslxmasp6pg7"
-path="res://.godot/imported/chestnut_spirit_with_a_spiky_burr_hat.png-5006faa79aecdad253efbe4f9d9ab48c.ctex"
+path="res://.godot/imported/chestnut_spirit_with_a_spiky_burr_hat.png-5842fe65209d8c8f8726dfe91be6ef2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/chestnut_spirit_with_a_spiky_burr_hat.png"
-dest_files=["res://.godot/imported/chestnut_spirit_with_a_spiky_burr_hat.png-5006faa79aecdad253efbe4f9d9ab48c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/chestnut_spirit_with_a_spiky_burr_hat.png"
+dest_files=["res://.godot/imported/chestnut_spirit_with_a_spiky_burr_hat.png-5842fe65209d8c8f8726dfe91be6ef2c.ctex"]
 
 [params]
 

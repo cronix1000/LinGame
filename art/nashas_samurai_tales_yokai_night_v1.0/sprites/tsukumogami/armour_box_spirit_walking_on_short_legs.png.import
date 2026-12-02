@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bf4nta1h0w7q"
-path="res://.godot/imported/armour_box_spirit_walking_on_short_legs.png-7ae73d087f53b916c5c0230b44123757.ctex"
+path="res://.godot/imported/armour_box_spirit_walking_on_short_legs.png-8b92da8f05f98680f17756aa36aee3fa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/armour_box_spirit_walking_on_short_legs.png"
-dest_files=["res://.godot/imported/armour_box_spirit_walking_on_short_legs.png-7ae73d087f53b916c5c0230b44123757.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/armour_box_spirit_walking_on_short_legs.png"
+dest_files=["res://.godot/imported/armour_box_spirit_walking_on_short_legs.png-8b92da8f05f98680f17756aa36aee3fa.ctex"]
 
 [params]
 

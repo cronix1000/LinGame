@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clyem1pjkl5bk"
-path="res://.godot/imported/red_lacquered_sake_cup.png-8969b55d482b33f3675408c9b5c98264.ctex"
+path="res://.godot/imported/red_lacquered_sake_cup.png-cc3b53fc5e672a143696c1848013b426.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/red_lacquered_sake_cup.png"
-dest_files=["res://.godot/imported/red_lacquered_sake_cup.png-8969b55d482b33f3675408c9b5c98264.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/red_lacquered_sake_cup.png"
+dest_files=["res://.godot/imported/red_lacquered_sake_cup.png-cc3b53fc5e672a143696c1848013b426.ctex"]
 
 [params]
 

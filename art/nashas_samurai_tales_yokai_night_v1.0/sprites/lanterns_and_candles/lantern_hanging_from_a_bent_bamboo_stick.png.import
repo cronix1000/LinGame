@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dld2ax2jynomq"
-path="res://.godot/imported/lantern_hanging_from_a_bent_bamboo_stick.png-3aa26dea2d5c1134c89ffafcb4bd90b0.ctex"
+path="res://.godot/imported/lantern_hanging_from_a_bent_bamboo_stick.png-53094dfd18797ba20868351f6c571913.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_hanging_from_a_bent_bamboo_stick.png"
-dest_files=["res://.godot/imported/lantern_hanging_from_a_bent_bamboo_stick.png-3aa26dea2d5c1134c89ffafcb4bd90b0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_hanging_from_a_bent_bamboo_stick.png"
+dest_files=["res://.godot/imported/lantern_hanging_from_a_bent_bamboo_stick.png-53094dfd18797ba20868351f6c571913.ctex"]
 
 [params]
 

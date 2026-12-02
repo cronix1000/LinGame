@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ba5wrlqolxqqx"
-path="res://.godot/imported/preview.png-9ba0f6688ca52ced8a44a60db0b41565.ctex"
+path="res://.godot/imported/preview.png-a53fc21b6742f1d7b8c82abf6abe8168.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Graveyard copy/GuttyKreum_ForestGraveyard 2/d527eadcc9a17d64da6189271ce11ffb/preview.png"
-dest_files=["res://.godot/imported/preview.png-9ba0f6688ca52ced8a44a60db0b41565.ctex"]
+source_file="res://art/Graveyard copy/GuttyKreum_ForestGraveyard 2/d527eadcc9a17d64da6189271ce11ffb/preview.png"
+dest_files=["res://.godot/imported/preview.png-a53fc21b6742f1d7b8c82abf6abe8168.ctex"]
 
 [params]
 

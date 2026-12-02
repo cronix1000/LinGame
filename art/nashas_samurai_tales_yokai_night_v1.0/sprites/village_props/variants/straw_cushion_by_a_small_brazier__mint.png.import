@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nkwb1x6qy06k"
-path="res://.godot/imported/straw_cushion_by_a_small_brazier__mint.png-9da657ac0f9fb381ba3d318ce976ad4c.ctex"
+path="res://.godot/imported/straw_cushion_by_a_small_brazier__mint.png-e7caaf792150971e1e439d36e6dbed7c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/straw_cushion_by_a_small_brazier__mint.png"
-dest_files=["res://.godot/imported/straw_cushion_by_a_small_brazier__mint.png-9da657ac0f9fb381ba3d318ce976ad4c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/straw_cushion_by_a_small_brazier__mint.png"
+dest_files=["res://.godot/imported/straw_cushion_by_a_small_brazier__mint.png-e7caaf792150971e1e439d36e6dbed7c.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dq0gen1na41an"
-path="res://.godot/imported/village_props.png-7fcea511a04509cf68b74e07d3fa2474.ctex"
+path="res://.godot/imported/village_props.png-58e769bc996cb2b01ceb0e65eef5a5e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/village_props.png"
-dest_files=["res://.godot/imported/village_props.png-7fcea511a04509cf68b74e07d3fa2474.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/village_props.png"
+dest_files=["res://.godot/imported/village_props.png-58e769bc996cb2b01ceb0e65eef5a5e7.ctex"]
 
 [params]
 

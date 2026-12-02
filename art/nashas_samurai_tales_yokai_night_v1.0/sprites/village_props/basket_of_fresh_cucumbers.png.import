@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4itgpuvu2j2t"
-path="res://.godot/imported/basket_of_fresh_cucumbers.png-4b8ec80e1cefeb4698da41bf4bc11757.ctex"
+path="res://.godot/imported/basket_of_fresh_cucumbers.png-e5568133f46a971fbd5e29eba743439d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/basket_of_fresh_cucumbers.png"
-dest_files=["res://.godot/imported/basket_of_fresh_cucumbers.png-4b8ec80e1cefeb4698da41bf4bc11757.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/basket_of_fresh_cucumbers.png"
+dest_files=["res://.godot/imported/basket_of_fresh_cucumbers.png-e5568133f46a971fbd5e29eba743439d.ctex"]
 
 [params]
 

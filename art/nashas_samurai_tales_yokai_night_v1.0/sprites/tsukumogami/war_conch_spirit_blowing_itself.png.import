@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://m7u1io10f32j"
-path="res://.godot/imported/war_conch_spirit_blowing_itself.png-ce495930775b753e24264defa30a747c.ctex"
+path="res://.godot/imported/war_conch_spirit_blowing_itself.png-982c02d10d458d913ae190c6dcf5fe9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/war_conch_spirit_blowing_itself.png"
-dest_files=["res://.godot/imported/war_conch_spirit_blowing_itself.png-ce495930775b753e24264defa30a747c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/war_conch_spirit_blowing_itself.png"
+dest_files=["res://.godot/imported/war_conch_spirit_blowing_itself.png-982c02d10d458d913ae190c6dcf5fe9c.ctex"]
 
 [params]
 

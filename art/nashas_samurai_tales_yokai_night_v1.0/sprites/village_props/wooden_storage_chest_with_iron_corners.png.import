@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv5r2p7hle2yc"
-path="res://.godot/imported/wooden_storage_chest_with_iron_corners.png-f679fd362be3f5867067065f4d432a4e.ctex"
+path="res://.godot/imported/wooden_storage_chest_with_iron_corners.png-bf85dd8aceba3e288d9e3fb5ba528fcb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_storage_chest_with_iron_corners.png"
-dest_files=["res://.godot/imported/wooden_storage_chest_with_iron_corners.png-f679fd362be3f5867067065f4d432a4e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_storage_chest_with_iron_corners.png"
+dest_files=["res://.godot/imported/wooden_storage_chest_with_iron_corners.png-bf85dd8aceba3e288d9e3fb5ba528fcb.ctex"]
 
 [params]
 

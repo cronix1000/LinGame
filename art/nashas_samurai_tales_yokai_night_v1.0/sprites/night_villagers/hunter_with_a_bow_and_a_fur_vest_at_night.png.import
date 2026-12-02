@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dcac7iph0wmdj"
-path="res://.godot/imported/hunter_with_a_bow_and_a_fur_vest_at_night.png-b5161dc6792d4ff47a2aeaff913d2dfe.ctex"
+path="res://.godot/imported/hunter_with_a_bow_and_a_fur_vest_at_night.png-d2b232cbce8a19e065dda74bd42112d0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/hunter_with_a_bow_and_a_fur_vest_at_night.png"
-dest_files=["res://.godot/imported/hunter_with_a_bow_and_a_fur_vest_at_night.png-b5161dc6792d4ff47a2aeaff913d2dfe.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/hunter_with_a_bow_and_a_fur_vest_at_night.png"
+dest_files=["res://.godot/imported/hunter_with_a_bow_and_a_fur_vest_at_night.png-d2b232cbce8a19e065dda74bd42112d0.ctex"]
 
 [params]
 

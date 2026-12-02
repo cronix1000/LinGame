@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nft87xhvb3m2"
-path="res://.godot/imported/kamaitachi_weasel_with_sickle_claws.png-c9916794976199abfeb25407d4336e5d.ctex"
+path="res://.godot/imported/kamaitachi_weasel_with_sickle_claws.png-bf8e350b0b369c66d8fb1383c05ab1e9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kamaitachi_weasel_with_sickle_claws.png"
-dest_files=["res://.godot/imported/kamaitachi_weasel_with_sickle_claws.png-c9916794976199abfeb25407d4336e5d.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kamaitachi_weasel_with_sickle_claws.png"
+dest_files=["res://.godot/imported/kamaitachi_weasel_with_sickle_claws.png-bf8e350b0b369c66d8fb1383c05ab1e9.ctex"]
 
 [params]
 

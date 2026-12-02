@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctq2f2dh4uh2a"
-path="res://.godot/imported/tall_paper_floor_lantern_on_a_wooden_frame.png-0962ba88c3d4658c22a8dac9ea8da2b0.ctex"
+path="res://.godot/imported/tall_paper_floor_lantern_on_a_wooden_frame.png-8deb15695d945c5f8c537bd7c586c127.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_paper_floor_lantern_on_a_wooden_frame.png"
-dest_files=["res://.godot/imported/tall_paper_floor_lantern_on_a_wooden_frame.png-0962ba88c3d4658c22a8dac9ea8da2b0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_paper_floor_lantern_on_a_wooden_frame.png"
+dest_files=["res://.godot/imported/tall_paper_floor_lantern_on_a_wooden_frame.png-8deb15695d945c5f8c537bd7c586c127.ctex"]
 
 [params]
 

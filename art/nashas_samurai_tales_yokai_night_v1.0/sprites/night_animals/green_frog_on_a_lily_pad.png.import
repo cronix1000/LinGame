@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4b7ljo7yxb6h"
-path="res://.godot/imported/green_frog_on_a_lily_pad.png-bdae5bf7e573d11d3fef789597c06503.ctex"
+path="res://.godot/imported/green_frog_on_a_lily_pad.png-3396ee77a5586d4bdd93b879aee37188.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/green_frog_on_a_lily_pad.png"
-dest_files=["res://.godot/imported/green_frog_on_a_lily_pad.png-bdae5bf7e573d11d3fef789597c06503.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/green_frog_on_a_lily_pad.png"
+dest_files=["res://.godot/imported/green_frog_on_a_lily_pad.png-3396ee77a5586d4bdd93b879aee37188.ctex"]
 
 [params]
 

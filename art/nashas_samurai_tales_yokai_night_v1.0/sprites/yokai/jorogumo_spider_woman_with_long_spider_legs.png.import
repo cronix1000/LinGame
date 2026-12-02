@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bb872vvtjb51d"
-path="res://.godot/imported/jorogumo_spider_woman_with_long_spider_legs.png-5f1adabbba546801b31d8c57fbf2cc5e.ctex"
+path="res://.godot/imported/jorogumo_spider_woman_with_long_spider_legs.png-3d98a849c0b4019881b81f46022b7d3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/jorogumo_spider_woman_with_long_spider_legs.png"
-dest_files=["res://.godot/imported/jorogumo_spider_woman_with_long_spider_legs.png-5f1adabbba546801b31d8c57fbf2cc5e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/jorogumo_spider_woman_with_long_spider_legs.png"
+dest_files=["res://.godot/imported/jorogumo_spider_woman_with_long_spider_legs.png-3d98a849c0b4019881b81f46022b7d3d.ctex"]
 
 [params]
 

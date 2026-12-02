@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2eaq186gmjy2"
-path="res://.godot/imported/carved_wooden_snake.png-8d6fa470e5e1104bfdeb8501f798d0d3.ctex"
+path="res://.godot/imported/carved_wooden_snake.png-98f05710acb636df59442d1df76f38be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/carved_wooden_snake.png"
-dest_files=["res://.godot/imported/carved_wooden_snake.png-8d6fa470e5e1104bfdeb8501f798d0d3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/carved_wooden_snake.png"
+dest_files=["res://.godot/imported/carved_wooden_snake.png-98f05710acb636df59442d1df76f38be.ctex"]
 
 [params]
 

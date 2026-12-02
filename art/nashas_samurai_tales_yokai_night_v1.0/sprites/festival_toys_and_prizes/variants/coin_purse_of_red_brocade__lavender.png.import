@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bwfq6ycmdn82a"
-path="res://.godot/imported/coin_purse_of_red_brocade__lavender.png-887b52f8703894f758dbd6c80bdcafc9.ctex"
+path="res://.godot/imported/coin_purse_of_red_brocade__lavender.png-cebe186590ddb475f1fe27ccae7dc464.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/variants/coin_purse_of_red_brocade__lavender.png"
-dest_files=["res://.godot/imported/coin_purse_of_red_brocade__lavender.png-887b52f8703894f758dbd6c80bdcafc9.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/variants/coin_purse_of_red_brocade__lavender.png"
+dest_files=["res://.godot/imported/coin_purse_of_red_brocade__lavender.png-cebe186590ddb475f1fe27ccae7dc464.ctex"]
 
 [params]
 

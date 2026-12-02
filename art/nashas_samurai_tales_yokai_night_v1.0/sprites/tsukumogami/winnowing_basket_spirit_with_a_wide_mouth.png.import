@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cyql7yffxpxye"
-path="res://.godot/imported/winnowing_basket_spirit_with_a_wide_mouth.png-5836c0fdcdfd2e280ae6dfb720be0fc0.ctex"
+path="res://.godot/imported/winnowing_basket_spirit_with_a_wide_mouth.png-1e0cf4527f1c4153277c5cbf557f1d2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/winnowing_basket_spirit_with_a_wide_mouth.png"
-dest_files=["res://.godot/imported/winnowing_basket_spirit_with_a_wide_mouth.png-5836c0fdcdfd2e280ae6dfb720be0fc0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/winnowing_basket_spirit_with_a_wide_mouth.png"
+dest_files=["res://.godot/imported/winnowing_basket_spirit_with_a_wide_mouth.png-1e0cf4527f1c4153277c5cbf557f1d2c.ctex"]
 
 [params]
 

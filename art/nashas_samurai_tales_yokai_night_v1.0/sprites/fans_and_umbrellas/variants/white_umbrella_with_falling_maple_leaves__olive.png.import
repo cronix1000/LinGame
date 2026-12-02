@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csr0542160elk"
-path="res://.godot/imported/white_umbrella_with_falling_maple_leaves__olive.png-b678e3fd42981d6fd6d59d8f6e16ff9e.ctex"
+path="res://.godot/imported/white_umbrella_with_falling_maple_leaves__olive.png-837dec95e5df38d2bcab8ea028af25f1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/white_umbrella_with_falling_maple_leaves__olive.png"
-dest_files=["res://.godot/imported/white_umbrella_with_falling_maple_leaves__olive.png-b678e3fd42981d6fd6d59d8f6e16ff9e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/white_umbrella_with_falling_maple_leaves__olive.png"
+dest_files=["res://.godot/imported/white_umbrella_with_falling_maple_leaves__olive.png-837dec95e5df38d2bcab8ea028af25f1.ctex"]
 
 [params]
 

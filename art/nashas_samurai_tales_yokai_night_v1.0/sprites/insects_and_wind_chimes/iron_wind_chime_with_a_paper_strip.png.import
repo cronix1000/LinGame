@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://iscr2ch42g1t"
-path="res://.godot/imported/iron_wind_chime_with_a_paper_strip.png-44e8ec4d19dacdaa7534aa892bcd2f4f.ctex"
+path="res://.godot/imported/iron_wind_chime_with_a_paper_strip.png-47215cb5bdd2b25d72f54651ec847280.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/iron_wind_chime_with_a_paper_strip.png"
-dest_files=["res://.godot/imported/iron_wind_chime_with_a_paper_strip.png-44e8ec4d19dacdaa7534aa892bcd2f4f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/iron_wind_chime_with_a_paper_strip.png"
+dest_files=["res://.godot/imported/iron_wind_chime_with_a_paper_strip.png-47215cb5bdd2b25d72f54651ec847280.ctex"]
 
 [params]
 

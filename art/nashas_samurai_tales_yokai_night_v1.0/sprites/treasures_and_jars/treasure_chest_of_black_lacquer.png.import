@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drnfb78m8yxjc"
-path="res://.godot/imported/treasure_chest_of_black_lacquer.png-875fabced2b597da474efce777cbc308.ctex"
+path="res://.godot/imported/treasure_chest_of_black_lacquer.png-532fed2cf99ea79babec7041e6bf1147.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/treasure_chest_of_black_lacquer.png"
-dest_files=["res://.godot/imported/treasure_chest_of_black_lacquer.png-875fabced2b597da474efce777cbc308.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/treasure_chest_of_black_lacquer.png"
+dest_files=["res://.godot/imported/treasure_chest_of_black_lacquer.png-532fed2cf99ea79babec7041e6bf1147.ctex"]
 
 [params]
 

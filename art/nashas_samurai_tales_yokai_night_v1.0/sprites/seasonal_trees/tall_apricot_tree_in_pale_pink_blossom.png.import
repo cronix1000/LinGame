@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crdkl8ax18mn8"
-path="res://.godot/imported/tall_apricot_tree_in_pale_pink_blossom.png-48d68a0777fa82564756591a7122a03f.ctex"
+path="res://.godot/imported/tall_apricot_tree_in_pale_pink_blossom.png-0f6c5ade581591f3986ba5ad1ea818ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_apricot_tree_in_pale_pink_blossom.png"
-dest_files=["res://.godot/imported/tall_apricot_tree_in_pale_pink_blossom.png-48d68a0777fa82564756591a7122a03f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_apricot_tree_in_pale_pink_blossom.png"
+dest_files=["res://.godot/imported/tall_apricot_tree_in_pale_pink_blossom.png-0f6c5ade581591f3986ba5ad1ea818ec.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qgvnlydl10fb"
-path="res://.godot/imported/straw_broom_leaning_on_a_post.png-3513fe8dfd1d827e419d4550cd1c39c6.ctex"
+path="res://.godot/imported/straw_broom_leaning_on_a_post.png-ff21244ff6f50ff3a25feee08b423903.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/straw_broom_leaning_on_a_post.png"
-dest_files=["res://.godot/imported/straw_broom_leaning_on_a_post.png-3513fe8dfd1d827e419d4550cd1c39c6.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/straw_broom_leaning_on_a_post.png"
+dest_files=["res://.godot/imported/straw_broom_leaning_on_a_post.png-ff21244ff6f50ff3a25feee08b423903.ctex"]
 
 [params]
 

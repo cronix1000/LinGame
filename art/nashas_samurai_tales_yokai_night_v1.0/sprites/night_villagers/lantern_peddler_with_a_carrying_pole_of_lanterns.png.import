@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkrsfq0mfejbs"
-path="res://.godot/imported/lantern_peddler_with_a_carrying_pole_of_lanterns.png-7204e006c087239a86a45eec43e155d6.ctex"
+path="res://.godot/imported/lantern_peddler_with_a_carrying_pole_of_lanterns.png-9d18eaa166e73fbd74f79b9d381d0171.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/lantern_peddler_with_a_carrying_pole_of_lanterns.png"
-dest_files=["res://.godot/imported/lantern_peddler_with_a_carrying_pole_of_lanterns.png-7204e006c087239a86a45eec43e155d6.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/lantern_peddler_with_a_carrying_pole_of_lanterns.png"
+dest_files=["res://.godot/imported/lantern_peddler_with_a_carrying_pole_of_lanterns.png-9d18eaa166e73fbd74f79b9d381d0171.ctex"]
 
 [params]
 

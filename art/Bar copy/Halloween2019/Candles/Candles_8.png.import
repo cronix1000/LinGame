@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdgnhbdytxnk2"
-path="res://.godot/imported/Candles_8.png-c076482bb23c891114a5913f96eda918.ctex"
+path="res://.godot/imported/Candles_8.png-34f3d70470d9b0bd16c7b98a687ffe12.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/Halloween2019/Candles/Candles_8.png"
-dest_files=["res://.godot/imported/Candles_8.png-c076482bb23c891114a5913f96eda918.ctex"]
+source_file="res://art/Bar copy/Halloween2019/Candles/Candles_8.png"
+dest_files=["res://.godot/imported/Candles_8.png-34f3d70470d9b0bd16c7b98a687ffe12.ctex"]
 
 [params]
 

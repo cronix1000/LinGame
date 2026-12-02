@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7rc6slvpvm0u"
-path="res://.godot/imported/tall_pear_tree_in_white_spring_blossom.png-098f94e200978f67dc520f3cc401f22d.ctex"
+path="res://.godot/imported/tall_pear_tree_in_white_spring_blossom.png-4a0dfe41ebe328cf6cae78cd425501e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_pear_tree_in_white_spring_blossom.png"
-dest_files=["res://.godot/imported/tall_pear_tree_in_white_spring_blossom.png-098f94e200978f67dc520f3cc401f22d.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_pear_tree_in_white_spring_blossom.png"
+dest_files=["res://.godot/imported/tall_pear_tree_in_white_spring_blossom.png-4a0dfe41ebe328cf6cae78cd425501e2.ctex"]
 
 [params]
 

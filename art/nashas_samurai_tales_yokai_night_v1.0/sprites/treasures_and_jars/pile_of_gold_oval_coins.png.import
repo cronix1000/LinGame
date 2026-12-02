@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bhxc2dxsm0m3j"
-path="res://.godot/imported/pile_of_gold_oval_coins.png-eb5d4c7c93fc1617bd5c3a7583f5405e.ctex"
+path="res://.godot/imported/pile_of_gold_oval_coins.png-2f2d609dae1590dd41ecb12672ef282a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/pile_of_gold_oval_coins.png"
-dest_files=["res://.godot/imported/pile_of_gold_oval_coins.png-eb5d4c7c93fc1617bd5c3a7583f5405e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/pile_of_gold_oval_coins.png"
+dest_files=["res://.godot/imported/pile_of_gold_oval_coins.png-2f2d609dae1590dd41ecb12672ef282a.ctex"]
 
 [params]
 

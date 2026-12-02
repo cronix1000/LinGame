@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsao1pv6n8l7j"
-path="res://.godot/imported/black_cat_arching_its_back.png-e2c16a1316c5c783f20b2c8fdda7fbc2.ctex"
+path="res://.godot/imported/black_cat_arching_its_back.png-ddf1884fc9c2278a2726a46c4289ffe4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/black_cat_arching_its_back.png"
-dest_files=["res://.godot/imported/black_cat_arching_its_back.png-e2c16a1316c5c783f20b2c8fdda7fbc2.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_animals/black_cat_arching_its_back.png"
+dest_files=["res://.godot/imported/black_cat_arching_its_back.png-ddf1884fc9c2278a2726a46c4289ffe4.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3jy8rtoqrpxo"
-path="res://.godot/imported/toy_drum_spirit_with_two_swinging_cords.png-abb349a808c81a45c82667343490eb86.ctex"
+path="res://.godot/imported/toy_drum_spirit_with_two_swinging_cords.png-f403134daa3a374bec5de58a7a819c25.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/toy_drum_spirit_with_two_swinging_cords.png"
-dest_files=["res://.godot/imported/toy_drum_spirit_with_two_swinging_cords.png-abb349a808c81a45c82667343490eb86.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/toy_drum_spirit_with_two_swinging_cords.png"
+dest_files=["res://.godot/imported/toy_drum_spirit_with_two_swinging_cords.png-f403134daa3a374bec5de58a7a819c25.ctex"]
 
 [params]
 

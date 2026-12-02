@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c68kdgpcdqodx"
-path="res://.godot/imported/cucumber_with_a_bite_in_it.png-880df1edd28b3fccac1009f3d3debcd0.ctex"
+path="res://.godot/imported/cucumber_with_a_bite_in_it.png-e5c90b18671e506c2dbb31a117fd03b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/cucumber_with_a_bite_in_it.png"
-dest_files=["res://.godot/imported/cucumber_with_a_bite_in_it.png-880df1edd28b3fccac1009f3d3debcd0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/cucumber_with_a_bite_in_it.png"
+dest_files=["res://.godot/imported/cucumber_with_a_bite_in_it.png-e5c90b18671e506c2dbb31a117fd03b3.ctex"]
 
 [params]
 

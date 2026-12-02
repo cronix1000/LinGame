@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be6q7ukxlp5wu"
-path="res://.godot/imported/stone_hand_basin_with_a_bamboo_spout.png-fa759920134102c1fe7222f64dc281fc.ctex"
+path="res://.godot/imported/stone_hand_basin_with_a_bamboo_spout.png-43cf81962a4af125d7999370a3b968b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/stone_hand_basin_with_a_bamboo_spout.png"
-dest_files=["res://.godot/imported/stone_hand_basin_with_a_bamboo_spout.png-fa759920134102c1fe7222f64dc281fc.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/stone_hand_basin_with_a_bamboo_spout.png"
+dest_files=["res://.godot/imported/stone_hand_basin_with_a_bamboo_spout.png-43cf81962a4af125d7999370a3b968b9.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccujxonjpjptq"
-path="res://.godot/imported/folding_fan_of_red_paper__purple.png-f67ed9b60f04fc3dd5782270fb1ad9c8.ctex"
+path="res://.godot/imported/folding_fan_of_red_paper__purple.png-687bd524988bff67e2ff0dc4f4007ee2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/folding_fan_of_red_paper__purple.png"
-dest_files=["res://.godot/imported/folding_fan_of_red_paper__purple.png-f67ed9b60f04fc3dd5782270fb1ad9c8.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/folding_fan_of_red_paper__purple.png"
+dest_files=["res://.godot/imported/folding_fan_of_red_paper__purple.png-687bd524988bff67e2ff0dc4f4007ee2.ctex"]
 
 [params]
 

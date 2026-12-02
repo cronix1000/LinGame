@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://beimt68gn4t3w"
-path="res://.godot/imported/gold_coin_with_a_square_hole.png-d9bd0fa4048e2a870b3200d646fe5ae0.ctex"
+path="res://.godot/imported/gold_coin_with_a_square_hole.png-d6720e065aa4771d7b9aedad6054f2ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/gold_coin_with_a_square_hole.png"
-dest_files=["res://.godot/imported/gold_coin_with_a_square_hole.png-d9bd0fa4048e2a870b3200d646fe5ae0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/gold_coin_with_a_square_hole.png"
+dest_files=["res://.godot/imported/gold_coin_with_a_square_hole.png-d6720e065aa4771d7b9aedad6054f2ab.ctex"]
 
 [params]
 

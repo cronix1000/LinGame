@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://m3ek8kud1iar"
-path="res://.godot/imported/soup_bowl_spirit_with_a_round_lid.png-725204c6f99e321dd4cf4f0bdc75d292.ctex"
+path="res://.godot/imported/soup_bowl_spirit_with_a_round_lid.png-52e8d29afc28454e4ba51ac77a6ec948.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/soup_bowl_spirit_with_a_round_lid.png"
-dest_files=["res://.godot/imported/soup_bowl_spirit_with_a_round_lid.png-725204c6f99e321dd4cf4f0bdc75d292.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/soup_bowl_spirit_with_a_round_lid.png"
+dest_files=["res://.godot/imported/soup_bowl_spirit_with_a_round_lid.png-52e8d29afc28454e4ba51ac77a6ec948.ctex"]
 
 [params]
 

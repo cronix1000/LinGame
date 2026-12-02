@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://x7fka87mwucl"
-path="res://.godot/imported/small_wooden_box_tied_with_red_cord__cherry.png-8ab2691f5435ed4104772e25b46a210e.ctex"
+path="res://.godot/imported/small_wooden_box_tied_with_red_cord__cherry.png-979a0ed7adcf4c376df1d45846ccccdb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/variants/small_wooden_box_tied_with_red_cord__cherry.png"
-dest_files=["res://.godot/imported/small_wooden_box_tied_with_red_cord__cherry.png-8ab2691f5435ed4104772e25b46a210e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/variants/small_wooden_box_tied_with_red_cord__cherry.png"
+dest_files=["res://.godot/imported/small_wooden_box_tied_with_red_cord__cherry.png-979a0ed7adcf4c376df1d45846ccccdb.ctex"]
 
 [params]
 

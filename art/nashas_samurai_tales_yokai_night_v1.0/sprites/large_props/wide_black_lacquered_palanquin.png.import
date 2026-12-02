@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1ipxnwdnj23l"
-path="res://.godot/imported/wide_black_lacquered_palanquin.png-a1644343fa254ef563392a043e9084f5.ctex"
+path="res://.godot/imported/wide_black_lacquered_palanquin.png-9f5cd96ba28155069ed8fe0d95708797.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/large_props/wide_black_lacquered_palanquin.png"
-dest_files=["res://.godot/imported/wide_black_lacquered_palanquin.png-a1644343fa254ef563392a043e9084f5.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/large_props/wide_black_lacquered_palanquin.png"
+dest_files=["res://.godot/imported/wide_black_lacquered_palanquin.png-9f5cd96ba28155069ed8fe0d95708797.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c20x6ejh5rajk"
-path="res://.godot/imported/tall_stone_lantern_overgrown_with_ivy_and_ferns.png-af544349a7077dc2439a565b6a9ca091.ctex"
+path="res://.godot/imported/tall_stone_lantern_overgrown_with_ivy_and_ferns.png-f421f88cd13263fde567dc48921f5d7a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_stone_lantern_overgrown_with_ivy_and_ferns.png"
-dest_files=["res://.godot/imported/tall_stone_lantern_overgrown_with_ivy_and_ferns.png-af544349a7077dc2439a565b6a9ca091.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_stone_lantern_overgrown_with_ivy_and_ferns.png"
+dest_files=["res://.godot/imported/tall_stone_lantern_overgrown_with_ivy_and_ferns.png-f421f88cd13263fde567dc48921f5d7a.ctex"]
 
 [params]
 

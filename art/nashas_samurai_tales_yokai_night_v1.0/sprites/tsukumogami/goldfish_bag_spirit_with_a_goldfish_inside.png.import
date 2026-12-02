@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cbx3a0fr4h4cu"
-path="res://.godot/imported/goldfish_bag_spirit_with_a_goldfish_inside.png-38addc5bcfb648ec49fc0768feb2d7b1.ctex"
+path="res://.godot/imported/goldfish_bag_spirit_with_a_goldfish_inside.png-bd528ffa8eba88046b67bc4dda7d9503.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/goldfish_bag_spirit_with_a_goldfish_inside.png"
-dest_files=["res://.godot/imported/goldfish_bag_spirit_with_a_goldfish_inside.png-38addc5bcfb648ec49fc0768feb2d7b1.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/goldfish_bag_spirit_with_a_goldfish_inside.png"
+dest_files=["res://.godot/imported/goldfish_bag_spirit_with_a_goldfish_inside.png-bd528ffa8eba88046b67bc4dda7d9503.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cl8oayr7uew5b"
-path="res://.godot/imported/tall_paulownia_tree_with_brown_autumn_leaves.png-94a90268f3639106be18c71ff3517b0d.ctex"
+path="res://.godot/imported/tall_paulownia_tree_with_brown_autumn_leaves.png-5400d2a97f05362444b1d96ec9b40c2e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_paulownia_tree_with_brown_autumn_leaves.png"
-dest_files=["res://.godot/imported/tall_paulownia_tree_with_brown_autumn_leaves.png-94a90268f3639106be18c71ff3517b0d.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_paulownia_tree_with_brown_autumn_leaves.png"
+dest_files=["res://.godot/imported/tall_paulownia_tree_with_brown_autumn_leaves.png-5400d2a97f05362444b1d96ec9b40c2e.ctex"]
 
 [params]
 

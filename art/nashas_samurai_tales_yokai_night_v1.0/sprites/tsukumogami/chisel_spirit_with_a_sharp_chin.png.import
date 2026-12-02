@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdipwnvupe4ai"
-path="res://.godot/imported/chisel_spirit_with_a_sharp_chin.png-dd205adf2646d70bee0ead39157e6feb.ctex"
+path="res://.godot/imported/chisel_spirit_with_a_sharp_chin.png-ac79c1ea728021ae5b7cbcf8e686128d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/chisel_spirit_with_a_sharp_chin.png"
-dest_files=["res://.godot/imported/chisel_spirit_with_a_sharp_chin.png-dd205adf2646d70bee0ead39157e6feb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/chisel_spirit_with_a_sharp_chin.png"
+dest_files=["res://.godot/imported/chisel_spirit_with_a_sharp_chin.png-ac79c1ea728021ae5b7cbcf8e686128d.ctex"]
 
 [params]
 

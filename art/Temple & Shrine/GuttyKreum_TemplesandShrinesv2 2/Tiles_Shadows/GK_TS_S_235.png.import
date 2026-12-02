@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dyx2pds6me2dd"
-path="res://.godot/imported/GK_TS_S_235.png-14c07c8ba7887e544b5a1535b804ab69.ctex"
+path="res://.godot/imported/GK_TS_S_235.png-67fdbb79f1f37ffdb3e1d11a1e8852a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/Tiles_Shadows/GK_TS_S_235.png"
-dest_files=["res://.godot/imported/GK_TS_S_235.png-14c07c8ba7887e544b5a1535b804ab69.ctex"]
+source_file="res://art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/Tiles_Shadows/GK_TS_S_235.png"
+dest_files=["res://.godot/imported/GK_TS_S_235.png-67fdbb79f1f37ffdb3e1d11a1e8852a0.ctex"]
 
 [params]
 

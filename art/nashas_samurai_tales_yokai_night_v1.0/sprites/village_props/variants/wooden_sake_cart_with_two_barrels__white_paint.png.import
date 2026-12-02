@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvirt7pobenq6"
-path="res://.godot/imported/wooden_sake_cart_with_two_barrels__white_paint.png-1ef56fccac7beca55a6e7a605ca96cfa.ctex"
+path="res://.godot/imported/wooden_sake_cart_with_two_barrels__white_paint.png-2d9cb911bac96cdfbbf1e1b981a7bcd5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/wooden_sake_cart_with_two_barrels__white_paint.png"
-dest_files=["res://.godot/imported/wooden_sake_cart_with_two_barrels__white_paint.png-1ef56fccac7beca55a6e7a605ca96cfa.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/variants/wooden_sake_cart_with_two_barrels__white_paint.png"
+dest_files=["res://.godot/imported/wooden_sake_cart_with_two_barrels__white_paint.png-2d9cb911bac96cdfbbf1e1b981a7bcd5.ctex"]
 
 [params]
 

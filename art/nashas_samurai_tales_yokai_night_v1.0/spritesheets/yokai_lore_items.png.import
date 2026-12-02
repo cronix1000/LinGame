@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cu4imrd7ubhwt"
-path="res://.godot/imported/yokai_lore_items.png-99321327cb5dec2f1a58255cac350b7b.ctex"
+path="res://.godot/imported/yokai_lore_items.png-62198425066fa0673208a2ac922556d8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/yokai_lore_items.png"
-dest_files=["res://.godot/imported/yokai_lore_items.png-99321327cb5dec2f1a58255cac350b7b.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/yokai_lore_items.png"
+dest_files=["res://.godot/imported/yokai_lore_items.png-62198425066fa0673208a2ac922556d8.ctex"]
 
 [params]
 

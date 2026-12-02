@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cishtq3rrvyr6"
-path="res://.godot/imported/wide_river_boat_with_a_lantern_at_the_bow.png-6ddf30be7b38a42e366f98d0e4e8064a.ctex"
+path="res://.godot/imported/wide_river_boat_with_a_lantern_at_the_bow.png-219c64c4dbeffb35422016df43232941.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/bridges_and_water/wide_river_boat_with_a_lantern_at_the_bow.png"
-dest_files=["res://.godot/imported/wide_river_boat_with_a_lantern_at_the_bow.png-6ddf30be7b38a42e366f98d0e4e8064a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/bridges_and_water/wide_river_boat_with_a_lantern_at_the_bow.png"
+dest_files=["res://.godot/imported/wide_river_boat_with_a_lantern_at_the_bow.png-219c64c4dbeffb35422016df43232941.ctex"]
 
 [params]
 

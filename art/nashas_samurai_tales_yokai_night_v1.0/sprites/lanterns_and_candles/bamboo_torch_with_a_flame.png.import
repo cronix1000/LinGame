@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bag3chwd4dge"
-path="res://.godot/imported/bamboo_torch_with_a_flame.png-f3ebca22e67a412591c8bd3915e679cf.ctex"
+path="res://.godot/imported/bamboo_torch_with_a_flame.png-936aeaae543fe7e3c47a8f49a57dd138.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/bamboo_torch_with_a_flame.png"
-dest_files=["res://.godot/imported/bamboo_torch_with_a_flame.png-f3ebca22e67a412591c8bd3915e679cf.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/bamboo_torch_with_a_flame.png"
+dest_files=["res://.godot/imported/bamboo_torch_with_a_flame.png-936aeaae543fe7e3c47a8f49a57dd138.ctex"]
 
 [params]
 

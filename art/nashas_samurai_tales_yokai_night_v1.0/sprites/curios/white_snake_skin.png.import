@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4stsgwg8oyl6"
-path="res://.godot/imported/white_snake_skin.png-483af49d77507a532e2970889bb6bd0c.ctex"
+path="res://.godot/imported/white_snake_skin.png-3606f807fb3c017adfe3b8f66beea435.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/white_snake_skin.png"
-dest_files=["res://.godot/imported/white_snake_skin.png-483af49d77507a532e2970889bb6bd0c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/white_snake_skin.png"
+dest_files=["res://.godot/imported/white_snake_skin.png-3606f807fb3c017adfe3b8f66beea435.ctex"]
 
 [params]
 

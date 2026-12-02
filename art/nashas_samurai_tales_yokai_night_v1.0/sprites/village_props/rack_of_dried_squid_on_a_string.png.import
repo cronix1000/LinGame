@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1b4jopouwyu4"
-path="res://.godot/imported/rack_of_dried_squid_on_a_string.png-81b9cadda911168f73a671205ed1e945.ctex"
+path="res://.godot/imported/rack_of_dried_squid_on_a_string.png-726ce20e86e53d949b54867cc61ee6c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/rack_of_dried_squid_on_a_string.png"
-dest_files=["res://.godot/imported/rack_of_dried_squid_on_a_string.png-81b9cadda911168f73a671205ed1e945.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/rack_of_dried_squid_on_a_string.png"
+dest_files=["res://.godot/imported/rack_of_dried_squid_on_a_string.png-726ce20e86e53d949b54867cc61ee6c6.ctex"]
 
 [params]
 

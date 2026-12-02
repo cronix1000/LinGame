@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://co361pwqd6d4"
-path="res://.godot/imported/folding_screen_spirit_with_painted_eyes.png-1c5ec302fdbb83a0ef1667015865badb.ctex"
+path="res://.godot/imported/folding_screen_spirit_with_painted_eyes.png-bd22ce1eb3a77662d5aa81bb16fa5a74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/folding_screen_spirit_with_painted_eyes.png"
-dest_files=["res://.godot/imported/folding_screen_spirit_with_painted_eyes.png-1c5ec302fdbb83a0ef1667015865badb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/folding_screen_spirit_with_painted_eyes.png"
+dest_files=["res://.godot/imported/folding_screen_spirit_with_painted_eyes.png-bd22ce1eb3a77662d5aa81bb16fa5a74.ctex"]
 
 [params]
 

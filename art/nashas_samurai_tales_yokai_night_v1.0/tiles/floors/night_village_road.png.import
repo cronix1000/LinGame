@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2uwaiykk2o7j"
-path="res://.godot/imported/night_village_road.png-4ce635d31ca28f4ebcdb3bf91e6017b4.ctex"
+path="res://.godot/imported/night_village_road.png-9df8aa547bab725cdc47515d11f6922f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/night_village_road.png"
-dest_files=["res://.godot/imported/night_village_road.png-4ce635d31ca28f4ebcdb3bf91e6017b4.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/night_village_road.png"
+dest_files=["res://.godot/imported/night_village_road.png-9df8aa547bab725cdc47515d11f6922f.ctex"]
 
 [params]
 

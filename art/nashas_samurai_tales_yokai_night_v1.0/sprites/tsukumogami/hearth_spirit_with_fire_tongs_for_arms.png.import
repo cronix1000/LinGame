@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvd8tchxwbypw"
-path="res://.godot/imported/hearth_spirit_with_fire_tongs_for_arms.png-39bba71b8f4d58135d19384e94b2781f.ctex"
+path="res://.godot/imported/hearth_spirit_with_fire_tongs_for_arms.png-23c7cf4af5bfbb3d9588b34072d78950.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/hearth_spirit_with_fire_tongs_for_arms.png"
-dest_files=["res://.godot/imported/hearth_spirit_with_fire_tongs_for_arms.png-39bba71b8f4d58135d19384e94b2781f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/hearth_spirit_with_fire_tongs_for_arms.png"
+dest_files=["res://.godot/imported/hearth_spirit_with_fire_tongs_for_arms.png-23c7cf4af5bfbb3d9588b34072d78950.ctex"]
 
 [params]
 

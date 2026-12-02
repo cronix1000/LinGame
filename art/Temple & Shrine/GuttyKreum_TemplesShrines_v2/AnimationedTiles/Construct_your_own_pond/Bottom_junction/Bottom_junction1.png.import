@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cc80dkur3ctli"
-path="res://.godot/imported/Bottom_junction1.png-1fbeaed662b53ebb0a54aa90e864c1c6.ctex"
+path="res://.godot/imported/Bottom_junction1.png-32e428ca2cf373e1fd12c7a2a31dfd51.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/Construct_your_own_pond/Bottom_junction/Bottom_junction1.png"
-dest_files=["res://.godot/imported/Bottom_junction1.png-1fbeaed662b53ebb0a54aa90e864c1c6.ctex"]
+source_file="res://art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/Construct_your_own_pond/Bottom_junction/Bottom_junction1.png"
+dest_files=["res://.godot/imported/Bottom_junction1.png-32e428ca2cf373e1fd12c7a2a31dfd51.ctex"]
 
 [params]
 

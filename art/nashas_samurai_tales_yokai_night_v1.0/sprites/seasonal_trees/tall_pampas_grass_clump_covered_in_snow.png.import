@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://px1wtgqrnojy"
-path="res://.godot/imported/tall_pampas_grass_clump_covered_in_snow.png-4e08cd0765f5f612d0a48b511d0b0f3a.ctex"
+path="res://.godot/imported/tall_pampas_grass_clump_covered_in_snow.png-d34a62a9b4939aceaa0c4b94bc137119.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_pampas_grass_clump_covered_in_snow.png"
-dest_files=["res://.godot/imported/tall_pampas_grass_clump_covered_in_snow.png-4e08cd0765f5f612d0a48b511d0b0f3a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/seasonal_trees/tall_pampas_grass_clump_covered_in_snow.png"
+dest_files=["res://.godot/imported/tall_pampas_grass_clump_covered_in_snow.png-d34a62a9b4939aceaa0c4b94bc137119.ctex"]
 
 [params]
 

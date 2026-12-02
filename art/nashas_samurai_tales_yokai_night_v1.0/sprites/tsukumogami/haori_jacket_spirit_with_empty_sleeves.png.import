@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djwwxmvun57x4"
-path="res://.godot/imported/haori_jacket_spirit_with_empty_sleeves.png-f802d607bb8af3142f913b81c39012bd.ctex"
+path="res://.godot/imported/haori_jacket_spirit_with_empty_sleeves.png-ba2baf3bd0d9a82605f1f7fbcc111b26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/haori_jacket_spirit_with_empty_sleeves.png"
-dest_files=["res://.godot/imported/haori_jacket_spirit_with_empty_sleeves.png-f802d607bb8af3142f913b81c39012bd.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/haori_jacket_spirit_with_empty_sleeves.png"
+dest_files=["res://.godot/imported/haori_jacket_spirit_with_empty_sleeves.png-ba2baf3bd0d9a82605f1f7fbcc111b26.ctex"]
 
 [params]
 

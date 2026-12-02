@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgg5x8bhkbprh"
-path="res://.godot/imported/awl_spirit_with_a_pointy_nose.png-549f92931dd901b27dff47c1a1139b3d.ctex"
+path="res://.godot/imported/awl_spirit_with_a_pointy_nose.png-fa332cf7bd4998d8e024f22fb7718d16.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/awl_spirit_with_a_pointy_nose.png"
-dest_files=["res://.godot/imported/awl_spirit_with_a_pointy_nose.png-549f92931dd901b27dff47c1a1139b3d.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/awl_spirit_with_a_pointy_nose.png"
+dest_files=["res://.godot/imported/awl_spirit_with_a_pointy_nose.png-fa332cf7bd4998d8e024f22fb7718d16.ctex"]
 
 [params]
 

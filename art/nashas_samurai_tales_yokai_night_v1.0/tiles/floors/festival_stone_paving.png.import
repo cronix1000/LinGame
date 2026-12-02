@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qiefctm8c3et"
-path="res://.godot/imported/festival_stone_paving.png-24cb1266ce26fee25e883814ac91301e.ctex"
+path="res://.godot/imported/festival_stone_paving.png-2ea693703e2e352768ef3fbe58f9788c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/festival_stone_paving.png"
-dest_files=["res://.godot/imported/festival_stone_paving.png-24cb1266ce26fee25e883814ac91301e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/festival_stone_paving.png"
+dest_files=["res://.godot/imported/festival_stone_paving.png-2ea693703e2e352768ef3fbe58f9788c.ctex"]
 
 [params]
 

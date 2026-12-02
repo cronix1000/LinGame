@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://61igfnph5upk"
-path="res://.godot/imported/black_and_white_striped_parasol.png-17fc7e58f226ff97a40cd4215b6af804.ctex"
+path="res://.godot/imported/black_and_white_striped_parasol.png-69b3465923b883e3fa9a7017593960e7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/black_and_white_striped_parasol.png"
-dest_files=["res://.godot/imported/black_and_white_striped_parasol.png-17fc7e58f226ff97a40cd4215b6af804.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/black_and_white_striped_parasol.png"
+dest_files=["res://.godot/imported/black_and_white_striped_parasol.png-69b3465923b883e3fa9a7017593960e7.ctex"]
 
 [params]
 

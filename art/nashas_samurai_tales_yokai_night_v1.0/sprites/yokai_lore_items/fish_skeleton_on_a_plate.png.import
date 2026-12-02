@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chdw875ypomvq"
-path="res://.godot/imported/fish_skeleton_on_a_plate.png-24ee633fe6d9842721e8a655259a8676.ctex"
+path="res://.godot/imported/fish_skeleton_on_a_plate.png-37573b31c4875e89d1acb4122df5e1b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/fish_skeleton_on_a_plate.png"
-dest_files=["res://.godot/imported/fish_skeleton_on_a_plate.png-24ee633fe6d9842721e8a655259a8676.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/fish_skeleton_on_a_plate.png"
+dest_files=["res://.godot/imported/fish_skeleton_on_a_plate.png-37573b31c4875e89d1acb4122df5e1b0.ctex"]
 
 [params]
 

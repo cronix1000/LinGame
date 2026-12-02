@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbp1h50afqiqb"
-path="res://.godot/imported/yokai.png-da8e4e81c957bf8a6951b5ce6406d4b7.ctex"
+path="res://.godot/imported/yokai.png-d59513bfe8db2e4bfce006459b5843a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/yokai.png"
-dest_files=["res://.godot/imported/yokai.png-da8e4e81c957bf8a6951b5ce6406d4b7.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/yokai.png"
+dest_files=["res://.godot/imported/yokai.png-d59513bfe8db2e4bfce006459b5843a7.ctex"]
 
 [params]
 

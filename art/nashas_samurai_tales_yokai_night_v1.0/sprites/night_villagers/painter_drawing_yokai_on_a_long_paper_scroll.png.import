@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7w1k7dw07jjn"
-path="res://.godot/imported/painter_drawing_yokai_on_a_long_paper_scroll.png-96a1c5927d557a8587b4bd65534f4676.ctex"
+path="res://.godot/imported/painter_drawing_yokai_on_a_long_paper_scroll.png-94c37d7e34159548fa6dcab0f64c4f57.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/painter_drawing_yokai_on_a_long_paper_scroll.png"
-dest_files=["res://.godot/imported/painter_drawing_yokai_on_a_long_paper_scroll.png-96a1c5927d557a8587b4bd65534f4676.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/painter_drawing_yokai_on_a_long_paper_scroll.png"
+dest_files=["res://.godot/imported/painter_drawing_yokai_on_a_long_paper_scroll.png-94c37d7e34159548fa6dcab0f64c4f57.ctex"]
 
 [params]
 

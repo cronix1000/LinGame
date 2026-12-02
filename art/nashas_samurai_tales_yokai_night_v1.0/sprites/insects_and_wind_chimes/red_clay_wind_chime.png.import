@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csisxw74ti4vq"
-path="res://.godot/imported/red_clay_wind_chime.png-ebacc3d2760361113b6a847e6e51dc79.ctex"
+path="res://.godot/imported/red_clay_wind_chime.png-d1cb4be07ac81f6ad3763367fed68eb6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/red_clay_wind_chime.png"
-dest_files=["res://.godot/imported/red_clay_wind_chime.png-ebacc3d2760361113b6a847e6e51dc79.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/red_clay_wind_chime.png"
+dest_files=["res://.godot/imported/red_clay_wind_chime.png-d1cb4be07ac81f6ad3763367fed68eb6.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d001ya8fr5w0b"
-path="res://.godot/imported/woman_holding_a_paper_lantern_on_a_bamboo_pole.png-d86efad41ca777016600944ba10f4e7a.ctex"
+path="res://.godot/imported/woman_holding_a_paper_lantern_on_a_bamboo_pole.png-eb2f9f3640a905ea8896b798ea0ef085.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/woman_holding_a_paper_lantern_on_a_bamboo_pole.png"
-dest_files=["res://.godot/imported/woman_holding_a_paper_lantern_on_a_bamboo_pole.png-d86efad41ca777016600944ba10f4e7a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/woman_holding_a_paper_lantern_on_a_bamboo_pole.png"
+dest_files=["res://.godot/imported/woman_holding_a_paper_lantern_on_a_bamboo_pole.png-eb2f9f3640a905ea8896b798ea0ef085.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwm16muj5b1n5"
-path="res://.godot/imported/GK_JB_Night_B_083.png-508b1b6166db49692521026220f2a7ae.ctex"
+path="res://.godot/imported/GK_JB_Night_B_083.png-ec05b998686d8903ad06e79b78e892c8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/GK_JB_Night_B_083.png"
-dest_files=["res://.godot/imported/GK_JB_Night_B_083.png-508b1b6166db49692521026220f2a7ae.ctex"]
+source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/NightTiles/GK_JB_Night_B_083.png"
+dest_files=["res://.godot/imported/GK_JB_Night_B_083.png-ec05b998686d8903ad06e79b78e892c8.ctex"]
 
 [params]
 

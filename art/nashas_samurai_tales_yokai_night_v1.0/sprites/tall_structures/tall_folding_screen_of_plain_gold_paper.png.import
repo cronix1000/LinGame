@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cikju7lx104s6"
-path="res://.godot/imported/tall_folding_screen_of_plain_gold_paper.png-3c1745e12222870ed9612cba052405ae.ctex"
+path="res://.godot/imported/tall_folding_screen_of_plain_gold_paper.png-2ab1cb6889244cfeb2212ac76f8157f5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_folding_screen_of_plain_gold_paper.png"
-dest_files=["res://.godot/imported/tall_folding_screen_of_plain_gold_paper.png-3c1745e12222870ed9612cba052405ae.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tall_structures/tall_folding_screen_of_plain_gold_paper.png"
+dest_files=["res://.godot/imported/tall_folding_screen_of_plain_gold_paper.png-2ab1cb6889244cfeb2212ac76f8157f5.ctex"]
 
 [params]
 

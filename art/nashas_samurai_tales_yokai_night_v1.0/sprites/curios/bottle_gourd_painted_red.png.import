@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wfhdba7pygp0"
-path="res://.godot/imported/bottle_gourd_painted_red.png-381c44110361effa9988b33e6ed37237.ctex"
+path="res://.godot/imported/bottle_gourd_painted_red.png-094f34831ae8b67a8421f35f21725ad0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/bottle_gourd_painted_red.png"
-dest_files=["res://.godot/imported/bottle_gourd_painted_red.png-381c44110361effa9988b33e6ed37237.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/bottle_gourd_painted_red.png"
+dest_files=["res://.godot/imported/bottle_gourd_painted_red.png-094f34831ae8b67a8421f35f21725ad0.ctex"]
 
 [params]
 

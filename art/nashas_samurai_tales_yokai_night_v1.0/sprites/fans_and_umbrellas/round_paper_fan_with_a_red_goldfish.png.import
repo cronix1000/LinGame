@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dk82abc73jb74"
-path="res://.godot/imported/round_paper_fan_with_a_red_goldfish.png-23942c277e71eff9704ff83ae1445a29.ctex"
+path="res://.godot/imported/round_paper_fan_with_a_red_goldfish.png-ead7321bfd1d6ac279d6a06747ad7c6b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/round_paper_fan_with_a_red_goldfish.png"
-dest_files=["res://.godot/imported/round_paper_fan_with_a_red_goldfish.png-23942c277e71eff9704ff83ae1445a29.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/round_paper_fan_with_a_red_goldfish.png"
+dest_files=["res://.godot/imported/round_paper_fan_with_a_red_goldfish.png-ead7321bfd1d6ac279d6a06747ad7c6b.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6eqmkklleeuw"
-path="res://.godot/imported/tesso_rat_yokai_with_iron_teeth.png-2095cb5357aeb5690d584caed6c36c26.ctex"
+path="res://.godot/imported/tesso_rat_yokai_with_iron_teeth.png-eafcdfeafe7464f5e90847780291120e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/tesso_rat_yokai_with_iron_teeth.png"
-dest_files=["res://.godot/imported/tesso_rat_yokai_with_iron_teeth.png-2095cb5357aeb5690d584caed6c36c26.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/tesso_rat_yokai_with_iron_teeth.png"
+dest_files=["res://.godot/imported/tesso_rat_yokai_with_iron_teeth.png-eafcdfeafe7464f5e90847780291120e.ctex"]
 
 [params]
 

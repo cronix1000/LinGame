@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ceq44bid55k42"
-path="res://.godot/imported/firefly_cage_of_bamboo.png-cf9f2ecf2767a7155b9bf53baa579e26.ctex"
+path="res://.godot/imported/firefly_cage_of_bamboo.png-307e2cf41fefb2487f6e5e3d4ce542a1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/firefly_cage_of_bamboo.png"
-dest_files=["res://.godot/imported/firefly_cage_of_bamboo.png-cf9f2ecf2767a7155b9bf53baa579e26.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/insects_and_wind_chimes/firefly_cage_of_bamboo.png"
+dest_files=["res://.godot/imported/firefly_cage_of_bamboo.png-307e2cf41fefb2487f6e5e3d4ce542a1.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlbb3lg4k33pn"
-path="res://.godot/imported/clay_pot_with_a_lid_tied_with_rope.png-c91f5d4de02a241fcfca9cf480f96cfc.ctex"
+path="res://.godot/imported/clay_pot_with_a_lid_tied_with_rope.png-fcce33da03b9da2cdbfbc755fd591eae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/clay_pot_with_a_lid_tied_with_rope.png"
-dest_files=["res://.godot/imported/clay_pot_with_a_lid_tied_with_rope.png-c91f5d4de02a241fcfca9cf480f96cfc.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/clay_pot_with_a_lid_tied_with_rope.png"
+dest_files=["res://.godot/imported/clay_pot_with_a_lid_tied_with_rope.png-fcce33da03b9da2cdbfbc755fd591eae.ctex"]
 
 [params]
 

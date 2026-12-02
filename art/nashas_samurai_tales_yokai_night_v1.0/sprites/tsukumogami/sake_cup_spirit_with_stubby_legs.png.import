@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkksrwh4fef0v"
-path="res://.godot/imported/sake_cup_spirit_with_stubby_legs.png-cffbdf4776d6abcd0d15a8618ac17da0.ctex"
+path="res://.godot/imported/sake_cup_spirit_with_stubby_legs.png-ccb7463d5750c60c0b3e81654fb99189.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/sake_cup_spirit_with_stubby_legs.png"
-dest_files=["res://.godot/imported/sake_cup_spirit_with_stubby_legs.png-cffbdf4776d6abcd0d15a8618ac17da0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/sake_cup_spirit_with_stubby_legs.png"
+dest_files=["res://.godot/imported/sake_cup_spirit_with_stubby_legs.png-ccb7463d5750c60c0b3e81654fb99189.ctex"]
 
 [params]
 

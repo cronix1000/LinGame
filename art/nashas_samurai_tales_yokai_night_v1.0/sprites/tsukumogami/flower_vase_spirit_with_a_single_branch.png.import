@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6nq5anqesyy3"
-path="res://.godot/imported/flower_vase_spirit_with_a_single_branch.png-cdc2cfd3d87bd88c5e8f17a6200e19a6.ctex"
+path="res://.godot/imported/flower_vase_spirit_with_a_single_branch.png-1875e7889e5d7fd21a23938cd50ef058.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/flower_vase_spirit_with_a_single_branch.png"
-dest_files=["res://.godot/imported/flower_vase_spirit_with_a_single_branch.png-cdc2cfd3d87bd88c5e8f17a6200e19a6.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/flower_vase_spirit_with_a_single_branch.png"
+dest_files=["res://.godot/imported/flower_vase_spirit_with_a_single_branch.png-1875e7889e5d7fd21a23938cd50ef058.ctex"]
 
 [params]
 

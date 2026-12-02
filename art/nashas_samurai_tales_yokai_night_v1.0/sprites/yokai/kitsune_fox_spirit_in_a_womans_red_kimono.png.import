@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctc5robjlbg0t"
-path="res://.godot/imported/kitsune_fox_spirit_in_a_womans_red_kimono.png-7c5216a38247b55b1b34a25ba025f6ab.ctex"
+path="res://.godot/imported/kitsune_fox_spirit_in_a_womans_red_kimono.png-bc5960d12eb05074872d1389f14e92d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kitsune_fox_spirit_in_a_womans_red_kimono.png"
-dest_files=["res://.godot/imported/kitsune_fox_spirit_in_a_womans_red_kimono.png-7c5216a38247b55b1b34a25ba025f6ab.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kitsune_fox_spirit_in_a_womans_red_kimono.png"
+dest_files=["res://.godot/imported/kitsune_fox_spirit_in_a_womans_red_kimono.png-bc5960d12eb05074872d1389f14e92d3.ctex"]
 
 [params]
 

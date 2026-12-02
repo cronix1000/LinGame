@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwykwhg7veur"
-path="res://.godot/imported/clay_jar_sealed_with_paper.png-98e225b1492eb5bece8fec698f6b474d.ctex"
+path="res://.godot/imported/clay_jar_sealed_with_paper.png-041c6611edfc2f7cb910a9e15fd4fd72.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/clay_jar_sealed_with_paper.png"
-dest_files=["res://.godot/imported/clay_jar_sealed_with_paper.png-98e225b1492eb5bece8fec698f6b474d.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/clay_jar_sealed_with_paper.png"
+dest_files=["res://.godot/imported/clay_jar_sealed_with_paper.png-041c6611edfc2f7cb910a9e15fd4fd72.ctex"]
 
 [params]
 

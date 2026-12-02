@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btkwk633m32el"
-path="res://.godot/imported/crab_claw.png-d62d5521f6c8947e06af586682443417.ctex"
+path="res://.godot/imported/crab_claw.png-1326d9955b6ec2b22817a0279d2f3451.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/crab_claw.png"
-dest_files=["res://.godot/imported/crab_claw.png-d62d5521f6c8947e06af586682443417.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/curios/crab_claw.png"
+dest_files=["res://.godot/imported/crab_claw.png-1326d9955b6ec2b22817a0279d2f3451.ctex"]
 
 [params]
 

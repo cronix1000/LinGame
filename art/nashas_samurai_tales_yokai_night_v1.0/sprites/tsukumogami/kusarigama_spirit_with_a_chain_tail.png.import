@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4esrb7b126dv"
-path="res://.godot/imported/kusarigama_spirit_with_a_chain_tail.png-b33912273fed85658e67851c91fb3d07.ctex"
+path="res://.godot/imported/kusarigama_spirit_with_a_chain_tail.png-edf0f7bb44966c3500054555daffafb7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/kusarigama_spirit_with_a_chain_tail.png"
-dest_files=["res://.godot/imported/kusarigama_spirit_with_a_chain_tail.png-b33912273fed85658e67851c91fb3d07.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/kusarigama_spirit_with_a_chain_tail.png"
+dest_files=["res://.godot/imported/kusarigama_spirit_with_a_chain_tail.png-edf0f7bb44966c3500054555daffafb7.ctex"]
 
 [params]
 

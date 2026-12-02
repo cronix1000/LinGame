@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dnsxv8itvv223"
-path="res://.godot/imported/jar_of_sake_with_a_straw_cover.png-d3a431164c6cd94650a35ec3b0acd438.ctex"
+path="res://.godot/imported/jar_of_sake_with_a_straw_cover.png-89fe56099dc423098a0d4f277a2f815d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/jar_of_sake_with_a_straw_cover.png"
-dest_files=["res://.godot/imported/jar_of_sake_with_a_straw_cover.png-d3a431164c6cd94650a35ec3b0acd438.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/treasures_and_jars/jar_of_sake_with_a_straw_cover.png"
+dest_files=["res://.godot/imported/jar_of_sake_with_a_straw_cover.png-89fe56099dc423098a0d4f277a2f815d.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://diii3dgs6cu25"
-path="res://.godot/imported/lantern_shaped_like_a_pumpkin_squash.png-7bcbd3523d8f8d43e3b029e11dfa1184.ctex"
+path="res://.godot/imported/lantern_shaped_like_a_pumpkin_squash.png-17448edd1c2ca937d9fc6bf4c0cd5a9f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_shaped_like_a_pumpkin_squash.png"
-dest_files=["res://.godot/imported/lantern_shaped_like_a_pumpkin_squash.png-7bcbd3523d8f8d43e3b029e11dfa1184.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/lantern_shaped_like_a_pumpkin_squash.png"
+dest_files=["res://.godot/imported/lantern_shaped_like_a_pumpkin_squash.png-17448edd1c2ca937d9fc6bf4c0cd5a9f.ctex"]
 
 [params]
 

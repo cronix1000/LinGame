@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chc4u6hlyhsbt"
-path="res://.godot/imported/bridges_and_water_variants.png-b4c860f31292d5059692613d8f997ecd.ctex"
+path="res://.godot/imported/bridges_and_water_variants.png-46953499bb7fab6b8c28a0c98913aa66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/bridges_and_water_variants.png"
-dest_files=["res://.godot/imported/bridges_and_water_variants.png-b4c860f31292d5059692613d8f997ecd.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/spritesheets/bridges_and_water_variants.png"
+dest_files=["res://.godot/imported/bridges_and_water_variants.png-46953499bb7fab6b8c28a0c98913aa66.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crxh3nfcdlmmb"
-path="res://.godot/imported/traveller_warming_his_hands_at_a_small_fire.png-7aa783f981dbe1604b3ef5e71b446dfb.ctex"
+path="res://.godot/imported/traveller_warming_his_hands_at_a_small_fire.png-af58e3c3819f6bd2d2a9dcb66228ac8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/traveller_warming_his_hands_at_a_small_fire.png"
-dest_files=["res://.godot/imported/traveller_warming_his_hands_at_a_small_fire.png-7aa783f981dbe1604b3ef5e71b446dfb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/night_villagers/traveller_warming_his_hands_at_a_small_fire.png"
+dest_files=["res://.godot/imported/traveller_warming_his_hands_at_a_small_fire.png-af58e3c3819f6bd2d2a9dcb66228ac8f.ctex"]
 
 [params]
 

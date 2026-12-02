@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6tsh88n77wut"
-path="res://.godot/imported/pair_of_red_thong_sandals.png-42e5966f7a7010d3b00bb374cbd34d9a.ctex"
+path="res://.godot/imported/pair_of_red_thong_sandals.png-9f62404020ded41fe495f33c18903840.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/pair_of_red_thong_sandals.png"
-dest_files=["res://.godot/imported/pair_of_red_thong_sandals.png-42e5966f7a7010d3b00bb374cbd34d9a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/pair_of_red_thong_sandals.png"
+dest_files=["res://.godot/imported/pair_of_red_thong_sandals.png-9f62404020ded41fe495f33c18903840.ctex"]
 
 [params]
 

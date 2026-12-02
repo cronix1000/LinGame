@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bj5n85gb7hn56"
-path="res://.godot/imported/big_taiko_drum_spirit_with_drumstick_arms.png-37e2a036eee4de295753d06abc2367f7.ctex"
+path="res://.godot/imported/big_taiko_drum_spirit_with_drumstick_arms.png-a5b84c7ca2ee976a79adfda33ce196aa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/big_taiko_drum_spirit_with_drumstick_arms.png"
-dest_files=["res://.godot/imported/big_taiko_drum_spirit_with_drumstick_arms.png-37e2a036eee4de295753d06abc2367f7.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/big_taiko_drum_spirit_with_drumstick_arms.png"
+dest_files=["res://.godot/imported/big_taiko_drum_spirit_with_drumstick_arms.png-a5b84c7ca2ee976a79adfda33ce196aa.ctex"]
 
 [params]
 

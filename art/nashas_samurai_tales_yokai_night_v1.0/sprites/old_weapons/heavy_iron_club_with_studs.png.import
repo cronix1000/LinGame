@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvvly05ifhkte"
-path="res://.godot/imported/heavy_iron_club_with_studs.png-987c83c3b672ecf382f80421bdf24735.ctex"
+path="res://.godot/imported/heavy_iron_club_with_studs.png-8172ffb52ee941e988312f36a88c7d66.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/old_weapons/heavy_iron_club_with_studs.png"
-dest_files=["res://.godot/imported/heavy_iron_club_with_studs.png-987c83c3b672ecf382f80421bdf24735.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/old_weapons/heavy_iron_club_with_studs.png"
+dest_files=["res://.godot/imported/heavy_iron_club_with_studs.png-8172ffb52ee941e988312f36a88c7d66.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bf77tl33kgpdc"
-path="res://.godot/imported/Prefabpond_bottomleft3.png-f000920e906285f9a906e97197205741.ctex"
+path="res://.godot/imported/Prefabpond_bottomleft3.png-d8f58bcf04a4296116eb6f18a220e15e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/PrefabPond/Bottomleft/Prefabpond_bottomleft3.png"
-dest_files=["res://.godot/imported/Prefabpond_bottomleft3.png-f000920e906285f9a906e97197205741.ctex"]
+source_file="res://art/Temple & Shrine/GuttyKreum_TemplesShrines_v2/AnimationedTiles/PrefabPond/Bottomleft/Prefabpond_bottomleft3.png"
+dest_files=["res://.godot/imported/Prefabpond_bottomleft3.png-d8f58bcf04a4296116eb6f18a220e15e.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lawlb306vtol"
-path="res://.godot/imported/scroll_painted_with_a_dragon.png-db41a5f5b06301ef7e205b6d245c88b9.ctex"
+path="res://.godot/imported/scroll_painted_with_a_dragon.png-735ace106ca15157bac20cf3c979b2c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/scroll_painted_with_a_dragon.png"
-dest_files=["res://.godot/imported/scroll_painted_with_a_dragon.png-db41a5f5b06301ef7e205b6d245c88b9.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/scroll_painted_with_a_dragon.png"
+dest_files=["res://.godot/imported/scroll_painted_with_a_dragon.png-735ace106ca15157bac20cf3c979b2c5.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://daf4tc0o67uva"
-path="res://.godot/imported/lucky_toad_figure_on_coins.png-6557e73ca2b8ef3971f24044af1e909e.ctex"
+path="res://.godot/imported/lucky_toad_figure_on_coins.png-7921e2217bae2f1c0b0b2892bb3816ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/lucky_toad_figure_on_coins.png"
-dest_files=["res://.godot/imported/lucky_toad_figure_on_coins.png-6557e73ca2b8ef3971f24044af1e909e.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/lucky_toad_figure_on_coins.png"
+dest_files=["res://.godot/imported/lucky_toad_figure_on_coins.png-7921e2217bae2f1c0b0b2892bb3816ab.ctex"]
 
 [params]
 

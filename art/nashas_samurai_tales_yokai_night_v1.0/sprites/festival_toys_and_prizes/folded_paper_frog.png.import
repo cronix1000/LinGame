@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bw8chb4n1l5x3"
-path="res://.godot/imported/folded_paper_frog.png-81da61ea52a55bdf76cd4734abfc34e3.ctex"
+path="res://.godot/imported/folded_paper_frog.png-b59f8214936344b4db79574a9927a47d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/folded_paper_frog.png"
-dest_files=["res://.godot/imported/folded_paper_frog.png-81da61ea52a55bdf76cd4734abfc34e3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_toys_and_prizes/folded_paper_frog.png"
+dest_files=["res://.godot/imported/folded_paper_frog.png-b59f8214936344b4db79574a9927a47d.ctex"]
 
 [params]
 

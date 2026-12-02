@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://clcpcs4nud6au"
-path="res://.godot/imported/straw_rain_hat_with_a_wide_brim.png-cbf40fba9319ba2d6cace50da4ee8b92.ctex"
+path="res://.godot/imported/straw_rain_hat_with_a_wide_brim.png-62d40347b7220e839dfdc9dc1138fcaa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/straw_rain_hat_with_a_wide_brim.png"
-dest_files=["res://.godot/imported/straw_rain_hat_with_a_wide_brim.png-cbf40fba9319ba2d6cace50da4ee8b92.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/festival_clothing/straw_rain_hat_with_a_wide_brim.png"
+dest_files=["res://.godot/imported/straw_rain_hat_with_a_wide_brim.png-62d40347b7220e839dfdc9dc1138fcaa.ctex"]
 
 [params]
 

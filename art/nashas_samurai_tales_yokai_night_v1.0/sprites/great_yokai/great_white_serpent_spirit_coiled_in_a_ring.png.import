@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5jbx4hyab6wg"
-path="res://.godot/imported/great_white_serpent_spirit_coiled_in_a_ring.png-a4f2a4e43bdb8994951f4b57d0652410.ctex"
+path="res://.godot/imported/great_white_serpent_spirit_coiled_in_a_ring.png-eec2403b1e8007cca481a23f06a34b9a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/great_white_serpent_spirit_coiled_in_a_ring.png"
-dest_files=["res://.godot/imported/great_white_serpent_spirit_coiled_in_a_ring.png-a4f2a4e43bdb8994951f4b57d0652410.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/great_white_serpent_spirit_coiled_in_a_ring.png"
+dest_files=["res://.godot/imported/great_white_serpent_spirit_coiled_in_a_ring.png-eec2403b1e8007cca481a23f06a34b9a.ctex"]
 
 [params]
 

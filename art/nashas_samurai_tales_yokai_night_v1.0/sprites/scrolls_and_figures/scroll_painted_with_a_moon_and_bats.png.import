@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qhw0qsliqs4h"
-path="res://.godot/imported/scroll_painted_with_a_moon_and_bats.png-c7974b9ff1c43dcd13d212ad81f1a168.ctex"
+path="res://.godot/imported/scroll_painted_with_a_moon_and_bats.png-0be50ab0f8d706ee74f05721e2b9cb82.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/scroll_painted_with_a_moon_and_bats.png"
-dest_files=["res://.godot/imported/scroll_painted_with_a_moon_and_bats.png-c7974b9ff1c43dcd13d212ad81f1a168.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/scroll_painted_with_a_moon_and_bats.png"
+dest_files=["res://.godot/imported/scroll_painted_with_a_moon_and_bats.png-0be50ab0f8d706ee74f05721e2b9cb82.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhqhusxfxdie4"
-path="res://.godot/imported/dark_pond_water.png-951827fc88c76d822b993c2f4a1ca1de.ctex"
+path="res://.godot/imported/dark_pond_water.png-e80227affd9900a26cb8eef20399e7b9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/dark_pond_water.png"
-dest_files=["res://.godot/imported/dark_pond_water.png-951827fc88c76d822b993c2f4a1ca1de.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/dark_pond_water.png"
+dest_files=["res://.godot/imported/dark_pond_water.png-e80227affd9900a26cb8eef20399e7b9.ctex"]
 
 [params]
 

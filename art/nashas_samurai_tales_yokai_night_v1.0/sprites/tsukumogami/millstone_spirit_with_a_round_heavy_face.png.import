@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crc7uxrjid8wj"
-path="res://.godot/imported/millstone_spirit_with_a_round_heavy_face.png-a5bf72e6b16ef99501d76741703e6a02.ctex"
+path="res://.godot/imported/millstone_spirit_with_a_round_heavy_face.png-ec82a824637a1977dcc52e21d2b2e63b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/millstone_spirit_with_a_round_heavy_face.png"
-dest_files=["res://.godot/imported/millstone_spirit_with_a_round_heavy_face.png-a5bf72e6b16ef99501d76741703e6a02.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/millstone_spirit_with_a_round_heavy_face.png"
+dest_files=["res://.godot/imported/millstone_spirit_with_a_round_heavy_face.png-ec82a824637a1977dcc52e21d2b2e63b.ctex"]
 
 [params]
 

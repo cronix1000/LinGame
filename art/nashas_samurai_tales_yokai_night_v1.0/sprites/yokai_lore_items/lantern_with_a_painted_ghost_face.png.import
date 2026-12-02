@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4icl452qs8x7"
-path="res://.godot/imported/lantern_with_a_painted_ghost_face.png-08b5d1804bbb76db2039cd2aff13ead3.ctex"
+path="res://.godot/imported/lantern_with_a_painted_ghost_face.png-407f091c0f63e0e0e17ba634ed5c7150.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/lantern_with_a_painted_ghost_face.png"
-dest_files=["res://.godot/imported/lantern_with_a_painted_ghost_face.png-08b5d1804bbb76db2039cd2aff13ead3.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai_lore_items/lantern_with_a_painted_ghost_face.png"
+dest_files=["res://.godot/imported/lantern_with_a_painted_ghost_face.png-407f091c0f63e0e0e17ba634ed5c7150.ctex"]
 
 [params]
 

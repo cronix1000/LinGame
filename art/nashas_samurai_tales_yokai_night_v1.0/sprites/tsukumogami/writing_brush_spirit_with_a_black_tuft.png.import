@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8vdyo8l1rgau"
-path="res://.godot/imported/writing_brush_spirit_with_a_black_tuft.png-7302aaaa2e363b32c084dbdb8ae07892.ctex"
+path="res://.godot/imported/writing_brush_spirit_with_a_black_tuft.png-d92479ec211381e9309d5a6671cd7a29.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/writing_brush_spirit_with_a_black_tuft.png"
-dest_files=["res://.godot/imported/writing_brush_spirit_with_a_black_tuft.png-7302aaaa2e363b32c084dbdb8ae07892.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/writing_brush_spirit_with_a_black_tuft.png"
+dest_files=["res://.godot/imported/writing_brush_spirit_with_a_black_tuft.png-d92479ec211381e9309d5a6671cd7a29.ctex"]
 
 [params]
 

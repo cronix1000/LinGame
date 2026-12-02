@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://31rj41obghme"
-path="res://.godot/imported/dorotabo_mud_man_emerging_from_a_rice_field.png-373a00c3a8708fc968da59c2cb70ef6a.ctex"
+path="res://.godot/imported/dorotabo_mud_man_emerging_from_a_rice_field.png-9d83c747651946d1e99c4e5ffbe6bf7b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/dorotabo_mud_man_emerging_from_a_rice_field.png"
-dest_files=["res://.godot/imported/dorotabo_mud_man_emerging_from_a_rice_field.png-373a00c3a8708fc968da59c2cb70ef6a.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/dorotabo_mud_man_emerging_from_a_rice_field.png"
+dest_files=["res://.godot/imported/dorotabo_mud_man_emerging_from_a_rice_field.png-9d83c747651946d1e99c4e5ffbe6bf7b.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqdeug33j2l05"
-path="res://.godot/imported/GK_JB_Day_248.png-5d663ea53355bd2b18c32b4b38f4740c.ctex"
+path="res://.godot/imported/GK_JB_Day_248.png-8324b40cd2b037e64fd6ff16abd927fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/GK_JB_Day_248.png"
-dest_files=["res://.godot/imported/GK_JB_Day_248.png-5d663ea53355bd2b18c32b4b38f4740c.ctex"]
+source_file="res://art/Bar copy/GuttyKreum_JapaneseBar_v7/GuttyKreum_JapaneseBar/DayTiles/GK_JB_Day_248.png"
+dest_files=["res://.godot/imported/GK_JB_Day_248.png-8324b40cd2b037e64fd6ff16abd927fc.ctex"]
 
 [params]
 

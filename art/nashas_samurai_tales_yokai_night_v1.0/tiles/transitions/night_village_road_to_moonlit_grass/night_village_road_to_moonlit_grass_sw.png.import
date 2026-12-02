@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8pu5n8yxsmv1"
-path="res://.godot/imported/night_village_road_to_moonlit_grass_sw.png-856b270fc643474e856fb2fec2c18468.ctex"
+path="res://.godot/imported/night_village_road_to_moonlit_grass_sw.png-89f77db8f74ee3d1cad34ed0266a7107.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/night_village_road_to_moonlit_grass/night_village_road_to_moonlit_grass_sw.png"
-dest_files=["res://.godot/imported/night_village_road_to_moonlit_grass_sw.png-856b270fc643474e856fb2fec2c18468.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/night_village_road_to_moonlit_grass/night_village_road_to_moonlit_grass_sw.png"
+dest_files=["res://.godot/imported/night_village_road_to_moonlit_grass_sw.png-89f77db8f74ee3d1cad34ed0266a7107.ctex"]
 
 [params]
 

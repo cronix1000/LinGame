@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvfu57ooxgjld"
-path="res://.godot/imported/wooden_barrel_of_pickled_radish.png-d10da239025b5760cb23c00d9deb77ca.ctex"
+path="res://.godot/imported/wooden_barrel_of_pickled_radish.png-efae9db6ad51f38fd8b60ec6d7e72acb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_barrel_of_pickled_radish.png"
-dest_files=["res://.godot/imported/wooden_barrel_of_pickled_radish.png-d10da239025b5760cb23c00d9deb77ca.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/wooden_barrel_of_pickled_radish.png"
+dest_files=["res://.godot/imported/wooden_barrel_of_pickled_radish.png-efae9db6ad51f38fd8b60ec6d7e72acb.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cip4r1po8x6wq"
-path="res://.godot/imported/hihi_giant_baboon_yokai.png-d3ae0aeb1c0e70f7348720f2babe124f.ctex"
+path="res://.godot/imported/hihi_giant_baboon_yokai.png-ae5434ff0af5c00f898b1435e1dd48ea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/hihi_giant_baboon_yokai.png"
-dest_files=["res://.godot/imported/hihi_giant_baboon_yokai.png-d3ae0aeb1c0e70f7348720f2babe124f.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/hihi_giant_baboon_yokai.png"
+dest_files=["res://.godot/imported/hihi_giant_baboon_yokai.png-ae5434ff0af5c00f898b1435e1dd48ea.ctex"]
 
 [params]
 

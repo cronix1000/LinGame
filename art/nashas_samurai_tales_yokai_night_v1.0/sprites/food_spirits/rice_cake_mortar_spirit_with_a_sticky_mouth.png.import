@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0ky0ba02oeyk"
-path="res://.godot/imported/rice_cake_mortar_spirit_with_a_sticky_mouth.png-d8fc184e2bc5a7e9fdbfbff12347e087.ctex"
+path="res://.godot/imported/rice_cake_mortar_spirit_with_a_sticky_mouth.png-adf81bc0b89dc72bc7a8e725ebe861f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/rice_cake_mortar_spirit_with_a_sticky_mouth.png"
-dest_files=["res://.godot/imported/rice_cake_mortar_spirit_with_a_sticky_mouth.png-d8fc184e2bc5a7e9fdbfbff12347e087.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/rice_cake_mortar_spirit_with_a_sticky_mouth.png"
+dest_files=["res://.godot/imported/rice_cake_mortar_spirit_with_a_sticky_mouth.png-adf81bc0b89dc72bc7a8e725ebe861f0.ctex"]
 
 [params]
 

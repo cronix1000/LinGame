@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ca70bhwbw0xwm"
-path="res://.godot/imported/GK_OB_A_071.png-5e0db676aa615e591d7704ea923f32c0.ctex"
+path="res://.godot/imported/GK_OB_A_071.png-780a5361c7e620343f2c1c74c8fe5586.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Overgrown Backstreets/GuttyKreum_OvergrownBackstreets_v1/Tiles/GK_OB_A_071.png"
-dest_files=["res://.godot/imported/GK_OB_A_071.png-5e0db676aa615e591d7704ea923f32c0.ctex"]
+source_file="res://art/Overgrown Backstreets/GuttyKreum_OvergrownBackstreets_v1/Tiles/GK_OB_A_071.png"
+dest_files=["res://.godot/imported/GK_OB_A_071.png-780a5361c7e620343f2c1c74c8fe5586.ctex"]
 
 [params]
 

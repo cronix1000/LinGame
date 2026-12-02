@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsnlxbyuawbjt"
-path="res://.godot/imported/fence_post_spirit_with_a_knot_eye.png-e6e01678b76e6f6f4a0863e876a522c9.ctex"
+path="res://.godot/imported/fence_post_spirit_with_a_knot_eye.png-1ff3aca2517c7445e04792427664e3f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fence_post_spirit_with_a_knot_eye.png"
-dest_files=["res://.godot/imported/fence_post_spirit_with_a_knot_eye.png-e6e01678b76e6f6f4a0863e876a522c9.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/fence_post_spirit_with_a_knot_eye.png"
+dest_files=["res://.godot/imported/fence_post_spirit_with_a_knot_eye.png-1ff3aca2517c7445e04792427664e3f2.ctex"]
 
 [params]
 

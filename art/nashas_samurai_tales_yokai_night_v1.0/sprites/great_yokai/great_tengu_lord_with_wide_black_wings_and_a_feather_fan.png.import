@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkc45kaskmf8x"
-path="res://.godot/imported/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png-24dfee4de32844b1a0b790d877778266.ctex"
+path="res://.godot/imported/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png-a3ec23e818ea4d3a5a1d3f687fdd48dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png"
-dest_files=["res://.godot/imported/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png-24dfee4de32844b1a0b790d877778266.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/great_yokai/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png"
+dest_files=["res://.godot/imported/great_tengu_lord_with_wide_black_wings_and_a_feather_fan.png-a3ec23e818ea4d3a5a1d3f687fdd48dd.ctex"]
 
 [params]
 

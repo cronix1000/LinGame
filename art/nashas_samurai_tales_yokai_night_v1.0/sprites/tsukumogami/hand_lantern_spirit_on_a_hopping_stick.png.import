@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2uon2bppiyan"
-path="res://.godot/imported/hand_lantern_spirit_on_a_hopping_stick.png-1fcbb743d67908f2d7695a5e50ff9832.ctex"
+path="res://.godot/imported/hand_lantern_spirit_on_a_hopping_stick.png-71ea4ecbabdb9e2d0bfd20ca3269d9b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/hand_lantern_spirit_on_a_hopping_stick.png"
-dest_files=["res://.godot/imported/hand_lantern_spirit_on_a_hopping_stick.png-1fcbb743d67908f2d7695a5e50ff9832.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/hand_lantern_spirit_on_a_hopping_stick.png"
+dest_files=["res://.godot/imported/hand_lantern_spirit_on_a_hopping_stick.png-71ea4ecbabdb9e2d0bfd20ca3269d9b0.ctex"]
 
 [params]
 

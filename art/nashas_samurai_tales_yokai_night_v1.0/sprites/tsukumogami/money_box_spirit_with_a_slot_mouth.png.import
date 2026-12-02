@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d13yf1wdwla3"
-path="res://.godot/imported/money_box_spirit_with_a_slot_mouth.png-c83232eefa2085aa18c7d5800f25c94b.ctex"
+path="res://.godot/imported/money_box_spirit_with_a_slot_mouth.png-fa20c41e44ae00bf50755cf9ba892478.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/money_box_spirit_with_a_slot_mouth.png"
-dest_files=["res://.godot/imported/money_box_spirit_with_a_slot_mouth.png-c83232eefa2085aa18c7d5800f25c94b.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/money_box_spirit_with_a_slot_mouth.png"
+dest_files=["res://.godot/imported/money_box_spirit_with_a_slot_mouth.png-fa20c41e44ae00bf50755cf9ba892478.ctex"]
 
 [params]
 

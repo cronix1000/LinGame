@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://di7dxlhey43k"
-path="res://.godot/imported/funayurei_ghost_sailor_holding_a_wooden_ladle.png-976efe91878259c148b681e3a28c86d2.ctex"
+path="res://.godot/imported/funayurei_ghost_sailor_holding_a_wooden_ladle.png-dbbe07bb3ff616ea28b76855d0aca83c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/funayurei_ghost_sailor_holding_a_wooden_ladle.png"
-dest_files=["res://.godot/imported/funayurei_ghost_sailor_holding_a_wooden_ladle.png-976efe91878259c148b681e3a28c86d2.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/funayurei_ghost_sailor_holding_a_wooden_ladle.png"
+dest_files=["res://.godot/imported/funayurei_ghost_sailor_holding_a_wooden_ladle.png-dbbe07bb3ff616ea28b76855d0aca83c.ctex"]
 
 [params]
 

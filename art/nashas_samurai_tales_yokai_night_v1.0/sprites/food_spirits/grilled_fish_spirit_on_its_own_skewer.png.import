@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dgdockwlkrr2b"
-path="res://.godot/imported/grilled_fish_spirit_on_its_own_skewer.png-d5ed0923fa124b9a08e9a58c9cff1379.ctex"
+path="res://.godot/imported/grilled_fish_spirit_on_its_own_skewer.png-dfab5fe75865402bd7500b657acb258d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/grilled_fish_spirit_on_its_own_skewer.png"
-dest_files=["res://.godot/imported/grilled_fish_spirit_on_its_own_skewer.png-d5ed0923fa124b9a08e9a58c9cff1379.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/grilled_fish_spirit_on_its_own_skewer.png"
+dest_files=["res://.godot/imported/grilled_fish_spirit_on_its_own_skewer.png-dfab5fe75865402bd7500b657acb258d.ctex"]
 
 [params]
 

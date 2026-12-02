@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvxtdlob7chfa"
-path="res://.godot/imported/hanging_bell_of_iron_on_a_wooden_frame.png-4d69cdc1e5d01dde018a54cdfd74d9bc.ctex"
+path="res://.godot/imported/hanging_bell_of_iron_on_a_wooden_frame.png-f3c954c981bda72a7c76e01be79f3663.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/hanging_bell_of_iron_on_a_wooden_frame.png"
-dest_files=["res://.godot/imported/hanging_bell_of_iron_on_a_wooden_frame.png-4d69cdc1e5d01dde018a54cdfd74d9bc.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/village_props/hanging_bell_of_iron_on_a_wooden_frame.png"
+dest_files=["res://.godot/imported/hanging_bell_of_iron_on_a_wooden_frame.png-f3c954c981bda72a7c76e01be79f3663.ctex"]
 
 [params]
 

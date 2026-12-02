@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://876lxpb4whuk"
-path="res://.godot/imported/zashiki_warashi_child_spirit_in_a_red_kimono.png-81cc419e9f7065f7b58ed6e88d25954c.ctex"
+path="res://.godot/imported/zashiki_warashi_child_spirit_in_a_red_kimono.png-10116f320468f59791ef260f1fb792ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/zashiki_warashi_child_spirit_in_a_red_kimono.png"
-dest_files=["res://.godot/imported/zashiki_warashi_child_spirit_in_a_red_kimono.png-81cc419e9f7065f7b58ed6e88d25954c.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/zashiki_warashi_child_spirit_in_a_red_kimono.png"
+dest_files=["res://.godot/imported/zashiki_warashi_child_spirit_in_a_red_kimono.png-10116f320468f59791ef260f1fb792ab.ctex"]
 
 [params]
 

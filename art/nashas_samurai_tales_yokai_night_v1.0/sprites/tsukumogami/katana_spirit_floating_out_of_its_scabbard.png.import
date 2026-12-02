@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cfy1cqbjglle0"
-path="res://.godot/imported/katana_spirit_floating_out_of_its_scabbard.png-dc3bedbdbc807e59f81855c9e00b21c5.ctex"
+path="res://.godot/imported/katana_spirit_floating_out_of_its_scabbard.png-76b93e914678071fc8a58adda96491b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/katana_spirit_floating_out_of_its_scabbard.png"
-dest_files=["res://.godot/imported/katana_spirit_floating_out_of_its_scabbard.png-dc3bedbdbc807e59f81855c9e00b21c5.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/katana_spirit_floating_out_of_its_scabbard.png"
+dest_files=["res://.godot/imported/katana_spirit_floating_out_of_its_scabbard.png-76b93e914678071fc8a58adda96491b6.ctex"]
 
 [params]
 

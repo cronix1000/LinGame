@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dx61lgyxok3dk"
-path="res://.godot/imported/eggplant_spirit_with_a_purple_belly.png-92a52142a63e384cba2df4cf2a6c5ec9.ctex"
+path="res://.godot/imported/eggplant_spirit_with_a_purple_belly.png-8a6498a85fa35157937753905d810b50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/eggplant_spirit_with_a_purple_belly.png"
-dest_files=["res://.godot/imported/eggplant_spirit_with_a_purple_belly.png-92a52142a63e384cba2df4cf2a6c5ec9.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/food_spirits/eggplant_spirit_with_a_purple_belly.png"
+dest_files=["res://.godot/imported/eggplant_spirit_with_a_purple_belly.png-8a6498a85fa35157937753905d810b50.ctex"]
 
 [params]
 

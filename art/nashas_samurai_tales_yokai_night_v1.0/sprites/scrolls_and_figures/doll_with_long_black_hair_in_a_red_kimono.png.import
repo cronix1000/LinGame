@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k7aks0oecjg4"
-path="res://.godot/imported/doll_with_long_black_hair_in_a_red_kimono.png-2ed995fd56962032d0f41fce04e1d0d5.ctex"
+path="res://.godot/imported/doll_with_long_black_hair_in_a_red_kimono.png-fc025d83f09f5a3cac3a8ead0b4c0d28.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/doll_with_long_black_hair_in_a_red_kimono.png"
-dest_files=["res://.godot/imported/doll_with_long_black_hair_in_a_red_kimono.png-2ed995fd56962032d0f41fce04e1d0d5.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/scrolls_and_figures/doll_with_long_black_hair_in_a_red_kimono.png"
+dest_files=["res://.godot/imported/doll_with_long_black_hair_in_a_red_kimono.png-fc025d83f09f5a3cac3a8ead0b4c0d28.ctex"]
 
 [params]
 

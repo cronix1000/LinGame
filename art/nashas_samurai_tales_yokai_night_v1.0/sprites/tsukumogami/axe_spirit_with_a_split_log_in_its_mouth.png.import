@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cb8fwcbfxscnf"
-path="res://.godot/imported/axe_spirit_with_a_split_log_in_its_mouth.png-1cff6fca912161c92e16be93ff0ff640.ctex"
+path="res://.godot/imported/axe_spirit_with_a_split_log_in_its_mouth.png-b663ba09404e1d15d30671c09fb94661.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/axe_spirit_with_a_split_log_in_its_mouth.png"
-dest_files=["res://.godot/imported/axe_spirit_with_a_split_log_in_its_mouth.png-1cff6fca912161c92e16be93ff0ff640.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/axe_spirit_with_a_split_log_in_its_mouth.png"
+dest_files=["res://.godot/imported/axe_spirit_with_a_split_log_in_its_mouth.png-b663ba09404e1d15d30671c09fb94661.ctex"]
 
 [params]
 

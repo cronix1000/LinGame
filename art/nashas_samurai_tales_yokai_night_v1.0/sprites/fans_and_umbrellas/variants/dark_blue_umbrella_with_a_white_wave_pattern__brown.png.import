@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7d3213m4osob"
-path="res://.godot/imported/dark_blue_umbrella_with_a_white_wave_pattern__brown.png-df1f9eaaceb77e8067fcda0e1d8b3908.ctex"
+path="res://.godot/imported/dark_blue_umbrella_with_a_white_wave_pattern__brown.png-52b3ce01923f0e9834c88f4280dda0e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/dark_blue_umbrella_with_a_white_wave_pattern__brown.png"
-dest_files=["res://.godot/imported/dark_blue_umbrella_with_a_white_wave_pattern__brown.png-df1f9eaaceb77e8067fcda0e1d8b3908.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/fans_and_umbrellas/variants/dark_blue_umbrella_with_a_white_wave_pattern__brown.png"
+dest_files=["res://.godot/imported/dark_blue_umbrella_with_a_white_wave_pattern__brown.png-52b3ce01923f0e9834c88f4280dda0e1.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0s7ija1nmfxq"
-path="res://.godot/imported/rope_ladder_spirit_dangling.png-8f8e4ecd902f67b88808f6ef1ccd5dc0.ctex"
+path="res://.godot/imported/rope_ladder_spirit_dangling.png-2f6d154d39fccc38a36d341c51b78d60.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/rope_ladder_spirit_dangling.png"
-dest_files=["res://.godot/imported/rope_ladder_spirit_dangling.png-8f8e4ecd902f67b88808f6ef1ccd5dc0.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/rope_ladder_spirit_dangling.png"
+dest_files=["res://.godot/imported/rope_ladder_spirit_dangling.png-2f6d154d39fccc38a36d341c51b78d60.ctex"]
 
 [params]
 

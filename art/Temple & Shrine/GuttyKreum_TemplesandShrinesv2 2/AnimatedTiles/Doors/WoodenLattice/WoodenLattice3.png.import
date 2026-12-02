@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4n7mpsa3plgj"
-path="res://.godot/imported/WoodenLattice3.png-2ce527a513b198e5f7b5fe2643c9db6f.ctex"
+path="res://.godot/imported/WoodenLattice3.png-80f1dc06f3ee17ae6081521e9d68ab8d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/WoodenLattice/WoodenLattice3.png"
-dest_files=["res://.godot/imported/WoodenLattice3.png-2ce527a513b198e5f7b5fe2643c9db6f.ctex"]
+source_file="res://art/Temple & Shrine/GuttyKreum_TemplesandShrinesv2 2/AnimatedTiles/Doors/WoodenLattice/WoodenLattice3.png"
+dest_files=["res://.godot/imported/WoodenLattice3.png-80f1dc06f3ee17ae6081521e9d68ab8d.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bf37g0gp8nubo"
-path="res://.godot/imported/iron_oil_lamp_on_a_tripod.png-6de4aa59143a2d888e94d8d73b7f434b.ctex"
+path="res://.godot/imported/iron_oil_lamp_on_a_tripod.png-16271a1831991d23b4d7c29399447b25.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/iron_oil_lamp_on_a_tripod.png"
-dest_files=["res://.godot/imported/iron_oil_lamp_on_a_tripod.png-6de4aa59143a2d888e94d8d73b7f434b.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/lanterns_and_candles/iron_oil_lamp_on_a_tripod.png"
+dest_files=["res://.godot/imported/iron_oil_lamp_on_a_tripod.png-16271a1831991d23b4d7c29399447b25.ctex"]
 
 [params]
 

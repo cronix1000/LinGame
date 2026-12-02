@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqmwt521i85ur"
-path="res://.godot/imported/night_village_road_to_red_maple_leaf_path_e.png-62583caa869c667c9ed888c54c882035.ctex"
+path="res://.godot/imported/night_village_road_to_red_maple_leaf_path_e.png-ff7e8ef81df8ab7dcc5a3738535d78c4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/night_village_road_to_red_maple_leaf_path/night_village_road_to_red_maple_leaf_path_e.png"
-dest_files=["res://.godot/imported/night_village_road_to_red_maple_leaf_path_e.png-62583caa869c667c9ed888c54c882035.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/transitions/night_village_road_to_red_maple_leaf_path/night_village_road_to_red_maple_leaf_path_e.png"
+dest_files=["res://.godot/imported/night_village_road_to_red_maple_leaf_path_e.png-ff7e8ef81df8ab7dcc5a3738535d78c4.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b63xjnnevrnqt"
-path="res://.godot/imported/needle_and_thread_spirit_sewing_the_air.png-67ec9b1169bc20fc1a7dd75857c7b5aa.ctex"
+path="res://.godot/imported/needle_and_thread_spirit_sewing_the_air.png-205ddb1062e37445583c3d8a10af2856.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/needle_and_thread_spirit_sewing_the_air.png"
-dest_files=["res://.godot/imported/needle_and_thread_spirit_sewing_the_air.png-67ec9b1169bc20fc1a7dd75857c7b5aa.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/needle_and_thread_spirit_sewing_the_air.png"
+dest_files=["res://.godot/imported/needle_and_thread_spirit_sewing_the_air.png-205ddb1062e37445583c3d8a10af2856.ctex"]
 
 [params]
 

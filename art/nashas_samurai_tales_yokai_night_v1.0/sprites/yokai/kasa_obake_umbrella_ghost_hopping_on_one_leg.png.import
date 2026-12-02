@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1y64snuqwmoc"
-path="res://.godot/imported/kasa_obake_umbrella_ghost_hopping_on_one_leg.png-3e4663b7cfb94672a2843bc8fe733a77.ctex"
+path="res://.godot/imported/kasa_obake_umbrella_ghost_hopping_on_one_leg.png-e1890c150fc096ba2c6d8496c2e62c7c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kasa_obake_umbrella_ghost_hopping_on_one_leg.png"
-dest_files=["res://.godot/imported/kasa_obake_umbrella_ghost_hopping_on_one_leg.png-3e4663b7cfb94672a2843bc8fe733a77.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/kasa_obake_umbrella_ghost_hopping_on_one_leg.png"
+dest_files=["res://.godot/imported/kasa_obake_umbrella_ghost_hopping_on_one_leg.png-e1890c150fc096ba2c6d8496c2e62c7c.ctex"]
 
 [params]
 

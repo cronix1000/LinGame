@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7dgir33hom7t"
-path="res://.godot/imported/preview.png-5e4f3c4434ff8d4f37a58d86e4e66011.ctex"
+path="res://.godot/imported/preview.png-c614f88f269d75a00d2c3e172be68f47.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Bar copy/GuttyKreum_JapaneseBar/40ecfd0c4185d03458f68aa539c6e9b0/preview.png"
-dest_files=["res://.godot/imported/preview.png-5e4f3c4434ff8d4f37a58d86e4e66011.ctex"]
+source_file="res://art/Bar copy/GuttyKreum_JapaneseBar/40ecfd0c4185d03458f68aa539c6e9b0/preview.png"
+dest_files=["res://.godot/imported/preview.png-c614f88f269d75a00d2c3e172be68f47.ctex"]
 
 [params]
 

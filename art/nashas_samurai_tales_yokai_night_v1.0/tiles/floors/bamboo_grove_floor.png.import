@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ckqiqkcybstou"
-path="res://.godot/imported/bamboo_grove_floor.png-08e6d93250c2a28787ff5c44a605dce4.ctex"
+path="res://.godot/imported/bamboo_grove_floor.png-fbde6333c4b3a221449d2aff69d89083.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/bamboo_grove_floor.png"
-dest_files=["res://.godot/imported/bamboo_grove_floor.png-08e6d93250c2a28787ff5c44a605dce4.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/tiles/floors/bamboo_grove_floor.png"
+dest_files=["res://.godot/imported/bamboo_grove_floor.png-fbde6333c4b3a221449d2aff69d89083.ctex"]
 
 [params]
 

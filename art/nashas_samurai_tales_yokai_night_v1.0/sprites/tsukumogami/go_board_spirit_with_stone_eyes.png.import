@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yhpv5k44c4r0"
-path="res://.godot/imported/go_board_spirit_with_stone_eyes.png-e81d22520026b424d74e7a9d6c025511.ctex"
+path="res://.godot/imported/go_board_spirit_with_stone_eyes.png-0b8ec04f1471450c29d2f15496447843.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/go_board_spirit_with_stone_eyes.png"
-dest_files=["res://.godot/imported/go_board_spirit_with_stone_eyes.png-e81d22520026b424d74e7a9d6c025511.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/go_board_spirit_with_stone_eyes.png"
+dest_files=["res://.godot/imported/go_board_spirit_with_stone_eyes.png-0b8ec04f1471450c29d2f15496447843.ctex"]
 
 [params]
 

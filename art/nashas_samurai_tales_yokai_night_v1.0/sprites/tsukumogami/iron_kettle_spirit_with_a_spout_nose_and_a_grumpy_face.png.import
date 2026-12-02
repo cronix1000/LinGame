@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8fplnh7mj8oo"
-path="res://.godot/imported/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png-1c3a1b8f3111175cad24333c1adc68ef.ctex"
+path="res://.godot/imported/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png-b2274a31249c5a31d0ea6ffea011a5d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png"
-dest_files=["res://.godot/imported/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png-1c3a1b8f3111175cad24333c1adc68ef.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/tsukumogami/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png"
+dest_files=["res://.godot/imported/iron_kettle_spirit_with_a_spout_nose_and_a_grumpy_face.png-b2274a31249c5a31d0ea6ffea011a5d7.ctex"]
 
 [params]
 

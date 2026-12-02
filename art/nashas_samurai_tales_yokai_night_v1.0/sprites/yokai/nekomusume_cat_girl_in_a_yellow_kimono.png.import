@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cil4r6e08m2ds"
-path="res://.godot/imported/nekomusume_cat_girl_in_a_yellow_kimono.png-c844520622379e972c0d18f1a6cc92fb.ctex"
+path="res://.godot/imported/nekomusume_cat_girl_in_a_yellow_kimono.png-609c34db9f0d4c9598aecb0f4c2692dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/nekomusume_cat_girl_in_a_yellow_kimono.png"
-dest_files=["res://.godot/imported/nekomusume_cat_girl_in_a_yellow_kimono.png-c844520622379e972c0d18f1a6cc92fb.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/yokai/nekomusume_cat_girl_in_a_yellow_kimono.png"
+dest_files=["res://.godot/imported/nekomusume_cat_girl_in_a_yellow_kimono.png-609c34db9f0d4c9598aecb0f4c2692dd.ctex"]
 
 [params]
 

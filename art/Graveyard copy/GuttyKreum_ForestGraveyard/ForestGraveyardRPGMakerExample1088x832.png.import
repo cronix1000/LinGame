@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce1wtuxea1rru"
-path="res://.godot/imported/ForestGraveyardRPGMakerExample1088x832.png-848f66e11baf513f7b524c7e6dfcd820.ctex"
+path="res://.godot/imported/ForestGraveyardRPGMakerExample1088x832.png-09f07f1e965938d0460b405e8981e034.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Graveyard copy/GuttyKreum_ForestGraveyard/ForestGraveyardRPGMakerExample1088x832.png"
-dest_files=["res://.godot/imported/ForestGraveyardRPGMakerExample1088x832.png-848f66e11baf513f7b524c7e6dfcd820.ctex"]
+source_file="res://art/Graveyard copy/GuttyKreum_ForestGraveyard/ForestGraveyardRPGMakerExample1088x832.png"
+dest_files=["res://.godot/imported/ForestGraveyardRPGMakerExample1088x832.png-09f07f1e965938d0460b405e8981e034.ctex"]
 
 [params]
 

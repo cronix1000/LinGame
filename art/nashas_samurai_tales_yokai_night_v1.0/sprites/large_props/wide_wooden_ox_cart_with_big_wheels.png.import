@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5lyqw76uohvs"
-path="res://.godot/imported/wide_wooden_ox_cart_with_big_wheels.png-26387f2a75d93a72220b946eefb334ef.ctex"
+path="res://.godot/imported/wide_wooden_ox_cart_with_big_wheels.png-188fafe5140a141ef1fd2ee0e492c6db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/nashas_samurai_tales_yokai_night_v1.0/sprites/large_props/wide_wooden_ox_cart_with_big_wheels.png"
-dest_files=["res://.godot/imported/wide_wooden_ox_cart_with_big_wheels.png-26387f2a75d93a72220b946eefb334ef.ctex"]
+source_file="res://art/nashas_samurai_tales_yokai_night_v1.0/sprites/large_props/wide_wooden_ox_cart_with_big_wheels.png"
+dest_files=["res://.godot/imported/wide_wooden_ox_cart_with_big_wheels.png-188fafe5140a141ef1fd2ee0e492c6db.ctex"]
 
 [params]
 
